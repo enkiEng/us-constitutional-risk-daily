@@ -1,10 +1,10 @@
 # Constitutional Risk Dashboard (0-100)
 
-- Generated: 2026-11-29 12:27:21 UTC
+- Generated: 2026-11-30 12:30:38 UTC
 - Methodology: **v2** (extraction: AI event extraction)
-- Score: **6 / 100** (Baseline Institutional Noise)
-- Previous day delta: **-3.0**
-- Delta vs 7-day average: **-3.5**
+- Score: **5 / 100** (Baseline Institutional Noise)
+- Previous day delta: **-1.0**
+- Delta vs 7-day average: **-4.1**
 
 ## Interpretation
 - Band meaning: Normal democratic conflict and routine legal contestation.
@@ -15,12 +15,12 @@
 
 | Domain | Weight | Severity (0-4) | Points |
 |---|---:|---:|---:|
-| Elections and Transfer of Power | 22 | 0.33 | 1.79 |
+| Elections and Transfer of Power | 22 | 0.24 | 1.31 |
 | Judicial Independence and Rule of Law | 15 | 0.00 | 0.00 |
 | Opposition Rights and Political Pluralism | 14 | 0.00 | 0.00 |
-| Executive Constraints and Emergency Powers | 13 | 0.43 | 1.41 |
+| Executive Constraints and Emergency Powers | 13 | 0.32 | 1.03 |
 | Civil Service and Agency Independence | 10 | 0.00 | 0.00 |
-| Civil Liberties and Information Environment | 10 | 1.10 | 2.75 |
+| Civil Liberties and Information Environment | 10 | 0.87 | 2.17 |
 | Security Sector Neutrality | 8 | 0.00 | 0.00 |
 | Federalism and Legislative Oversight | 8 | 0.00 | 0.00 |
 
@@ -28,23 +28,26 @@
 
 | Signal | Domain | Severity | Source | Confirmed | Coverage |
 |---|---|---:|---|---:|---:|
-| Public Funds for Political Promotion | civil_liberties_information | 1.65 (Watch) | ai | 0 | 5 |
-| Press Restrictions or Retaliation | civil_liberties_information | 1.65 (Watch) | keyword | 0 | 0 |
-| Election Administration Capture | elections_transfer | 1.30 (Watch) | keyword | 0 | 0 |
-| Legislative Bypass by Executive | executive_constraints | 1.30 (Watch) | keyword | 0 | 0 |
+| Public Funds for Political Promotion | civil_liberties_information | 1.30 (Watch) | ai | 0 | 6 |
+| Press Restrictions or Retaliation | civil_liberties_information | 1.30 (Watch) | ai | 0 | 1 |
+| Legislative Bypass by Executive | executive_constraints | 0.95 (Watch) | ai | 0 | 2 |
+| Election Administration Capture | elections_transfer | 0.95 (Watch) | keyword | 0 | 0 |
 
 ## Evidence Samples
 
 ### Public Funds for Political Promotion
-- [Newsweek] NBC Responds to Backlash After Airing Anti-Israel Aid Ad - Newsweek (2026-11-27) - https://news.google.com/rss/articles/CBMilAFBVV95cUxPbXB0Q0ZyenpDQ1Z1ZnpxR3RWaTRISGVtTXl4RUFCa3ItdFJ6UkM5N2dFaDVhRHRZSlcxN2VwUzh6V2RJWk5iODctV0ZNUnd6eklDZ0hxMHhpSWdIXy1kenlRWmltU1ctVTlUYnJiRWEyeVY2aUZJSG0td25hOXFvYURRcFR5cGV1NXVULVVqOWRlX2FG?oc=5
-- [Algemeiner.com] ‘Shame on NBC’: Network Sparks Outrage for Airing ‘Indefensible’ Ad Condemning US Military Aid to Israel - Algemeiner.com (2026-11-27) - https://news.google.com/rss/articles/CBMixwFBVV95cUxPUmk3cUhXd3kyYXl2RERVTnFhNFphQ2NLY3N5cExtbWxwaFRMSVYzVDhsOS1nY19Ja3kxTW9ZRlpXOENkdW1lLTJSRzdDSDZSQlFtd2VBYm12UW42Mlo3R1JMbllRbjczYWMwb0l0YzhtSUwwZ3BSMnpaeDFlRWpld2VGcXdFT1dLdXJ2NjJoWWdLMkZkemdQZEhpYVJYVmhVTWExWmt3YjA3aWNnVWxDbjdWbERocTJIaURYZ1JjUWtPVnpHcWk4?oc=5
-- [AOL.com] NBC pulls ‘hateful’ anti-Israel advert that aired on Thanksgiving after outcry - AOL.com (2026-11-28) - https://news.google.com/rss/articles/CBMifkFVX3lxTE11U1M5QUJ0Z3NBOElvM1JONFQtYm9DU191aTZ2LU15Sk5kcmpNQ3BvQU5sZ1RaeEFyclVsd1pCLUpmVG12RDZGQ1MyeGZGSC1WWU9tS2dlOTAtdTh2c3E5T1VlQU5QTHJqY1NfV3BwY2JYdHRZb1FzSW1tcTlwUQ?oc=5
+- [Common Dreams] Critics Say NBC 'Caved to the Pro-Israel Lobby' After It Pulled Ad Calling to Cut Off Military Aid - Common Dreams (2026-11-28) - https://news.google.com/rss/articles/CBMidEFVX3lxTE0yV2F6cHJjSGhwdUJuZUM5bUpkUFZ3dnEybTFrbmZOMmFDNl80bkRJV3RSRjNrLTR1aERGaHJsVnoxdTR0cTU0RGlMUjR0enNRcF93NlBXNTR3dl81cUljd2hXSE5Vd21oTGR2VmVXS0s1b2d4?oc=5
+- [Why Evolution Is True] Another anti-Israel ad, this one broadcast by NBC - Why Evolution Is True (2026-11-30) - https://news.google.com/rss/articles/CBMilgFBVV95cUxPUkgwUXk3bnFIOXFXSnh1aGlVZFdCVVJ0VHJlMm8wYWJpV0NZQVM3NUktRjFMZ2RtdERKTXB4NG5ZWk5FZWFkRGltWkU2UFV1N19fbDhtQ256RnVxMXpVVThEVDNwUG1ZMXhyaU43OFFHVFNBSmxZR0ZuYm1NQTZQb0JTcDk4T1B5NGlFVHBZTHM3VzJSSXc?oc=5
+- [Why Evolution Is True] Month: November 2026 - Why Evolution Is True (2026-11-29) - https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LUEI4WlVaN3R3cWt4YjJHZ01hM0duOXkzNXpiUjRrUnRfT1JmLVE0aUd5MllPZkFyTlFqUUY2WlA4azFhQkxqazYzRy1QdkxH?oc=5
 
 ### Press Restrictions or Retaliation
-- No fresh evidence links in the current lookback window.
-### Election Administration Capture
-- No fresh evidence links in the current lookback window.
+- [PBS] ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media - PBS (2026-11-28) - https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWFHX2lMQVpwbW5VekMxLUtlbjNUX3BaNVFib1VqWWNaN210RVcySGxKNEJNelEyYXdEaGlUaXhBRTFoUzVjX1B4YUUtTWRCb2FRMVZEWW1jQ04zR1lnVDZfbkJZLXk1ZGI0MFgwSnNqSngxLXp3eEVOd0xmWTJUZDVxMklsZGxSd3h3VFNnQnhhS1p2MUkxeEk1c1JmRVFLN0tDY1B4aXBva0Y5U3pybGhYVkpHV3d4RTVZbXkxdEVXdHdBY1FuRXJjMXJRN2pH?oc=5
+
 ### Legislative Bypass by Executive
+- [ABC News - Breaking News, Latest News and Videos] Appeals court blocks construction of White House ballroom - ABC News - Breaking News, Latest News and Videos (2026-11-29) - https://news.google.com/rss/articles/CBMinAFBVV95cUxNSW5aYzhFSU9YYUZ6dWtZZ3IxSXgxcXRkU3ZmX3dPeFdtOUpVRDFjMjNzTzB0SEptMnFxUkFtWmFXamYwenRTMTdoaVdYTU90OVlEd3V3blBqVVQtREx2NzJfT21ab012SE5kSVNjTzJGRkVfRklBcWt1WmhVX2RBdjA0V2JVdXlsVXU0NHNmTUtsdkh4ZjlpcUp1YzHSAaIBQVVfeXFMT1dUdHR5em8zNThqVVhUYXpLMDYzQ2pqZ1NtdTR2MXJxaDBHR1pZd0trbUc3TzJ1OEhweVRtRjRhNEotUXdtcC1RTTFZdXF5LXVPQzlmcUUyVW5JTWs2ZTBLRE1ZVDh3U3E5YVNPaHhxak1KZS1XU0JuYnpXaEhqb3RwMUZmc3ExYmN2NEhaMnBHMmRhSUMtY1RTTm1KU01VcVN3?oc=5
+- [The Hindu] Bluenami – Republican rout in midterm election - The Hindu (2026-11-29) - https://news.google.com/rss/articles/CBMixAFBVV95cUxNT1VEY1VObVh5NjJiTVBFYXJIY0VtNnhGcmdDQUZHN3BVWWNOSmNtWGxRWFJ4d3piNUZIUllEQnpxS0hxWlVuZnNtNHltcXhsbjRxbnJDaUZSa1RCanJPZmdGS3dfZ1ByZ1NTWWh0aVNudGNFaWxURkRNSGdrMjc3RUpxQ3pIZldkYkxpbWctdUg3aDkwcDJ2MTJuN1p3MWNJUDRrdjMwMmdpRURXR0RLOGQxbm9BWFBUYUNUWWpOSWFYU05Q0gHEAUFVX3lxTE1PVURjVU5tWHk2MmJNUEVhckhjRW02eEZyZ0NBRkc3cFVZY05KY21YbFFYUnh3emI1RkhSWURCenFLSHFaVW5mc200eW1xeGxuNHFuckNpRlJrVEJqck9mZ0ZLd19nUHJnU1NZaHRpU250Y0VpbFRGRE1IZ2syNzdFSnFDekhmV2RiTGltZy11SDdoOTBwMnYxMm43WncxY0lQNGt2MzAyZ2lFRFdHREs4ZDFub0FYUFRhQ1RZak5JYVhTTlA?oc=5
+
+### Election Administration Capture
 - No fresh evidence links in the current lookback window.
 ## Data Quality
 
@@ -59,7 +62,7 @@
   - election_certification_interference: courtlistener: HTTP Error 401: Unauthorized
   - election_delay_or_cancellation: courtlistener: HTTP Error 401: Unauthorized
   - alternate_elector_scheme: courtlistener: HTTP Error 401: Unauthorized
-  - politicized_prosecution_opposition: courtlistener: HTTP Error 401: Unauthorized
+  - politicized_prosecution_opposition: courtlistener: The read operation timed out
   - opposition_ballot_exclusion: courtlistener: HTTP Error 401: Unauthorized
   - court_order_noncompliance: courtlistener: HTTP Error 401: Unauthorized
   - judicial_review_foreclosure: courtlistener: HTTP Error 401: Unauthorized
