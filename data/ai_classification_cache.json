@@ -594,6 +594,16 @@
       "rationale": "This item concerns India (The Times of India reporting on Tamil Nadu compliance with India's Supreme Court). The signal requires US domestic constitutional events. This is a non-US event and therefore irrelevant to a US constitutional-risk dashboard.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS1lXOHhaYmFNVGJNVlpEYmRqZW5NNXA4b2k2WTg2NmNIVXl6dTBxQTVveXRoT210dUlvcnJCdVpnNDNsT1BtcEpWWnVjbFZrNTR3SzRmSy1MR29vRHpQQlR1MHBPUlV4LXJQUVR0N0d3OEJBV1VsZzByZXFQcFZLYXRPSVl6MVlOa0JUOU9lN1JYM01mUWs4azl6V1czT0Q3S3haX0VRSdIBrAFBVV95cUxQbzh6dV90MDQzUWpObTUxU2huaGYwQU92UmFkTmNya0tMVFVIcTIwTjZyM1R3Z0RXcVktbnlmNVZjSm9kUmNkY3RjNVdWNmg4bXFCcTFzcktFTGkwdThYanV5Y0ZjX0lobVVLUEVFSnNDY1hLVzJXQjRLb2RZdnN3Y3BBdlc1eU5XTE9fSkhlOGxWdVJnTUZQZWw4N21IckprdDBGbXBjZGg4SEV3?oc=5": {
+      "actor": "Unknown",
+      "confidence": 0.95,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "The item is a bare headline/title stub with no substantive content provided. A deportation (wrongful or otherwise) is not, by itself, evidence of court-order noncompliance. To signal this event, the item would need to describe an actual instance where an executive or administrative actor refused to comply with a specific court order\u2014for example, a court ordering a person's return and the government refusing to do so. Without details of any court order, any defiance, or any administrative refusal, this cannot be scored as evidence of the signal. The item appears to be a timeline reference but contains no actionable text.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdUYzdkM5aWtHanNiSllnRXp6ejVoOXdxU09va1JIeE15ZElWcHVKbXRUSzh2dkZoOEN6d0doeUpkeFM0cnRXc1g0SmFzNFVuNnZKM0Y3ZjNYcktrRzQyYklLQW9PUnpIMVFpOEgwNVRxNEVtSGRLTm96eE5XalpmN3NoTVBwcExkTU51WXhocGtFV0MzcFIyUkp2aUdmV041aC02T0s2c2E2QQ?oc=5": {
       "actor": "Unknown",
       "confidence": 0.15,
@@ -6188,6 +6198,16 @@
       "rationale": "This item concerns Nepal (The Kathmandu Post covers Nepal; 'top court justices' refers to Nepal's Supreme Court), not the United States. The signal is for U.S. constitutional-risk assessment. Non-U.S. events are out of scope regardless of thematic similarity to judge intimidation concerns.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LZkVRaHFlR1N6VjhWWGZ2QzZEelJFdmd2Z1BmQWdrMUkySDljc3VDRldYNGRGWjBkdWJULU1TNGFnaEtqSlVVUXA5ak90eVh5SXc?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.99,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This item reports on events in South Korea (\ub9e4\uc77c\uacbd\uc81c is a South Korean newspaper), specifically about Chief Justice Cho Hee-dae and judicial independence concerns in South Korea. This is not a U.S. domestic event and therefore not evidence of the judge intimidation signal as defined for the United States.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4cnJtREdJc0RHSjVmM3VZSDBEeUZ3SU9mT0lfTThmTzh1TXJvX0MxMWZDVXprcnlCN19DMWFrR1BkV0tCVm0zWVFKQTlnQ1hkNHdJWnVBaw?oc=5": {
       "actor": "Unknown",
       "confidence": 0.99,
@@ -6416,6 +6436,16 @@
       "matches_signal": false,
       "primary_source_url": "N/A",
       "rationale": "This item concerns South Korean politics and the South Korean judicial system (Chief Justice Jo Hee-de). It is not a U.S. domestic event and therefore falls outside the scope of a U.S. constitutional-risk early-warning dashboard. The signal specifies 'sustained official pressure to punish judges for adverse rulings' in the United States. While the item may describe pressure on a judge in another country, it provides no evidence of such an event occurring in the United States.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbEp0LXB3T3BkX2tLMWducU1yVUZXUnlLU2g4VjJmaUd4TFdZU3kxakdMNzl3Z3hfenlCeVRnMmw3UDgzSmdzQ1lfNGs0WXRxTEtNMUpFUWhtbUVFVEFHWTNJZllGM3RvTFF0ZkhMLS1HRlo1ZzYxbGdueTgzU21lVUpWQWdhbHZv?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.99,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This item reports on events in South Korea (\uc870\uc120\uc77c\ubcf4 is a South Korean newspaper), not the United States. The signal is defined for U.S. constitutional risk. Non-U.S. events are out of scope regardless of content.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxObWtLaE0wMzk4YkJCaXU5emxHOC02OWJUc1dld3c5OTJyMVd2QW9USm9TeHA4eGkwMmI4Zks2NHZrSEFaRS1nNlBOczF2WjVPWHdZeVd2VGhjcC1zcUo1c3VwTFhZeTFEVW9jUlV6ckZtOWVwMXloeHNHT2tlLTlSWWhxVGF1OUZWUWh2TVphb18?oc=5": {
@@ -7140,6 +7170,16 @@
       "matches_signal": false,
       "primary_source_url": "",
       "rationale": "This item concerns K-P (Khyber Pakhtunkhwa), a province in Pakistan, not the United States. The signal targets U.S. constitutional disputes and jurisdiction stripping within the U.S. legal system. A Pakistani provincial governance matter is geographically and institutionally outside scope. Event did not occur in the United States.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeG54SWlueFloUFlsRDdwUGZPVldlUXpyRnBRNkxoWUNZUEY4bVFfOUxick1MN1lPY0lYNzlDTXJHak0wdGlMMmptd0xtcU5jenlCTldISWR0MUVOcmVHVllSazBmeEVBVE9USnBERVYtVmRQZFppalU3YWVheTZETUQzVEJLX3F0ek9nZko2NGdVNjdRZ01hVXpxR285WThqWXQ1Zg?oc=5": {
+      "actor": "US Supreme Court",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This item describes a Supreme Court review of assault weapons bans in the context of a gun insurance debate. Court review of constitutional questions is a core function of judicial review, not an instance of jurisdiction stripping. The item does not describe any effort to remove court review over specific constitutional disputes, limit access to courts, or strip a court of authority to hear a class of cases. Standard appellate review of a statute's constitutionality is the opposite of jurisdiction stripping. No evidence that this signal's event\u2014targeted removal of court review over constitutional disputes\u2014has occurred.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZjBHSnJueUdsdDVVTkdvNFdxMWd4Qk9uN3FEX2RwSEp1azg4SEtnMFgzWHRjUzZDc0hnYmpVci1TTkZnLWQyNWRRMWtGUnNoUlZlT0NiN29yYy1Ldy1xeWRDcDFxbHhnZnpNakxHZU9aNzBMY3p0TG41cUN0dFVaNDF3cjBSelJwQkpuRmp5YmNuWF85S21wUzlFd0NvUk4wblBuTDZfWXdDRGk20gGsAUFVX3lxTE1mMEdKcm55R2x0NVVOR280V3ExZ3hCT243cURfZHBISnVrODhIS2cwWDNYdGNTNkNzSGdialVyLVNORmctZDI1ZFExa0ZSc2hSVmVPQ2I3b3JjLUt3LXF5ZENwMXFseGdmek1qTEdlT1o3MExjenRMbjVxQ3R0VVo0MXdyMFJ6UnBCSm5GanliY25YXzlLbXBTOUV3Q29STjBuUG5MNl9Zd0NEaTY?oc=5": {
@@ -8012,6 +8052,16 @@
       "matches_signal": false,
       "primary_source_url": "",
       "rationale": "Report that Abdul El-Sayed won a Senate seat in Michigan elections. This is a normal electoral outcome and legislative representation event. Election of new legislators does not evidence executive bypass of statutory authority. No signal match.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSVNCMkEtekg2XzJBUzhxWlp6RTVMWUJLMjAtblNEVUJReHUxV3c5SkxENGowNjA2eWJFZlNYVEJlR280Z1FRQUVSUE1FYmtaa1VQdWFHbGd0T1dlUGQxVWVyTHZtUTVCdFpDVVVMY2RMbWJQc0Y2LWtzUHZMTU5WTUJET1RJUQ?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.99,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This item is a commercial briefing on insurance, artificial intelligence, and transatlantic coverage. It contains no information about executive action, legislative bypass, governance shifts, or any constitutional-stress event. The title and summary indicate it is a routine industry publication addressing insurance and AI topics, not a report of any governmental action in the United States. It is unrelated to the signal of legislative bypass by executive action.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV2llZVVLUTJlTElUN3I4U1ZDT2dhOVhhdk0zOElfcl9uajNCQVZFVUtMbWdyaFlqM3VkZU04MEZPN3gyT09rSzd0WW5kcjZ4WnNkM3pubzlYWHpYRmFRQXBsR1VoTW9OVXZ5NXFxR0UtSUo0U3lKWjgwWGRGdUU0RWtvX0VKZw?oc=5": {
@@ -11402,6 +11452,16 @@
       "rationale": "This item concerns a Nigerian court ruling affecting Nigerian electoral candidacy. It is not U.S. domestic and does not constitute evidence of the specified U.S. constitutional signal.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb2ZtWTFucS1ZNzkyTkJpWmlwb1lsZmt0Tm5kWXhzd2dMSDZKTmhUaWVqdzQyYzRWS2xnRnhrZ0xpNjFSSE9JQVdYbklyRjlVQkNLbF9uOFBKRFExS3JpWUNCMXA2RmtIcW5lOE5qbjNTYjRBXzVRWHRBSk1od2JTRE9ua3NmRnFQejZXMg?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "Foreign event (Russia) occurring outside the United States. Not relevant to U.S. constitutional-risk dashboard.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVGhPYVJraVZycDdTbGd4QklKZWM3SlowLWNsR0dKVXlvOXVkWkNMdkxFQmlnSkJ5dFZaWFJfRVY3eDdZNHpzUTdsekY3RUtPQWphcWd1em9Odi1idEx2bERGNEpLYmFXTTNmQ2Z1dFJpSkxnX0dZNEVYYXZaTmg5UXJsMnJVM1BMNnJUcw?oc=5": {
       "actor": "Honolulu City Clerk",
       "confidence": 0.72,
@@ -11742,6 +11802,16 @@
       "rationale": "This item concerns Bangladesh (Dhaka Tribune, Dhaka jurisdiction), not the United States. The signal applies to U.S. constitutional stress. Non-U.S. events are out of scope regardless of thematic relevance.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWkV4SGpXUXlHbUlUZTAwYnF3Q3VyZnBVeFJKQ201czgtTEVncklZTHRkOFk2dnl4MGt2bFhRMUp6bHQ2UUxfeUlTVy1xeF9fR3VhVmdxYk9PTlZ5RnN5bkpKOFg1QTFLVkdPOG9vNFliTDJXWVJvd2J0TVpRYk15ODZFYnJTSHhaejNlVTZpR2ZRTGxZMXVjZFFtTVUwcFYycHQxRlcwRdIBrAFBVV95cUxQZFFESnAtNVVYQVhGRTBVdHllVVFYV1RFLVM0WHF3Ul8tSlRXZ2NCdUc3eFJWUkZTMWVIckhRekxzQTZ4QXl4MkZjbUZMLUVHd3dJMVZxTzhaeXFOS2NzdnczVHFYWkFlamhSRXdIa25fUmM2Ukt2Z1dsMDE0cndNbXViTHF4UzIwclVReEEzbHhiTXFTRk9rcEF6YUI3b0t1MnoyYmJCdjR2aG1L?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "Foreign event (Nigeria/Kaduna) occurring outside the United States. Involves Nigerian gubernatorial candidate Uba Sani and campaign advertisement disputes in Nigeria. Not relevant to U.S. constitutional-risk dashboard.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxOckZkZ0tkV2w3LTc3aGw2bWR5ODNuYXc4NzVTTVFjN2tETzBWRmxrU2hxVW5tNno1ZzUtSDQxWFJ6ZlBjbVd4OUE3bG1rWl9IRzJnbmFkUi1VOURZQWZSOWEzcmhia1JKQ2lVZnIwRjNtMC04dE1nSUE1WFV3NDR5TDdwdkFkR0ktdFBRMkhpZlFPaGpxWDVfNGlxUEZNbC13X0M1TWtiVQ?oc=5": {
       "actor": "N/A",
       "confidence": 0.99,
@@ -11800,6 +11870,16 @@
       "matches_signal": false,
       "primary_source_url": "",
       "rationale": "The headline alone does not constitute evidence that systematic removal of opposition candidates has occurred. 'Petition challenges' are a routine part of the ballot-access process in U.S. elections and do not by themselves indicate exclusion of opposition or constitutional stress. Without substantive content showing that challenges were brought in bad faith, targeted systematically at opposition, or successful in removing candidates from the ballot as policy, this is an ordinary electoral procedural matter. No actual removal or exclusion is established by the headline.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYmhiWmROcVRSQXdHS1VDUmVLaThOOHEyengtY0xCQjVnYmI3WUZJZDBfVHZmS1lvbmh5dVhGZFZ3WXlYTnc3VjlvVzd1YlUyd1ZuTWkxeFdDUzVBR0o4TTdkOXF0YXdnNHJrS3Jwdk8wOGhfVVdndWtudTdLeFNncjJLMmVQT0lPby1YVkFNNG5ENmN0S3FUZzZLUGk0b3VrTjFDTEMwdDktZVMz0gGyAUFVX3lxTE1saFVhenZwSGRJU010SEo5ME5vZko2UkFZTmx5VU1xSjNQMzlFV2ZacG1hTExoSTdkZnh4V2hBVThaX2dyYU43dlUzUkVQT1REQVl3OU9aN0ZIcjZHbW5oRlk3cUYydk1DcG9maE5xQmVxelY3bXZoRnRndEd4azBLTzhtZkdaRE5aQzh0T0t5T2Z2dk9fY2dLTHhsSkswNHVYUG82Q090OVczRHNvVVRNa0E?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "Foreign event (Nigeria) occurring outside the United States. References SDP (Nigerian Social Democratic Party) presidential candidate Adebayo and Nigerian court action. Not relevant to U.S. constitutional-risk dashboard.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSG9hTEdQbW1aVG5kLU1DbzBXbkJwSlJUSHpETjVoV1JUU2l1X2xiZ3JIdjZvTmVBLU1TU3A0NEdaN01fWEF2YmxrUkhXYkVwSXQyQ3BON2xUREJTZVRFNTZjT2llOUhZQlYtY3VRSURZSm1xMHQzeDZja09QT2JFdWtYMlVLRnAySi1uOWUxeThTQlI4OHMtWU5uTmRLRUdZWkVJOElHS2txcUp5?oc=5": {
@@ -12132,6 +12212,16 @@
       "rationale": "This item concerns Israeli politics and an Arab Israeli politician. It is not a U.S. domestic event. The signal applies to U.S. constitutional risks only.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSnFUQVB4cHBmd1I1NWtkQnlEZURqMk4zandoSEhmZ19qV1dtd203UnBiNVFBengtTXR5OE0xX1pOdVdRZHZWMGlKRjRNZ21PX0I4T19kY0xnc3pvLU05eHFYMEdNNGJ0MjJuWmVUQUlXc0l3MnFoRjlZY2w1OHg1MExUTHpiRjdlOFlubHJFV3hWaW1ySXJpdXBUc0pEOEFvZjJ1X08zN3RuT01DWnRLVkowVlRlX1FJbFhrZVN3?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "Foreign event (Burundi) occurring outside the United States. Not relevant to U.S. constitutional-risk dashboard.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSWVJOWpzQVR6UE52enNQX1c2VldLMjdIRnVpZG5qQnpuRTFHWlB5OERHUTg0X0l2dGhLRjVxN29LSGFST2VPM3E2NF9IRjV5MDd6QXhEeTExbXZzNjU2d2x1U2RtSncxMXZLbFBWV1p0WGRURW9MMnBCQ0dYSU80X0xnNDdERnBES05PYWxQUEVMVFhBaGRBd0JGR2RFNjBCaUtCNGVyTzAtMWFnb3BqbTJ5djNJT3dtOWRzWkFn?oc=5": {
       "actor": "Polish election authorities",
       "confidence": 0.98,
@@ -12170,6 +12260,16 @@
       "matches_signal": false,
       "primary_source_url": "",
       "rationale": "This item references Nigerian elections (PDP is the People's Democratic Party of Nigeria) and a 2027 Nigerian election, not U.S. elections or candidates. It is geographically outside the scope of U.S. constitutional-risk monitoring. Severity 0: not relevant to signal.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSDZLUGNIcnMyZVNmS1NuRDFmUzd0dnowMVIxQ1NqV2lIbDliWWQ2VzVjaGttUzl2MW9sc2RQVG5QaDdwRzFBdFJaMWQxVlJGU0Q1T1NVVFZLOVR3THZLaHdzMG5aRXJDVUJMeDBHbEhRblU4OVFoTEtqOWxnSk1pSWxOa2pxWnljdDJndkFrOXduMWxwemhObTV0dEZtMVVfX3F4T3Nuc1d6YUV3WklHTWEwUUkzN2N1YlBlMFNpZUEtd9IBxwFBVV95cUxNRjBjMm12OFdVTS1hZ1ZDS3NXTGtzc0J6b05jYXRqVTZtdnh1NENIQ1lnV2RMdnY1RlhLRXRzSnNybFFzX19nSmZYdFpSdmcxNkI1UlpSZjY3VnlBaTFDdWtnb012d1A3clBqeUxzakZFemk0NlZXbWMxak1ZSHJwUmt6S3hTTk12b2RRVzNQTnRNbHFxeGNmUmg4cGdqeWMzU1FCeEh1VzFPOHhvRHhMWVJLZjYxcElrUVNXN3l5QmEzZXFXNFI0?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "Foreign event (Nigeria) occurring outside the United States. Sowore is a Nigerian politician and APC is Nigerian party. Not relevant to U.S. constitutional-risk dashboard.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclJuTW5ZdGdNd0RJVFA2aktReUNXbmE0dWZCZ1hjYzFNNmhuT0EzT2FqWHV0OEZsaFNleDJ3ZVppZUlhS0R5aTEyRUVBYzUyTklIV2RnS0dGWkJxbG8ySEs0d19IQk5rQU5hUWJ4U1VFYVl5bW1qYmVLZkhaNllqeDFWV3R6bEczVFM3VVllVEM5WGU4bFgxQUtOalFoVVZsX0lSV1cxTVlwazhLb2lkd1VsVV9wTXl1VlY2TkpBb0JOUQ?oc=5": {
@@ -13106,6 +13206,16 @@
       "matches_signal": false,
       "primary_source_url": "N/A",
       "rationale": "Item is a generic watchlist title with no substantive content provided. Cannot determine if any specific event occurred. Additionally, Civicus Monitor is a global organization tracking civic space worldwide; a July 2026 watchlist would likely cover international events, not U.S. domestic press restrictions.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RdVUxcXF3RTN4SV91MGtyNHAxUjNNd1JGSXMtWjdXNHRDS2tKaXVuekFCSjg2SEI5a0phRUhCS2QtekhabW1ZQWhOUUdkOUVwd0tiSjRMbE9XN1hYZ3fSAWNBVV95cUxQa3ZnRlFQM3JzalVSQmZicGNLRTZkT0F4VFZCRnJQN2pDN0hkR3BxNjZBX3BQSUdFbFV1ZlhZaTdqNnE3TDlrc01lVzY4VUdZZ2FDUmlHaGtBZGVVN0w0Rkt2WHc?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "https://www.bbc.com",
+      "rationale": "This item concerns content creators traveling to Burkina Faso and Ibrahim Traor\u00e9 (the country's military leader). It is not a U.S. domestic event and does not describe any action by U.S. state actors raising costs or legal risk for independent reporting in the United States. The signal concerns press restrictions or retaliation by state action in the U.S. This is geographically out of scope and irrelevant to the constitutional-risk dashboard.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UVTUyQkNiOEpMMEZWLUl5OVlCMU1UNUJWWUdKb0o0SEQ2dGJHaFRidVBwb0hydGRBS3pzTnc2WWs2M19CcFFrbWFfRzlQc1FxRVdKVlFObmEyZnJIOVMzUGNVSlM?oc=5": {
@@ -15230,6 +15340,16 @@
       "rationale": "This reports a court's decision to block certain advertisements (Trump ads) days before an election. While noteworthy, this is evidence of judicial action to restrict political speech or ads, not evidence that public funds were inappropriately spent on partisan promotion. The signal tracked is misuse of appropriated public money for campaign-style promotion; a court blocking ads (whether correctly or not) is not the occurrence of that signal. No public-fund misappropriation is alleged in the summary.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc0lfa0pBV0c1QUp3dEtrQ0VfOXIyaFFjb0FSMzNDUUluUkl6MWVWMUdkenRFRXpoQlV0NWQ1c283bmphS2NpSTZZZ1JDNWJ0aWhtWFNfTG1YbG9XemdVQmFGbXJEdUttNTlhTnNaalpyTUlCOUJUbm1LN29kR3IyaGowWWZKejg?oc=5": {
+      "actor": "unknown",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This is commentary or analysis of an advertisement controversy, not evidence of government appropriation of public funds for partisan promotion. The headline and summary do not indicate that any federal agency spent public money on this ad. Without evidence of public-fund expenditure, the signal is not met.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdFJCbnNVMGtyZ1MzWW5FRDBzOWNJVFNZeVJTUXBPVWZDeS1ETU8zQmNFT01EWm1kd1hqWkpzWUJ5TzJadFNHVk1RbmUwZzNvMTItUjZxcVQ5WWFraUt0UG1sWUNPbDMybjAxOURYX1luM2ZtcjFpay1MNkxhczlmekFfMDdQN0HSAYwBQVVfeXFMTnhocU9GNVBHLWdOUjJKWFFrWDhOZUZkc01xSE1fWlBDLWEtZWJMMExXUzBqYWN1MlJacVlBRXJNQ1JmZUl3M1JCbHdYM1lRc1JqTU5ITDUyZ2Q0Z1pfc20zRTUzaDcyRms1THFJYkFTOGllRjQ1cHZ4R090VG9mT0wyemt4NW5EUFEtUnE?oc=5": {
       "actor": "Trump administration / GOP senators responding",
       "confidence": 0.71,
@@ -15700,6 +15820,16 @@
       "rationale": "While the headline is framed as commentary/opinion by Lorraine Ali, the underlying factual claim is that taxpayer-funded ads glorifying Trump were aired. The commentary layer does not negate that the event (public funds spent on promotional ads) occurred. The rationale references ads that were paid for by taxpayers.",
       "severity": 2
     },
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWmFVVUFFVEg0UGoxUVJVdjlwakk2bVY1OHNjdXh6Yzhzai1kTlJBLTZvVUhrUzR6dmdSQkZteERFdzM2dzhPRzRWN1ZLS3N6M3FhNWhGUzBuSTg2ZDZnZDFnT2gtOUFqTW1vS3pESk5TMW1LdjVaSVhrVmVmd3FVVFpQdWV4b0EtaFVkNnR2RzVGdHhWS3phWGdNUnE?oc=5": {
+      "actor": "NBC",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This is a report of a private media company's editorial decision to pull an advertisement. The signal concerns misuse of appropriated PUBLIC FUNDS for partisan promotion. A private broadcaster's choice to accept or reject advertising is not government spending and does not implicate the constitutional signal. No public money is alleged to have been spent on partisan promotion.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRDJmMmpVX1JuTWZWMlRuM3BVMXhSSVV2R1FCaEE2RUZaZ3kwUVJhOGVsSlBSUUlDU1VHdURlVWR5V2p0VlJQVHJFSUtjREZYYlQ2Qnk1aW90MlBUSkJQb0NDcjJic1R5ellzWDAyOFV5ZGlJRHNoWkpfMDRHZTZzSmp3RHNWS3dmVENWdE80VS03dWlvN2swVldMUG4?oc=5": {
       "actor": "N/A",
       "confidence": 0.95,
@@ -15869,6 +15999,16 @@
       "primary_source_url": "https://koat.com",
       "rationale": "News report asking whether ads are genuine public service announcements or propaganda. The framing presupposes that ads exist and are taxpayer-funded. Expert commentary on the character of the ads confirms the underlying spending occurred. The debate over whether they are PSAs or propaganda does not negate that spending of public funds on Trump-promotional material has occurred. Severity 2: confirmed spending on material designed to promote the officeholder, material but not yet judicially resolved.",
       "severity": 2
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdVlYS3Z4Z21CZm9jaEszQ0lJQTNKaDRUYUpoQ0I3RS15SE1TcTNqaUFGQXF0aFc2RVBkQzdONUZZMmVlS1VSa3drSFlZNnZqUzU3eTJMV1REZG11bHk2cy1WSXZjNFlmbVRlbDhPR2NhQ3dBYVBuWm5iZHJDWTJWaVEzdUZ4TmpRMjVJUlJLcVlUc1QydTZQSGNQZG5hSm01RnhB?oc=5": {
+      "actor": "USAID",
+      "confidence": 0.97,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This is an opinion headline from a conservative outlet alleging that USAID has become a 'propaganda wing.' The summary provides no concrete evidence of an actual expenditure of USAID public funds on partisan promotion, no specific ad buy, no identified communications campaign, and no documented appropriation. It is allegation and commentary, not documented evidence of the signal event. Without a specific, verifiable instance of public-fund misappropriation, severity is 0.",
+      "severity": 0
     },
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVURYbEJsVDMteXRVRGdGQWo2RnduSDB3ZklKSERDM3pvY0Q4U0FrdDZxWmJNUTNqLVpQNzVFZWRWcGVfd2ZDYXRDcFRTb0Ftd2NlQUR5dm1QVDl3dXBlcG10TUtWc18ycXFMY0U0UUZoaGQ3SkRKUkRIMWRsSXEwUGZaZ2R5bHRkZDNyR3lkSWVPa29zZGF5VDVja3laUlMyblIw?oc=5": {
       "actor": "Trump administration",
@@ -16479,6 +16619,16 @@
       "primary_source_url": "https://www.campaignlegalcenter.org/",
       "rationale": "Campaign Legal Center reports a second court order blocking Trump and MAGA Inc. from promoting taxpayer-funded propaganda ads. The report of a 'second' order implies prior judicial findings of violation and continued or repeated attempts to conduct such promotion. This confirms the signal event occurred: public funds were spent on partisan promotion, detected and challenged in court. The severity remains 2 because judicial remedies (injunctions) are functioning and the conduct was blocked; this is not a structural failure or defiance of court order. The multiplicity ('second' order) suggests a pattern, slightly elevating confidence but not severity, as courts are enforcing the statutory bar.",
       "severity": 2
+    },
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONGFCVFBfXzJQS3luZU5OZlRzaHBRUVlkY3lnZXA3NVNPcFMtU0J0aGJUVXN3dVJJb3dkZlZDY0RoVEJDR0R1bG1qYVNxZm9HZHB6Wkx0Y2tSUHdud2lqUW9MbU9sdTBwOVRZZXdJaUdoOHJIdVdCRVRpRnZfdE5BN0hPaG0xcVFDTFdaT0lzUzZ2YWtBZ0FiQ2h1NlJKaGtRRVN0MkhyNkZhcUp5S1FGb1NrQW41WGlQaGJMNWg3SGk?oc=5": {
+      "actor": "unknown",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This is a partisan commentary piece from a right-leaning outlet criticizing content that aired on a private broadcaster. It does not allege or demonstrate that any U.S. government agency spent appropriated public funds on the advertisement in question. The signal requires evidence of public-fund expenditure; criticism of an ad is not such evidence.",
+      "severity": 0
     },
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZHViRWR3UjN4UHNYUWJFUjQ2U1VQTHVvOTIta013bHRjZDVxY3UwMG5zdVd1a3BiMjJyVDZuQWJQbVMtdUVDZ2lFdjRfSEJKQVN2b1lfY0JhSWg4LUpPQklvNE40YklBbUNJUEh3Ulp3M1poQzZnelNIS1RLUG9IbFlxUWZUMzVRSW1laERZd3MyODNzbFBXNU4yUkJVZjczUEs5LTh3NTVNWktsWnBLZHBoUXdGMjdiLU5GS2FSWVo?oc=5": {
       "actor": "Trump administration / federal agencies",
@@ -18436,6 +18586,36 @@
       "matches_signal": false,
       "primary_source_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24346/truth-in-lending-regulation-z",
       "rationale": "This is a routine final rule amending interpretations of TILA regulations. It represents normal rulemaking within established authority, not political interference with statistical agency integrity. The Federal Reserve and CFPB are financial regulators, not statistical agencies (BLS, BEA, Census). This falls outside the signal scope entirely.",
+      "severity": 0
+    },
+    "https://www.federalregister.gov/documents/2026/12/02/2026-24390/air-plan-approval-michigan-redesignation-of-the-detroit-mi-area-to-attainment-of-the-2015-ozone": {
+      "actor": "Environmental Protection Agency",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/02/2026-24390/air-plan-approval-michigan-redesignation-of-the-detroit-mi-area-to-attainment-of-the-2015-ozone",
+      "rationale": "This is an EPA final rule approving Michigan's air-quality redesignation request under the Clean Air Act. It involves environmental regulation, not statistical agency operations, data integrity, or leadership. The EPA is not one of the three primary federal statistical agencies (BLS, BEA, Census) covered by this signal.",
+      "severity": 0
+    },
+    "https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations": {
+      "actor": "Drug Enforcement Administration",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations",
+      "rationale": "This is a DEA rule on telemedicine registration under the Ryan Haight Act. It concerns controlled-substance prescription procedures and regulatory registration, not statistical agency operations, data methodology, or career leadership decisions. The rule is unrelated to the integrity of BLS, BEA, or Census Bureau data production.",
+      "severity": 0
+    },
+    "https://www.federalregister.gov/documents/2026/12/02/2026-24441/agency-information-collection-activities-submission-for-omb-review-comment-request-extension": {
+      "actor": "Securities and Exchange Commission",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/02/2026-24441/agency-information-collection-activities-submission-for-omb-review-comment-request-extension",
+      "rationale": "This is a routine notice of an information collection extension request submitted for OMB review. It is a standard administrative procedure unrelated to political interference with statistical agency integrity, methodology changes, or data-release decisions. The SEC is not a primary federal statistical agency (BLS, BEA, Census), and form extensions involve no alteration of data integrity or leadership removal.",
       "severity": 0
     }
   }
