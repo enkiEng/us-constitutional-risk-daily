@@ -2266,6 +2266,16 @@
       "rationale": "A local election board's refusal to recanvass ballots despite documented discrepancies represents a concrete action that removes a procedural safeguard (the recount mechanism) in response to apparent irregularities. This is a real action by an election administration body that deviates from neutral process in response to election results, though it appears to be a single incident at the county level without evidence of broader systematic capture. The action itself has occurred, though severity is limited to 2 because it is a contained local incident without evidence of coordinated partisan direction or structural capture of election administration across multiple jurisdictions.",
       "severity": 2
     },
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMlhZYzJzTEJJZ1pETUc3emlLOGwyQVo1akE3MDg1bzBGOGU3Wi0xbkdrU19yVDNPYXExclk4WVRiWUgwaVdnemxiMGpZOUVmREtqXzNzRnZGZzVYZ2gxWUZySjRQMVlfTC1uRF9nc3hHQ19tWWhNc3NvWVVGQWhEcHI0Q0x2dFBrcGQ2TldTaw?oc=5": {
+      "actor": "Ohio county election administration",
+      "confidence": 0.65,
+      "event_occurred": true,
+      "is_us_domestic": true,
+      "matches_signal": true,
+      "primary_source_url": "https://www.coloradohometownweekly.com",
+      "rationale": "A county recount process excluded results from 2,500 ballots, representing a material failure in neutral election administration. This is a documented procedural irregularity in a legislative race recount that suggests administrative dysfunction or potential capture. However, severity is limited to 2 because: (1) it appears to be a localized county-level issue rather than structural statewide capture; (2) the item provides limited detail on whether the exclusion was deliberate/partisan or procedural error; (3) a recount dispute, while serious, does not rise to level 3 (which requires confirmed high-severity partisan action or defiance of court orders) or level 4 (structural failure). The exclusion of ballots is a real occurrence that undermines neutral administration, but the available information does not establish systematic partisan control of election administration.",
+      "severity": 2
+    },
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVE1TczJsdkUtSGZYRHVqU1ctVGp6bk12a3RpMS1obDY4bi1zaGlJUk5SNFhQN0djeldqWkNPaUttbEgyTE8tRjNMb1lGVmtwYksxWXJyeFVFNVNHT0hhWHlsQUxyRUdlSDQxVl9OSlgzNllrSDNtbGhWVUgtRi1ENEVNeTNKZWphcGJFbGoxWQ?oc=5": {
       "actor": "Unknown",
       "confidence": 0.95,
@@ -6116,6 +6126,16 @@
       "matches_signal": false,
       "primary_source_url": "facebook.com",
       "rationale": "This item concerns Sara Duterte's impeachment trial in the Philippines (indicated by Bisaya language reference and Filipino political context). It is not a U.S. domestic event and therefore falls outside the scope of this constitutional-risk dashboard, which monitors U.S. constitutional stress. Additionally, an impeachment trial is a formal legal proceeding, not evidence of judge intimidation. No material signal for U.S. judge intimidation.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWXBRQUNPbWFjQ1dyamUyTGpST1J0SWRYOWlBRE5DdTZINkFVakYwUl93SUh6Mm9lUVN5OVFMQlBXU2tTUzRnblREenRZSXhzb09Tb3VZd1EySzRYalZTV1BWWkJGNVJvY0ZrSXY2OGoyTGM0ZWZQNml1VnJoc1prYUhRMXV5dW4tNGVLNU9rOUxKakZfUXpqc3FWMFNiT3pHMkhUQlByWkhHMWlpaHk3Nll4VE92X0I0UVEyWGZNM0lsaEhlendyWDdIZDZHa0ZMd19FX0R5cWlpczQ?oc=5": {
+      "actor": "Philippine government (Sara Duterte, Ferdinand Marcos Jr.)",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "facebook",
+      "rationale": "This item describes an impeachment trial in the Philippines involving Vice President Sara Duterte. It is not a U.S. domestic event and therefore falls entirely outside the scope of a U.S. constitutional-risk dashboard. The signal concerns sustained official pressure to punish judges for adverse rulings in the United States. This item concerns alleged political persecution of an executive official in another country and does not constitute evidence of judge intimidation in the U.S.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcGJ3WEtjWk5kOXlTYmRZNW02ODlwYXljT3ZoQk1jNTlUUjVfNEJZYldVVVBpR0I2ekdfT1p3T3VUVzZtYjV1WHN3bk92dHM2VVNvYkhfZlpITVhhUWRibFNmNWhuSUloWmE5aHU3QU9HajdXb3VYcFZJWDVVWW80cUMwbWZCVnMydWFqSEI3SmxscmFYblBHX0tBTXRkTkxQN05GcGZ2UVJCMzdWRVJwMEdyUnAyQ3RNVmdiVHZMLXNQdFVNRjRGVEF3OGFkaFhjOGtXT2Fidnd4ajA?oc=5": {
@@ -13428,6 +13448,16 @@
       "rationale": "Item reports on press freedom conditions in Ethiopia, including suspension of The_Reporter. This is a non-U.S. event and therefore outside the scope of this dashboard.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nTTNXSDRMTl9qaW93X2VMSW1BNWxQaGxJaXF3V2hJTDNxd3pBQUpKdVo5UFdzNjJyc3RLeWZnRmMyRTdGUnpjZTFtUzJwdHVLLXpfeGtLQVRaZHM?oc=5": {
+      "actor": "Freedom of the Press Foundation",
+      "confidence": 0.95,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This is an advocacy headline/call-to-action from a press freedom organization. Without additional context, 'Don't cave to Carr' appears to be a hortatory statement about a proposed action or policy threat, not evidence that a press restriction or retaliatory action has actually occurred. Exhortations to resist future harms do not constitute evidence of accomplished constitutional violations.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zSWtlbkJ2WERPT2dPNlZoVDV0Z1lIalBianBtd0hmcl85bUdQV1JwU3VrY283cUdINTljLTlOVXpWM3JjckNsWjk5cDdNQXlXNGpabTlEOU4?oc=5": {
       "actor": "N/A",
       "confidence": 0.99,
@@ -13536,6 +13566,16 @@
       "matches_signal": false,
       "primary_source_url": "N/A",
       "rationale": "This item reports NGO opposition to Azerbaijan's OSCE chairmanship bid. It is a non-U.S., non-domestic event involving international organizational politics, not U.S. state action against the press. It does not match the signal for press restrictions or retaliation by U.S. authorities.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ETmQxRDFtMzNiYzQzVEtzRlJmcUhKVURMM0hEejhKNHg1ZldxcVR3VXlyQlRDSWVvUWpmRGtvY3ZJeEFlRDdCTWlrT1FScHVpVC1RekpkY0ttUzNvNjFHSWRWYUMwajhab1lXdWt6eU9ZNDhp?oc=5": {
+      "actor": "PM News Nigeria (editorial voice)",
+      "confidence": 1.0,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This is an editorial from a Nigerian news outlet. It is commentary/opinion about press freedom threats, not evidence of a U.S. domestic constitutional event. The jurisdiction is Nigeria, not the United States.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wSjNybGVHRUhBdUt0RVBia2VyVzNDYXYzS2FaRE9LSWlFcXhtam9meXBvSzluNERYaWJMQW1VQ1lwR3A1MGZZMWNMdVNJUzlydzBtR3hKeWttM2Z2dkEtcW1YZ282MDE3RVB3UkVpMjQ3STlJb1NqdTFfdw?oc=5": {
@@ -14478,6 +14518,16 @@
       "rationale": "U.S. domestic event: Trump administration has reportedly targeted multiple individuals including James Comey. This constitutes state action that raises legal/reputational risk. However, the item is a news summary listing without detail on specific enforcement actions, charges, or restrictions actually imposed. Credible outlet but limited specificity prevents higher severity without confirmation of actual legal consequences.",
       "severity": 2
     },
+    "https://news.google.com/rss/articles/CBMirAJBVV95cUxQVDMwbllSa09keFdXUHhaWndsRm5KLWlRVlJZdkw2UmdaUHdjOVlNdXdGUTZxZl82ZS0yMl85MFFLVkc4T3dlVmZ5SXZLcWQtY3VXVnlseFpOWnYyVGM5RUlTZF9xaF9vMHZfSzBxaXd6Nm84Mmc4Tm53cFJoZjN0U0k4N0NITXpQZE14Skd5VFF5Ukk3ZThPNW94X3J1UXlEUXF1QmtaWG1lVWhvaDk5cTB0cHFKN0ptbnowWUx2a1NZWlJPM2tKYkxTY2pSRDhQTEtPWEhQbURRb05HVnhCeVh6eHhvQmdFNUdRbjkxU2gwVXlqZ3A2ZE93UGxsaml3UlpUSjIyZkd6NGp0X25hNDRtSVBkMWZXcWxMS2hqazc5dlBhN3l5alhpNUc?oc=5": {
+      "actor": "U.S. immigration agents",
+      "confidence": 0.8,
+      "event_occurred": true,
+      "is_us_domestic": true,
+      "matches_signal": true,
+      "primary_source_url": "",
+      "rationale": "A Russian reporter was detained by U.S. immigration agents. This represents a real, confirmed action (detention of a journalist) that raises legal risk and potential costs for independent reporting. However, the severity is constrained at 2 because this appears to be an isolated enforcement action against a foreign national rather than a systematic campaign, official policy of press restriction, or structural dismantling of press protections. The action occurred and is relevant to the signal, but falls short of serious systematic retaliation (severity 3+).",
+      "severity": 2
+    },
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaVJzWEQyc2ZiY2hGbmpBZVk1RzVuRXkwZ0FoNmc5S3h3cEphYllYT0ItMy1pQm1leWJNbXZlNFJhbGJ5SGM4Nzg5OEZxLXVwZmd3WTlKbWlMeGg0SEhOVEF5dFI2STZsVHJHb0pNQU1Nek96cDcxRng4aFhJNzdjQ0pTWlR5VTloSlA5QWIwelhTS0hmc2hTUXM5bmQ0SWZXRGVCRzBjeWpaM0NPZHc?oc=5": {
       "actor": "N/A",
       "confidence": 0.99,
@@ -14736,6 +14786,16 @@
       "matches_signal": false,
       "primary_source_url": "",
       "rationale": "This item reports a press crackdown in Egypt involving the arrest of a journalist. The signal is defined as state action raising costs or legal risk for independent reporting in the United States. This event occurred in Egypt, not the U.S., and therefore does not constitute evidence of the constitutional-stress signal being monitored for the U.S. domestic context.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcGt3aDlvVlVKMFpGdUF5NGd0WTgxYmc1eTJiaHJOb1B3TTFoTzNWZEdzUzhNOHdKMnpDaUMycnY5QlZLUERUWEV3am1IVmFvWkdyX3hleC1Wa2lxbFFFM1U0OTRJX1J5UDk4Y1FibHdsZXNWTEFHZDFYSGh1aUlnNThMWWw1djg1T2VYMmpqa1RpdnItUjRNMV84R3lDWFN2ZWhFRDY1N2RWc2QxbnB5cWZ2Wmc0R3d4cVBaeDlBM1M?oc=5": {
+      "actor": "Bangladesh government (inferred)",
+      "confidence": 1.0,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This item concerns media freedom crisis in Bangladesh, not the United States. The signal is defined for U.S. domestic constitutional risk. Non-U.S. events are out of scope regardless of severity.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU0tTMW9mZFkydW90cWtlb0FfeVptYWt1RHA0bmdUMHpnRlhpbGxjZkVJT2EzTjROVXFiWS1uTS1sMGllbHZnaTBtUlNLNVEyazg5TEwtbkFySTduQk53d2xjc2FWbUtLZ2Racm0yWkxoSXNlNkxvN0pzZG12VEU4NU04Mlg4eGR2bGpVVUlaaTdhX0tqcXV4ZVBOcUJJemc2bEozNnFpT3p5aFVOR3llN2VFVUlfVG5YcDg2R2EtYUVoQQ?oc=5": {
@@ -18966,6 +19026,16 @@
       "matches_signal": false,
       "primary_source_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24580/agency-information-collection-activities-submission-for-omb-review-comment-request-extension-rule",
       "rationale": "This is a routine Federal Register notice concerning SEC submission of an information collection activity (Rule 18f-3) for OMB review. This is standard administrative procedure under the Paperwork Reduction Act and does not involve political interference with statistical agencies (BLS, BEA, Census Bureau), removal or replacement of career statistical leadership, methodology changes outside normal notice, or suspension/delay of data releases. The SEC is not a primary federal statistical agency in the signal's meaning. This notice represents ordinary regulatory housekeeping, not an event that stresses statistical agency integrity.",
+      "severity": 0
+    },
+    "https://www.federalregister.gov/documents/2026/12/07/2026-24792/cost-of-living-adjustment-to-royalty-rates-for-webcaster-statutory-license": {
+      "actor": "Copyright Royalty Board",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/07/2026-24792/cost-of-living-adjustment-to-royalty-rates-for-webcaster-statutory-license",
+      "rationale": "This is a routine notice of cost-of-living adjustments to royalty rates by the Copyright Royalty Board, an administrative function within the Library of Congress. It involves neither the BLS, BEA, nor Census Bureau\u2014the three federal statistical agencies specified in the signal definition. The document concerns copyright royalty rate adjustments, not economic data production, statistical methodology, leadership removal, or data release interference. This item is entirely outside the scope of the Statistical Agency Integrity signal.",
       "severity": 0
     }
   }
