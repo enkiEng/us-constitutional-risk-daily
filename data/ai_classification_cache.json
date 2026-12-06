@@ -1256,6 +1256,16 @@
       "rationale": "Live election results coverage. Routine reporting on outcomes, not evidence of partisan capture of election administration.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSnlaTEIxUHVrRmRyQVBoNnZZU3JSZVVYX1ROTEhqeUNtVFNGc0VBSFpfZXcwb1l6WkFpU3gxTVFiNHFnak52bVZrYmstaWt4MXlEbXJHQXVKbjdSeW83Y2JrNVRZZ1l5VGg3LS05djZNS21Wb0FwVHY1V1paX01uQ2hRajc4WXBBOFlUcS11dXJ6TlQ0TTVHaFhkRFp1aUhDbTBLZkZpMXBDQmhVZHFOeFhtOWZteDVRWUxQOXFteVBzS056NGtEczlubS1oWE1hNVJDVEZnOVRadGM?oc=5": {
+      "actor": "North Carolina State Elections Board",
+      "confidence": 0.85,
+      "event_occurred": true,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "A state elections board censuring a local official for a social media post is a disciplinary action by an election administration body. However, censure for social media conduct does not constitute evidence that election administration has moved from neutral process to partisan control. Censure is a routine administrative remedy. Without evidence that the board acted in a partisan manner, that the censure was politically motivated, or that it reflects a broader pattern of using election administration authority for partisan purposes, this is at most a weak administrative action unrelated to the signal of capture. The signal requires evidence of partisan control of the electoral process itself, not routine personnel discipline.",
+      "severity": 1
+    },
     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRGpZalZEVFBBcWgyOG9KakozUkpWVEktNXN2eVQycUM3RXY5TDZacXB2UjBwd1FIeTRNY2xDc3V6Z0VSeVdFc3BGaXNHeFBlcllvV05mZ3hEQ0ZtMzFCSUFLbzFrZzZJVmM0NFBBcTdDZ0NHa3RBNDRvOG1LUGl5R1doejJfQlY4eFJBT1EzajBRa05acDMyTTB0UjRVYzJqTXQxWnF0VDBPcUF3Yk1mZjBPclltQTZSNzI4cVVqWFZrV0tMalRxcWVaVFpVemJZbUhXOS1uT054LTA?oc=5": {
       "actor": "Trump administration",
       "confidence": 0.92,
@@ -2615,6 +2625,16 @@
       "primary_source_url": "",
       "rationale": "A federal judge issuing an order halting threats against election officials is a judicial action protecting election officials from intimidation. While this confirms that threats against election officials occurred (a real event), it does not match the 'Election Administration Capture' signal, which requires evidence that administration moved from neutral to partisan control. A court order defending officials against threats is evidence of external pressure on election administration, but not of capture itself. Scored as event_occurred=true but matches_signal=false.",
       "severity": 1
+    },
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeW9rVElEX2hYVG5IMEY2U1FyQjJ2RzdrMDJ1NnlacXhJNm1tT1o2UUctMHZoSTNXamVFdWphVlhET2VNSjRrWWJIb0NQejBxSFpLTDJKdFhTb2tQaG1xdFdScHVaYWNrWl9qbjlGdWpReVJZbGNJWFFaZnlqekVXVHAtZGhLeFNfbU53NHRvcTlXajNzMU1RWDM0aVMtY1k?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.99,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This item reports a social event (a gala hosted by a private individual at a golf club) with no connection to election administration, partisan control of election processes, or constitutional stress. It is entirely irrelevant to the signal.",
+      "severity": 0
     },
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOGN4MFVZRldkWjExRlJJSVg0ekpyaTRodG9udXVzVzhCQVhSZU1zTDJvOTNyMnNLUXBhRG1WR0tOUWdJUC05cEJ4SFdNMWI5am41VUFaSmRGX1E4TERGWGhneWtNcHJWSHdjamFjRG52SDgxYlRrZ3A5aS1xVm9ldHRvN0M5MzF0OW45Z01rWFdYUEw5RkFFRXRHX3p5NkU?oc=5": {
       "actor": "Schumer, Jeffries",
@@ -6348,6 +6368,16 @@
       "rationale": "This item reports on impeachment proceedings against South Korea's Chief Justice Cho and a meeting of South Korean court chiefs. It is a foreign event (South Korea) with no bearing on U.S. domestic constitutional risk. Outside the scope of this dashboard.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OeXdXVkxBaU9wSVVicVB5dDVRb1NXbV9BN0d4S0VsSHRBeVZWQm5LTXVlMHhyTlpjaThub2V0dWpKTjBhbHJ5Z1B2VG1TdGxKSGpvZFdxTng?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This item is about South Korea (\ud30c\uc774\ub0b8\uc15c\ub274\uc2a4 is a Korean news outlet, Cho Hee-dae is a South Korean Chief Justice). The signal requires evidence of judge intimidation in the United States. Non-U.S. events are out of scope regardless of their structural similarity to the signal.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wcnh1Z1did3d3ZEhDZmFyT1loRURNTC1lRi1BNk5sNVV6bHlOR1RHZW5LaTczTVJOb050cGI4ZllnWmF1enVOTmY2Ny0tS0RaVGJ6OHVuOUQ?oc=5": {
       "actor": "N/A",
       "confidence": 0.98,
@@ -7290,6 +7320,16 @@
       "matches_signal": false,
       "primary_source_url": "https://www.damemagazine.com",
       "rationale": "This is opinion/analysis commentary about proposed congressional powers, not evidence that jurisdiction stripping has actually occurred. The headline frames this as prescriptive ('how Congress can') rather than describing a real action taken. Without access to the full text, the summary alone indicates this is editorial or analytical piece discussing hypothetical legislative options, not documentation of an actual effort to remove court review or a real change in legal authority. No verifiable constitutional-stress event is demonstrated.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMk1iRkV1a1V3dllUeXlqLXJGelRld2pjaWhMRGVqbmxtOVh3VENQN09YWXZZVUxRNlNKTGl5RWxFT1NSMFRBekJBN191aWNzTXAwTVlfWHJUVVhiY1JuWEFFd2FEZko5Y0RWOVMyd2xZRzRsbGh3ZmQ1OUotUUZnbVRNUUZrTm1ycWZ6VlJpbno?oc=5": {
+      "actor": "Supreme Court",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This item reports a Supreme Court decision upholding a travel ban proclamation under immigration statutory authority (INA \u00a71182(f)). A court's substantive ruling on the lawfulness of executive action\u2014even if affirming that action\u2014is not jurisdiction stripping. Jurisdiction stripping involves removal of court review itself over a category of disputes. A decision on the merits, favorable to one party, is the opposite: it is an exercise of jurisdiction and appellate review. The item contains no evidence that courts' authority to review such proclamations has been removed, limited, or stripped. This is a routine (if politically significant) application of existing judicial review to an immigration matter.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTmFlLXB5Zk1MM0JqVGV1TEN5NHBidE10b1c0azU0NFhuMm0xZE1uaUgzZkRXUndWT2lveEd5WlpKa2tsYlFyVXdDR05iVFpDWGJGNFR6NzgydWtMSmdUZjBnMUhtU09lRzdySm9rbENfRVFtdWpuZThRVzZ6dFhKLThFTGdtcm1zUF9uc3A2cXVLd9IBlwFBVV95cUxPSzdCTGdJVkJBbWFPRmFZSUJoLUQ5M1c4emozYXFSUERzTUV3OXNaYjVVNmNDRTBIdkl3MHVudG90N3M1Z2tfeXNhcGIwLVRFNmRXQkFXT1Z2ajZQYXNQdFpHb3dZSXdOdmI5TV9LcTVkdTZJZDFIUkMxc1JjckI2X01MM3ZkNFlIbThmSnRUTGduMWFXdFhR?oc=5": {
