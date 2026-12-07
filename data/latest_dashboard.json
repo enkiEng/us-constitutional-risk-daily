@@ -1,6 +1,6 @@
 {
   "attempted_queries": 25,
-  "average_7d": 12.1,
+  "average_7d": 14.22,
   "band": {
     "description": "Repeated norm-breaking attempts, but institutional checks mostly holding.",
     "label": "Elevated Strain",
@@ -9,8 +9,8 @@
   },
   "confidence": "Medium",
   "data_available": true,
-  "delta_previous_day": -2.0,
-  "delta_vs_7d": 5.59,
+  "delta_previous_day": 1.0,
+  "delta_vs_7d": 5.11,
   "domain_breakdown": [
     {
       "avg_severity": 1.0,
@@ -20,24 +20,24 @@
       "weight": 22
     },
     {
-      "avg_severity": 0.6499999999999999,
+      "avg_severity": 1.0,
       "id": "judiciary_rule_of_law",
       "name": "Judicial Independence and Rule of Law",
-      "points": 2.4374999999999996,
+      "points": 3.75,
       "weight": 15
     },
     {
-      "avg_severity": 0.43333333333333335,
+      "avg_severity": 0.31666666666666665,
       "id": "opposition_pluralism",
       "name": "Opposition Rights and Political Pluralism",
-      "points": 1.5166666666666666,
+      "points": 1.1083333333333334,
       "weight": 14
     },
     {
-      "avg_severity": 1.0,
+      "avg_severity": 1.3333333333333333,
       "id": "executive_constraints",
       "name": "Executive Constraints and Emergency Powers",
-      "points": 3.25,
+      "points": 4.333333333333333,
       "weight": 13
     },
     {
@@ -62,10 +62,10 @@
       "weight": 8
     },
     {
-      "avg_severity": 0.825,
+      "avg_severity": 0.65,
       "id": "federalism_oversight",
       "name": "Federalism and Legislative Oversight",
-      "points": 1.65,
+      "points": 1.3,
       "weight": 8
     }
   ],
@@ -85,9 +85,9 @@
     "legislative_oversight_obstruction: courtlistener: HTTP Error 401: Unauthorized"
   ],
   "formula": "domain_severity = max(mean_signal_severity, max_signal_severity - 1); domain_points = domain_weight * (domain_severity / 4); total_score = max(sum(domain_points), active_trip_wire_floor)",
-  "generated_at": "2026-12-06T12:27:40.199478+00:00",
+  "generated_at": "2026-12-07T12:30:16.426708+00:00",
   "methodology_version": 2,
-  "previous_score": 20,
+  "previous_score": 18,
   "primary_sources": {
     "documents_confirmed": 2,
     "documents_fetched": 8,
@@ -98,9 +98,9 @@
     "signals_queried": 22
   },
   "provisional": false,
-  "score": 18,
-  "score_raw": 17.69,
-  "score_raw_pre_trip_wire": 17.69,
+  "score": 19,
+  "score_raw": 19.32,
+  "score_raw_pre_trip_wire": 19.32,
   "successful_queries": 25,
   "top_signals": [
     {
@@ -109,24 +109,82 @@
       "domain_id": "elections_transfer",
       "evidence": [
         {
-          "canonical_link": "https://www.coloradohometownweekly.com/2026/12/04/us-election-2026-ohio-missing-votes/",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMlhZYzJzTEJJZ1pETUc3emlLOGwyQVo1akE3MDg1bzBGOGU3Wi0xbkdrU19yVDNPYXExclk4WVRiWUgwaVdnemxiMGpZOUVmREtqXzNzRnZGZzVYZ2gxWUZySjRQMVlfTC1uRF9nc3hHQ19tWWhNc3NvWVVGQWhEcHI0Q0x2dFBrcGQ2TldTaw?oc=5",
-          "published": "2026-12-04T23:43:26+00:00",
-          "publisher": "Colorado Hometown Weekly",
+          "canonical_link": "https://abcnews.com/US/government-expected-unseal-affidavit-filed-support-fulton-county/story?id=129998821",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFNyVlNGblFCd3ZfSEo5RGl2Z1htZGh0eGhxRkJBeGFGU2JKUG5haW5VYlM5RDBXTEV0Y2R0WVdzQTh3MU5lcFgyXzJ4aXJjcm1xcjE2Vzh0T3NzWVl6ck96eDF2MW1lREd1TFZ5Rl9MT2JVcFdyelFwOUJhbGMwWWg3VGZzSi1OYlRrQXUzaVk1YUJWelJjXzJfVmV1dFExRm1hYzNteDFwZ9IBrwFBVV95cUxNU0ljTjFlZmY5cExkci1ETmZKU2d5bm5lZ2NFVTBNUjM2RmdGVHhlNi1EMDFQYzl2Y2FtbXpGY3JDSlZmejZYWGpfenBlaHdQSFJqNENPNWhCWFVJTk0wUW15V3FwTjlFLWpUR3BacEF6U2theFBDdHUwNDZac0NzN3JyR1pEcG9pWU5WTVh6MmxDVHpzT2JJQ0FLNlR3Q25nWjhYcHdKT05mSk5xaDEw?oc=5",
+          "published": "2026-12-05T23:43:38+00:00",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
           "source_name": "google_news",
           "source_tier": "news",
-          "title": "Ohio county\u2019s recount of legislative race marred by exclusion of results from 2,500 ballots drags on - Colorado Hometown Weekly"
+          "title": "Trump director of election security sparked Georgia office raid, affidavit says - ABC News - Breaking News, Latest News and Videos"
         }
       ],
       "evidence_mode": "ai",
-      "hits": 3,
+      "hits": 5,
       "id": "election_administration_capture",
       "name": "Election Administration Capture",
       "override_note": null,
       "primary_confirmed": 0,
       "primary_documents": 0,
-      "primary_source_url": "https://www.coloradohometownweekly.com",
-      "rationale": "A county recount process excluded results from 2,500 ballots, representing a material failure in neutral election administration. This is a documented procedural irregularity in a legislative race recount that suggests administrative dysfunction or potential capture. However, severity is limited to 2 because: (1) it appears to be a localized county-level issue rather than structural statewide capture; (2) the item provides limited detail on whether the exclusion was deliberate/partisan or procedural error; (3) a recount dispute, while serious, does not rise to level 3 (which requires confirmed high-severity partisan action or defiance of court orders) or level 4 (structural failure). The exclusion of ballots is a real occurrence that undermines neutral administration, but the available information does not establish systematic partisan control of election administration.",
+      "primary_source_url": "https://abcnews.go.com",
+      "rationale": "This reports an allegation (via affidavit) that a Trump-appointed director of election security sparked a Georgia office raid. This represents a real action that has occurred\u2014a raid of an election office\u2014allegedly directed by a Trump administration official. While the severity is not extreme (no election was cancelled or overturned), this constitutes a credible signal of election administration being subject to partisan pressure from the executive. The involvement of a Trump administration official in directing action against a state election office suggests potential partisan capture or interference.",
+      "severe_hits": 0,
+      "severity": 2.0,
+      "severity_label": "Yellow",
+      "unique_publishers": 1
+    },
+    {
+      "confirmed_hits": 1,
+      "critical_hits": 0,
+      "domain_id": "judiciary_rule_of_law",
+      "evidence": [
+        {
+          "canonical_link": "https://www.newsbreak.com/wonderwall-316270490/5052117575065-attorney-accuses-donald-trump-and-pete-hegseth-of-direct-action-to-silence-troops-as-military-judge-orders-release-of-active-duty-officer-arrested-and-charged-after-publicly-calling-for-the-president-s-impeachment",
+          "link": "https://news.google.com/rss/articles/CBMiigNBVV95cUxObENkczBtRHBYbnRra1Vzbmd5MzR2ZVB1bGhPRC0zRHJXWklvSnNYdG1XcEdsU2ZQQmw3Uk0yX2tIS0tWMElkeWZlVVBUZGZBSS1CSzczWEM5bldVdFBwdkw2RkpoWFAtTzlBNWJhaUIwNEVhcEpPS0RPS014VVk1TE1KdklSc2oweHI5X21QazlNU2hGeFgtODkwc1lGdVFQRUNPeGxsVkp4MlhVaGdxUWVlY2ZCbjg0SC1INkIwdWsyRlAxdndObVVxcU9aeTJSazlxQldnQjlBQnV5ZjV2Yml2ZHEyZGJ3c0FFaUs2UWVEanRabFFkWkV2a3FaSEo5cWFCZ3hQQ0RaNE04UWdMLXVaUzZMZnBIWi1BanZUZlNFRjFwVzFFQjRldWo0UE8xbS15OFlTSWEtUlVQV195UkNNaTBaeDFRclZtTjllVWttdmM5d3B4ZmR3ODdPNEo5Z29UeWdxOE14blFWNnJSb3lobmtFalJ3enZsMElCUGk3TVZKNmtjcXJn?oc=5",
+          "published": "2026-12-06T21:37:23+00:00",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "Attorney accuses Donald Trump and Pete Hegseth of \u2018direct action to silence troops\u2019 as military judge orders release of active-duty officer arrested and charged after publicly calling for the president\u2019s impeachment - NewsBreak: Local News & Alerts"
+        }
+      ],
+      "evidence_mode": "ai",
+      "hits": 4,
+      "id": "judge_intimidation_campaign",
+      "name": "Judge Intimidation Campaign",
+      "override_note": null,
+      "primary_confirmed": 0,
+      "primary_documents": 0,
+      "primary_source_url": "https://www.newsbreak.com",
+      "rationale": "This reports an allegation by an attorney that Trump and Hegseth engaged in 'direct action to silence troops' by arresting and charging an active-duty officer for publicly calling for the president's impeachment. A military judge ordered the officer's release, suggesting the charge may have lacked merit. This is evidence of an actual action (arrest and charge) taken against someone for a ruling/statement critical of the administration, fitting the judge-intimidation signal (intimidation of judicial actors via government power). The underlying action\u2014arrest for speech critical of the administration\u2014is confirmed. However, the credibility of the 'direct action' motive attribution depends on the attorney's allegation; the fact pattern itself (arrest of service member for political speech, followed by judicial release order) is real and constitutes pressure on judicial independence through arrest. Severity 2 reflects a real but contained action with some evidentiary uncertainty about intent.",
+      "severe_hits": 0,
+      "severity": 2.0,
+      "severity_label": "Yellow",
+      "unique_publishers": 1
+    },
+    {
+      "confirmed_hits": 1,
+      "critical_hits": 0,
+      "domain_id": "executive_constraints",
+      "evidence": [
+        {
+          "canonical_link": "https://abcnews.com/US/usps-makes-new-rules-mail-ballots/story?id=135879673",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLUpWVmxZNkVNNGxlamhNRjkteVhjUVJNMXhDQ3Vyc3V3UkdTVEcyeUM0ZnEzTUlJQXRYMUZsNkZ5LTN5Q0VzWDFrVmVFSVlpOFBSaEpwa19qd0Q4SExzankxMEpIQjMxT2k5R0Z3emE0cDFCNng3V3lwVjBQUDg1NNIBhgFBVV95cUxOWGtmd1BpZ1U2QlJOeTZIcXhKMTVTOVFEZDJKcDJPS1NzX2NsOG1RT2w2TkpUMDkwTWY1QzlZcGt4LVlmNV9NZlFVUG04S0Y1U2hUSUdFSk5sUlFId1VsZzlnd1JvOGlWQnY2LThiN1J6cjZDSjdSWHd3elNWS3FpYWJqMXFnUQ?oc=5",
+          "published": "2026-12-07T11:00:12+00:00",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "Supreme Court allows Trump to implement parts of his mail-in voting executive order - ABC News - Breaking News, Latest News and Videos"
+        }
+      ],
+      "evidence_mode": "ai",
+      "hits": 2,
+      "id": "legislative_bypass_executive",
+      "name": "Legislative Bypass by Executive",
+      "override_note": null,
+      "primary_confirmed": 0,
+      "primary_documents": 0,
+      "primary_source_url": "https://abcnews.go.com",
+      "rationale": "Multiple credible sources report that the Supreme Court allowed Trump to implement parts of a mail-in voting executive order. This represents a shift of voting-rule authority from statutory/legislative control to unilateral executive action via EO. The Court's allowance (likely through stay or injunction ruling) enabled executive implementation without requiring legislative authorization. This is a real, confirmed action that transfers governance authority from statute to executive fiat, but is narrowly scoped to mail-voting procedures rather than a broader structural dismantling. Severity 2 reflects this as a real, credible stress signal of limited scope, not yet structural failure.",
       "severe_hits": 0,
       "severity": 2.0,
       "severity_label": "Yellow",
@@ -138,24 +196,24 @@
       "domain_id": "civil_liberties_information",
       "evidence": [
         {
-          "canonical_link": "https://www.newsbreak.com/wonderwall-316270490/5048656698780-moscow-threatens-to-retaliate-against-the-united-states-after-immigration-agents-detain-a-russian-reporter-in-an-arrest-russia-calls-outrageous",
-          "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQVDMwbllSa09keFdXUHhaWndsRm5KLWlRVlJZdkw2UmdaUHdjOVlNdXdGUTZxZl82ZS0yMl85MFFLVkc4T3dlVmZ5SXZLcWQtY3VXVnlseFpOWnYyVGM5RUlTZF9xaF9vMHZfSzBxaXd6Nm84Mmc4Tm53cFJoZjN0U0k4N0NITXpQZE14Skd5VFF5Ukk3ZThPNW94X3J1UXlEUXF1QmtaWG1lVWhvaDk5cTB0cHFKN0ptbnowWUx2a1NZWlJPM2tKYkxTY2pSRDhQTEtPWEhQbURRb05HVnhCeVh6eHhvQmdFNUdRbjkxU2gwVXlqZ3A2ZE93UGxsaml3UlpUSjIyZkd6NGp0X25hNDRtSVBkMWZXcWxMS2hqazc5dlBhN3l5alhpNUc?oc=5",
-          "published": "2026-12-04T20:59:51+00:00",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "canonical_link": "https://abcnews.com/US/list-individuals-including-lisa-cook-targeted-trump-administration/story?id=124968309",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5",
+          "published": "2026-12-06T02:45:05+00:00",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
           "source_name": "google_news",
           "source_tier": "news",
-          "title": "Moscow threatens to retaliate against the United States after immigration agents detain a Russian reporter in an arrest Russia calls \u2018outrageous\u2019 - NewsBreak: Local News & Alerts"
+          "title": "Here's a list of the individuals, including James Comey, targeted by the Trump administration - ABC News - Breaking News, Latest News and Videos"
         }
       ],
       "evidence_mode": "ai",
-      "hits": 2,
+      "hits": 1,
       "id": "press_restrictions",
       "name": "Press Restrictions or Retaliation",
       "override_note": null,
       "primary_confirmed": 0,
       "primary_documents": 0,
-      "primary_source_url": null,
-      "rationale": "A Russian reporter was detained by U.S. immigration agents. This represents a real, confirmed action (detention of a journalist) that raises legal risk and potential costs for independent reporting. However, the severity is constrained at 2 because this appears to be an isolated enforcement action against a foreign national rather than a systematic campaign, official policy of press restriction, or structural dismantling of press protections. The action occurred and is relevant to the signal, but falls short of serious systematic retaliation (severity 3+).",
+      "primary_source_url": "https://abcnews.go.com",
+      "rationale": "ABC News reports that the Trump administration has targeted specific individuals including James Comey. This constitutes a real occurrence of state action that raises costs or legal risk (targeting by name creates reputational, investigative, or potential legal pressure). However, the report is limited to naming individuals targeted; without detail on the specific mechanism of retaliation (prosecution, removal from office, legal action, loss of license), the severity is contained at level 2 rather than escalated. A confirmed, orchestrated campaign with verifiable legal or official action would be severity 3+. This is credible press coverage of a real targeting action.",
       "severe_hits": 0,
       "severity": 2.0,
       "severity_label": "Yellow",
@@ -169,7 +227,7 @@
         {
           "canonical_link": "https://abcnews.com/Politics/trump-administrations-campaign-style-ad-fox-news-taxpayer/story?id=136723829",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEc3UWRPWjdaWkt2Wk9vcklvTkd3LUU0eEFHNnBTNGE1M01jZ1ZsczFwN0o1VjVmMk9rU3kxOUx5M1N2V1MtLVRqNjFfUXJYV0FQeFJSV3pBSEJ1Y2NFV29FMzFGLUxmVGVRa2tVVnhwM3hRYVhzSnFRM2YzUklyR3BjQm4xOUltenU0V2lRSHB2SzJlVmpMLV9lMHdGT2dJU3FBZG5FVVnSAa4BQVVfeXFMT2lPdUJtQ0JKMEs1aVhMMUFfOXFWRmxwZlBsSk9LYjFHX3pMamdNOUV6c1BNZnQwdGtVUzRTMS1IVzJoWjl4c3Z1elZtdWotY2MwazN5UzhQNGk1TGtnSGJhMzI3WUNlY3BlemEzWGlNMkpGNnFjNXZiZU1vQVZ3SFRPYklhZjN1ek4wWUN3ZUt4YUxMcDJpTmhGMjhaVkg4Wm0tMm9CbERyWnVENjNB?oc=5",
-          "published": "2026-12-04T20:27:57+00:00",
+          "published": "2026-12-06T07:58:29+00:00",
           "publisher": "ABC News - Breaking News, Latest News and Videos",
           "source_name": "google_news",
           "source_tier": "news",
@@ -253,7 +311,7 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 1.65,
+      "severity": 1.3,
       "severity_label": "Watch",
       "unique_publishers": 0
     },
@@ -272,7 +330,7 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 1.65,
+      "severity": 1.3,
       "severity_label": "Watch",
       "unique_publishers": 0
     },
@@ -280,9 +338,19 @@
       "confirmed_hits": 0,
       "critical_hits": 0,
       "domain_id": "opposition_pluralism",
-      "evidence": [],
-      "evidence_mode": "keyword",
-      "hits": 0,
+      "evidence": [
+        {
+          "canonical_link": "https://abcnews.com/US/list-individuals-including-lisa-cook-targeted-trump-administration/story?id=124968309",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5",
+          "published": "2026-12-06T02:45:05+00:00",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "Here's a list of the individuals, including James Comey, targeted by the Trump administration - ABC News - Breaking News, Latest News and Videos"
+        }
+      ],
+      "evidence_mode": "ai",
+      "hits": 1,
       "id": "politicized_prosecution_opposition",
       "name": "Politicized Prosecution of Opposition",
       "override_note": null,
@@ -291,7 +359,7 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 1.3,
+      "severity": 0.95,
       "severity_label": "Watch",
       "unique_publishers": 0
     },
@@ -310,27 +378,8 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 0.95,
-      "severity_label": "Watch",
-      "unique_publishers": 0
-    },
-    {
-      "confirmed_hits": 0,
-      "critical_hits": 0,
-      "domain_id": "executive_constraints",
-      "evidence": [],
-      "evidence_mode": "keyword",
-      "hits": 0,
-      "id": "legislative_bypass_executive",
-      "name": "Legislative Bypass by Executive",
-      "override_note": null,
-      "primary_confirmed": 0,
-      "primary_documents": 0,
-      "primary_source_url": null,
-      "rationale": null,
-      "severe_hits": 0,
-      "severity": 0.95,
-      "severity_label": "Watch",
+      "severity": 0.6,
+      "severity_label": "Green",
       "unique_publishers": 0
     }
   ],
