@@ -1,6 +1,6 @@
 {
   "attempted_queries": 25,
-  "average_7d": 14.22,
+  "average_7d": 16.02,
   "band": {
     "description": "Repeated norm-breaking attempts, but institutional checks mostly holding.",
     "label": "Elevated Strain",
@@ -9,14 +9,14 @@
   },
   "confidence": "Medium",
   "data_available": true,
-  "delta_previous_day": 1.0,
-  "delta_vs_7d": 5.11,
+  "delta_previous_day": -3.0,
+  "delta_vs_7d": -0.34,
   "domain_breakdown": [
     {
-      "avg_severity": 1.0,
+      "avg_severity": 0.6499999999999999,
       "id": "elections_transfer",
       "name": "Elections and Transfer of Power",
-      "points": 5.5,
+      "points": 3.5749999999999993,
       "weight": 22
     },
     {
@@ -27,17 +27,17 @@
       "weight": 15
     },
     {
-      "avg_severity": 0.31666666666666665,
+      "avg_severity": 0.19999999999999998,
       "id": "opposition_pluralism",
       "name": "Opposition Rights and Political Pluralism",
-      "points": 1.1083333333333334,
+      "points": 0.7,
       "weight": 14
     },
     {
-      "avg_severity": 1.3333333333333333,
+      "avg_severity": 1.2166666666666666,
       "id": "executive_constraints",
       "name": "Executive Constraints and Emergency Powers",
-      "points": 4.333333333333333,
+      "points": 3.954166666666666,
       "weight": 13
     },
     {
@@ -48,10 +48,10 @@
       "weight": 10
     },
     {
-      "avg_severity": 1.3333333333333333,
+      "avg_severity": 1.0999999999999999,
       "id": "civil_liberties_information",
       "name": "Civil Liberties and Information Environment",
-      "points": 3.333333333333333,
+      "points": 2.7499999999999996,
       "weight": 10
     },
     {
@@ -62,15 +62,15 @@
       "weight": 8
     },
     {
-      "avg_severity": 0.65,
+      "avg_severity": 0.475,
       "id": "federalism_oversight",
       "name": "Federalism and Legislative Oversight",
-      "points": 1.3,
+      "points": 0.95,
       "weight": 8
     }
   ],
   "extraction_mode": "ai",
-  "failed_queries": 0,
+  "failed_queries": 2,
   "fetch_errors": [
     "election_certification_interference: courtlistener: HTTP Error 401: Unauthorized",
     "election_delay_or_cancellation: courtlistener: HTTP Error 401: Unauthorized",
@@ -79,18 +79,20 @@
     "opposition_ballot_exclusion: courtlistener: HTTP Error 401: Unauthorized",
     "court_order_noncompliance: courtlistener: HTTP Error 401: Unauthorized",
     "judicial_review_foreclosure: courtlistener: HTTP Error 401: Unauthorized",
+    "legislative_bypass_executive: HTTP Error 429: Too Many Requests",
+    "civil_service_purge_schedule_f: HTTP Error 429: Too Many Requests",
     "independent_agency_capture: courtlistener: HTTP Error 401: Unauthorized",
     "inspector_general_retaliation: courtlistener: HTTP Error 401: Unauthorized",
     "military_domestic_political_use: courtlistener: HTTP Error 401: Unauthorized",
     "legislative_oversight_obstruction: courtlistener: HTTP Error 401: Unauthorized"
   ],
   "formula": "domain_severity = max(mean_signal_severity, max_signal_severity - 1); domain_points = domain_weight * (domain_severity / 4); total_score = max(sum(domain_points), active_trip_wire_floor)",
-  "generated_at": "2026-12-07T12:30:16.426708+00:00",
+  "generated_at": "2026-12-08T12:29:31.348942+00:00",
   "methodology_version": 2,
-  "previous_score": 18,
+  "previous_score": 19,
   "primary_sources": {
     "documents_confirmed": 2,
-    "documents_fetched": 8,
+    "documents_fetched": 9,
     "providers": [
       "federal_register",
       "courtlistener"
@@ -98,40 +100,11 @@
     "signals_queried": 22
   },
   "provisional": false,
-  "score": 19,
-  "score_raw": 19.32,
-  "score_raw_pre_trip_wire": 19.32,
-  "successful_queries": 25,
+  "score": 16,
+  "score_raw": 15.68,
+  "score_raw_pre_trip_wire": 15.68,
+  "successful_queries": 23,
   "top_signals": [
-    {
-      "confirmed_hits": 1,
-      "critical_hits": 0,
-      "domain_id": "elections_transfer",
-      "evidence": [
-        {
-          "canonical_link": "https://abcnews.com/US/government-expected-unseal-affidavit-filed-support-fulton-county/story?id=129998821",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFNyVlNGblFCd3ZfSEo5RGl2Z1htZGh0eGhxRkJBeGFGU2JKUG5haW5VYlM5RDBXTEV0Y2R0WVdzQTh3MU5lcFgyXzJ4aXJjcm1xcjE2Vzh0T3NzWVl6ck96eDF2MW1lREd1TFZ5Rl9MT2JVcFdyelFwOUJhbGMwWWg3VGZzSi1OYlRrQXUzaVk1YUJWelJjXzJfVmV1dFExRm1hYzNteDFwZ9IBrwFBVV95cUxNU0ljTjFlZmY5cExkci1ETmZKU2d5bm5lZ2NFVTBNUjM2RmdGVHhlNi1EMDFQYzl2Y2FtbXpGY3JDSlZmejZYWGpfenBlaHdQSFJqNENPNWhCWFVJTk0wUW15V3FwTjlFLWpUR3BacEF6U2theFBDdHUwNDZac0NzN3JyR1pEcG9pWU5WTVh6MmxDVHpzT2JJQ0FLNlR3Q25nWjhYcHdKT05mSk5xaDEw?oc=5",
-          "published": "2026-12-05T23:43:38+00:00",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Trump director of election security sparked Georgia office raid, affidavit says - ABC News - Breaking News, Latest News and Videos"
-        }
-      ],
-      "evidence_mode": "ai",
-      "hits": 5,
-      "id": "election_administration_capture",
-      "name": "Election Administration Capture",
-      "override_note": null,
-      "primary_confirmed": 0,
-      "primary_documents": 0,
-      "primary_source_url": "https://abcnews.go.com",
-      "rationale": "This reports an allegation (via affidavit) that a Trump-appointed director of election security sparked a Georgia office raid. This represents a real action that has occurred\u2014a raid of an election office\u2014allegedly directed by a Trump administration official. While the severity is not extreme (no election was cancelled or overturned), this constitutes a credible signal of election administration being subject to partisan pressure from the executive. The involvement of a Trump administration official in directing action against a state election office suggests potential partisan capture or interference.",
-      "severe_hits": 0,
-      "severity": 2.0,
-      "severity_label": "Yellow",
-      "unique_publishers": 1
-    },
     {
       "confirmed_hits": 1,
       "critical_hits": 0,
@@ -148,7 +121,7 @@
         }
       ],
       "evidence_mode": "ai",
-      "hits": 4,
+      "hits": 3,
       "id": "judge_intimidation_campaign",
       "name": "Judge Intimidation Campaign",
       "override_note": null,
@@ -156,93 +129,6 @@
       "primary_documents": 0,
       "primary_source_url": "https://www.newsbreak.com",
       "rationale": "This reports an allegation by an attorney that Trump and Hegseth engaged in 'direct action to silence troops' by arresting and charging an active-duty officer for publicly calling for the president's impeachment. A military judge ordered the officer's release, suggesting the charge may have lacked merit. This is evidence of an actual action (arrest and charge) taken against someone for a ruling/statement critical of the administration, fitting the judge-intimidation signal (intimidation of judicial actors via government power). The underlying action\u2014arrest for speech critical of the administration\u2014is confirmed. However, the credibility of the 'direct action' motive attribution depends on the attorney's allegation; the fact pattern itself (arrest of service member for political speech, followed by judicial release order) is real and constitutes pressure on judicial independence through arrest. Severity 2 reflects a real but contained action with some evidentiary uncertainty about intent.",
-      "severe_hits": 0,
-      "severity": 2.0,
-      "severity_label": "Yellow",
-      "unique_publishers": 1
-    },
-    {
-      "confirmed_hits": 1,
-      "critical_hits": 0,
-      "domain_id": "executive_constraints",
-      "evidence": [
-        {
-          "canonical_link": "https://abcnews.com/US/usps-makes-new-rules-mail-ballots/story?id=135879673",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLUpWVmxZNkVNNGxlamhNRjkteVhjUVJNMXhDQ3Vyc3V3UkdTVEcyeUM0ZnEzTUlJQXRYMUZsNkZ5LTN5Q0VzWDFrVmVFSVlpOFBSaEpwa19qd0Q4SExzankxMEpIQjMxT2k5R0Z3emE0cDFCNng3V3lwVjBQUDg1NNIBhgFBVV95cUxOWGtmd1BpZ1U2QlJOeTZIcXhKMTVTOVFEZDJKcDJPS1NzX2NsOG1RT2w2TkpUMDkwTWY1QzlZcGt4LVlmNV9NZlFVUG04S0Y1U2hUSUdFSk5sUlFId1VsZzlnd1JvOGlWQnY2LThiN1J6cjZDSjdSWHd3elNWS3FpYWJqMXFnUQ?oc=5",
-          "published": "2026-12-07T11:00:12+00:00",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Supreme Court allows Trump to implement parts of his mail-in voting executive order - ABC News - Breaking News, Latest News and Videos"
-        }
-      ],
-      "evidence_mode": "ai",
-      "hits": 2,
-      "id": "legislative_bypass_executive",
-      "name": "Legislative Bypass by Executive",
-      "override_note": null,
-      "primary_confirmed": 0,
-      "primary_documents": 0,
-      "primary_source_url": "https://abcnews.go.com",
-      "rationale": "Multiple credible sources report that the Supreme Court allowed Trump to implement parts of a mail-in voting executive order. This represents a shift of voting-rule authority from statutory/legislative control to unilateral executive action via EO. The Court's allowance (likely through stay or injunction ruling) enabled executive implementation without requiring legislative authorization. This is a real, confirmed action that transfers governance authority from statute to executive fiat, but is narrowly scoped to mail-voting procedures rather than a broader structural dismantling. Severity 2 reflects this as a real, credible stress signal of limited scope, not yet structural failure.",
-      "severe_hits": 0,
-      "severity": 2.0,
-      "severity_label": "Yellow",
-      "unique_publishers": 1
-    },
-    {
-      "confirmed_hits": 1,
-      "critical_hits": 0,
-      "domain_id": "civil_liberties_information",
-      "evidence": [
-        {
-          "canonical_link": "https://abcnews.com/US/list-individuals-including-lisa-cook-targeted-trump-administration/story?id=124968309",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5",
-          "published": "2026-12-06T02:45:05+00:00",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Here's a list of the individuals, including James Comey, targeted by the Trump administration - ABC News - Breaking News, Latest News and Videos"
-        }
-      ],
-      "evidence_mode": "ai",
-      "hits": 1,
-      "id": "press_restrictions",
-      "name": "Press Restrictions or Retaliation",
-      "override_note": null,
-      "primary_confirmed": 0,
-      "primary_documents": 0,
-      "primary_source_url": "https://abcnews.go.com",
-      "rationale": "ABC News reports that the Trump administration has targeted specific individuals including James Comey. This constitutes a real occurrence of state action that raises costs or legal risk (targeting by name creates reputational, investigative, or potential legal pressure). However, the report is limited to naming individuals targeted; without detail on the specific mechanism of retaliation (prosecution, removal from office, legal action, loss of license), the severity is contained at level 2 rather than escalated. A confirmed, orchestrated campaign with verifiable legal or official action would be severity 3+. This is credible press coverage of a real targeting action.",
-      "severe_hits": 0,
-      "severity": 2.0,
-      "severity_label": "Yellow",
-      "unique_publishers": 1
-    },
-    {
-      "confirmed_hits": 1,
-      "critical_hits": 0,
-      "domain_id": "civil_liberties_information",
-      "evidence": [
-        {
-          "canonical_link": "https://abcnews.com/Politics/trump-administrations-campaign-style-ad-fox-news-taxpayer/story?id=136723829",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEc3UWRPWjdaWkt2Wk9vcklvTkd3LUU0eEFHNnBTNGE1M01jZ1ZsczFwN0o1VjVmMk9rU3kxOUx5M1N2V1MtLVRqNjFfUXJYV0FQeFJSV3pBSEJ1Y2NFV29FMzFGLUxmVGVRa2tVVnhwM3hRYVhzSnFRM2YzUklyR3BjQm4xOUltenU0V2lRSHB2SzJlVmpMLV9lMHdGT2dJU3FBZG5FVVnSAa4BQVVfeXFMT2lPdUJtQ0JKMEs1aVhMMUFfOXFWRmxwZlBsSk9LYjFHX3pMamdNOUV6c1BNZnQwdGtVUzRTMS1IVzJoWjl4c3Z1elZtdWotY2MwazN5UzhQNGk1TGtnSGJhMzI3WUNlY3BlemEzWGlNMkpGNnFjNXZiZU1vQVZ3SFRPYklhZjN1ek4wWUN3ZUt4YUxMcDJpTmhGMjhaVkg4Wm0tMm9CbERyWnVENjNB?oc=5",
-          "published": "2026-12-06T07:58:29+00:00",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Administration's pro-Trump TV ad is taxpayer-funded - ABC News - Breaking News, Latest News and Videos"
-        }
-      ],
-      "evidence_mode": "ai",
-      "hits": 1,
-      "id": "public_funds_political_promotion",
-      "name": "Public Funds for Political Promotion",
-      "override_note": null,
-      "primary_confirmed": 0,
-      "primary_documents": 0,
-      "primary_source_url": "https://abcnews.com",
-      "rationale": "News report confirming that an administration aired TV advertisements promoting the officeholder using taxpayer funds. This constitutes spending of appropriated public money on communications that promote the officeholder rather than serve a public-information purpose, which directly matches the signal definition. The report itself treats this as a real occurrence (not hypothetical, opinion, or allegation), though the severity is moderate because this appears to be a discrete action that has been detected and is now subject to public scrutiny and potential legal challenge. No court order has been defied, no structural constitutional breakdown has occurred, but the alleged violation of the 1950s appropriations prohibition on 'publicity or propaganda purposes' is material.",
       "severe_hits": 0,
       "severity": 2.0,
       "severity_label": "Yellow",
@@ -289,12 +175,117 @@
     {
       "confirmed_hits": 0,
       "critical_hits": 0,
+      "domain_id": "civil_liberties_information",
+      "evidence": [
+        {
+          "canonical_link": "https://alaska-native-news.com/us-detains-russian-state-tv-correspondent-in-virginia-moscow-threatens-retaliation/87448/",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSFU5NW9rYnVkYnpxcXcyMUEwbUdJYmJraEQzYlNTbU1QYTU4SkEtZWxWN2kyYkJlcTZ6TGNGNnpXOHZ6Yl9pbEY5NURHMzk1dk52ZTlHSlkwbWh2Z0FwaW90bjJMcHU1LWlJMFMwZDBzSFk5QmRZLVBSWWNPUnFhbE8yOUFLVEtwRFVia0NrbEd6MFdCQUV5ZEFvcVg5akJMRXh3N0lIekFUWThnQ0QwaDlzOS1LQWJ6OTVKeA?oc=5",
+          "published": "2026-12-07T14:01:03+00:00",
+          "publisher": "Alaska Native News",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "US Detains Russian State TV Correspondent in Virginia; Moscow Threatens Retaliation - Alaska Native News"
+        },
+        {
+          "canonical_link": "https://www.journalismpakistan.com/five-questions-about-aid-for-slain-journalists-families",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeEV6N2dPeElsRGRkU3h6ZUhGTXFRZnZaT1l5Z25uR0tBVkZUbHZoSGJySWhoNjFGZU1oOGR1RjAxX1NWVHVOQm9BdUlnODlDRVpFbjZGZmQ2UFJQRndzVXBtLXBKX0ZxaGFIaEs2V3d1TXNTcVI5U25sVGYxRUoxN2FkMlYyYkVYMlBNdTd4ZUxXMmJV?oc=5",
+          "published": "2026-12-08T08:44:47+00:00",
+          "publisher": "Journalism Pakistan",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "Five questions about aid for slain journalists' families - Journalism Pakistan"
+        }
+      ],
+      "evidence_mode": "ai",
+      "hits": 2,
+      "id": "press_restrictions",
+      "name": "Press Restrictions or Retaliation",
+      "override_note": null,
+      "primary_confirmed": 0,
+      "primary_documents": 0,
+      "primary_source_url": null,
+      "rationale": null,
+      "severe_hits": 0,
+      "severity": 1.65,
+      "severity_label": "Watch",
+      "unique_publishers": 0
+    },
+    {
+      "confirmed_hits": 0,
+      "critical_hits": 0,
+      "domain_id": "elections_transfer",
+      "evidence": [
+        {
+          "canonical_link": "https://newjerseyglobe.com/campaigns/state-acknowledges-limitations-in-tracking-removal-of-noncitizen-voters/",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY0Z2OGU0MlFlWlRPdXpyWTgxdDdWempKOHN2Rko0Q3FTXzNLRUREZkdPWmlpbV94SmxIc2RIaV9VU2toU0lySGxCVEFIZThfWXFZbTZ3Tm9MMWJYOWhJNTVHWmVPbzNHMFVnVDNna2dxRkpJSE5qSVZJNnlQSl9yVnRiRVFidjJaRmdOOUk2VXpfcnppRjEtLURUcDdpa04zLW5DVHBwWVdBdktlWkE?oc=5",
+          "published": "2026-12-07T05:28:24+00:00",
+          "publisher": "New Jersey Globe",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "State acknowledges limitations in tracking removal of noncitizen voters - New Jersey Globe"
+        }
+      ],
+      "evidence_mode": "ai",
+      "hits": 1,
+      "id": "election_administration_capture",
+      "name": "Election Administration Capture",
+      "override_note": null,
+      "primary_confirmed": 0,
+      "primary_documents": 0,
+      "primary_source_url": null,
+      "rationale": null,
+      "severe_hits": 0,
+      "severity": 1.65,
+      "severity_label": "Watch",
+      "unique_publishers": 0
+    },
+    {
+      "confirmed_hits": 0,
+      "critical_hits": 0,
+      "domain_id": "executive_constraints",
+      "evidence": [],
+      "evidence_mode": "keyword",
+      "hits": 0,
+      "id": "legislative_bypass_executive",
+      "name": "Legislative Bypass by Executive",
+      "override_note": null,
+      "primary_confirmed": 0,
+      "primary_documents": 0,
+      "primary_source_url": null,
+      "rationale": null,
+      "severe_hits": 0,
+      "severity": 1.65,
+      "severity_label": "Watch",
+      "unique_publishers": 0
+    },
+    {
+      "confirmed_hits": 0,
+      "critical_hits": 0,
+      "domain_id": "civil_liberties_information",
+      "evidence": [],
+      "evidence_mode": "keyword",
+      "hits": 0,
+      "id": "public_funds_political_promotion",
+      "name": "Public Funds for Political Promotion",
+      "override_note": null,
+      "primary_confirmed": 0,
+      "primary_documents": 0,
+      "primary_source_url": null,
+      "rationale": null,
+      "severe_hits": 0,
+      "severity": 1.65,
+      "severity_label": "Watch",
+      "unique_publishers": 0
+    },
+    {
+      "confirmed_hits": 0,
+      "critical_hits": 0,
       "domain_id": "judiciary_rule_of_law",
       "evidence": [
         {
           "canonical_link": "https://immigration-analytics.com/library/trump-v-hawaii-travel-ban-proclamation-1182f/",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMk1iRkV1a1V3dllUeXlqLXJGelRld2pjaWhMRGVqbmxtOVh3VENQN09YWXZZVUxRNlNKTGl5RWxFT1NSMFRBekJBN191aWNzTXAwTVlfWHJUVVhiY1JuWEFFd2FEZko5Y0RWOVMyd2xZRzRsbGh3ZmQ1OUotUUZnbVRNUUZrTm1ycWZ6VlJpbno?oc=5",
-          "published": "2026-12-06T09:05:51+00:00",
+          "published": "2026-12-08T08:11:58+00:00",
           "publisher": "immigration-analytics.com",
           "source_name": "google_news",
           "source_tier": "news",
@@ -311,7 +302,7 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 1.3,
+      "severity": 0.95,
       "severity_label": "Watch",
       "unique_publishers": 0
     },
@@ -330,7 +321,7 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 1.3,
+      "severity": 0.95,
       "severity_label": "Watch",
       "unique_publishers": 0
     },
@@ -338,19 +329,9 @@
       "confirmed_hits": 0,
       "critical_hits": 0,
       "domain_id": "opposition_pluralism",
-      "evidence": [
-        {
-          "canonical_link": "https://abcnews.com/US/list-individuals-including-lisa-cook-targeted-trump-administration/story?id=124968309",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5",
-          "published": "2026-12-06T02:45:05+00:00",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Here's a list of the individuals, including James Comey, targeted by the Trump administration - ABC News - Breaking News, Latest News and Videos"
-        }
-      ],
-      "evidence_mode": "ai",
-      "hits": 1,
+      "evidence": [],
+      "evidence_mode": "keyword",
+      "hits": 0,
       "id": "politicized_prosecution_opposition",
       "name": "Politicized Prosecution of Opposition",
       "override_note": null,
@@ -359,17 +340,27 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 0.95,
-      "severity_label": "Watch",
+      "severity": 0.6,
+      "severity_label": "Green",
       "unique_publishers": 0
     },
     {
       "confirmed_hits": 0,
       "critical_hits": 0,
       "domain_id": "judiciary_rule_of_law",
-      "evidence": [],
-      "evidence_mode": "keyword",
-      "hits": 0,
+      "evidence": [
+        {
+          "canonical_link": "https://www.freemalaysiatoday.com/category/nation/2026/12/08/bar-lacks-standing-to-challenge-myanmar-repatriation-court-told",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc0hhY1RDQmsySzAzdHNDdWpQelpGREhGVkczYXNuNFUybXpKWVFTVTRXX3lncmswSmFXUDR2VHJ6YjlHVmU1Z1lZbndqYUpKVWM2NEFTeG00SURVVVF6eFFfZ2twSWZIdHdCSUNjSnQxeVNrX1lwWkxaOFUzUDJPcGo3SnRVOGRlS1FqYzZZOTdxcWpiajdIc2g3d25oUHFiLUF6YjZsbThnd3V1SnZDSmFJLTR1R3k1TkVWeVliU3R6dw?oc=5",
+          "published": "2026-12-08T10:56:00+00:00",
+          "publisher": "Free Malaysia Today",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "Bar lacks standing to challenge Myanmar repatriation, court told - Free Malaysia Today"
+        }
+      ],
+      "evidence_mode": "ai",
+      "hits": 1,
       "id": "judicial_review_foreclosure",
       "name": "Judicial Review Foreclosure",
       "override_note": null,
@@ -377,8 +368,8 @@
       "primary_documents": 0,
       "primary_source_url": null,
       "rationale": null,
-      "severe_hits": 0,
-      "severity": 0.6,
+      "severe_hits": 1,
+      "severity": 0.25,
       "severity_label": "Green",
       "unique_publishers": 0
     }
