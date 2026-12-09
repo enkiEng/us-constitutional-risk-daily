@@ -1,6 +1,6 @@
 {
   "attempted_queries": 25,
-  "average_7d": 16.02,
+  "average_7d": 17.77,
   "band": {
     "description": "Repeated norm-breaking attempts, but institutional checks mostly holding.",
     "label": "Elevated Strain",
@@ -9,68 +9,68 @@
   },
   "confidence": "Medium",
   "data_available": true,
-  "delta_previous_day": -3.0,
-  "delta_vs_7d": -0.34,
+  "delta_previous_day": -1.0,
+  "delta_vs_7d": -2.41,
   "domain_breakdown": [
     {
-      "avg_severity": 0.6499999999999999,
+      "avg_severity": 0.325,
       "id": "elections_transfer",
       "name": "Elections and Transfer of Power",
-      "points": 3.5749999999999993,
+      "points": 1.7875,
       "weight": 22
     },
     {
-      "avg_severity": 1.0,
+      "avg_severity": 0.6499999999999999,
       "id": "judiciary_rule_of_law",
       "name": "Judicial Independence and Rule of Law",
-      "points": 3.75,
+      "points": 2.4374999999999996,
       "weight": 15
     },
     {
-      "avg_severity": 0.19999999999999998,
+      "avg_severity": 0.08333333333333333,
       "id": "opposition_pluralism",
       "name": "Opposition Rights and Political Pluralism",
-      "points": 0.7,
+      "points": 0.29166666666666663,
       "weight": 14
     },
     {
-      "avg_severity": 1.2166666666666666,
+      "avg_severity": 1.0999999999999999,
       "id": "executive_constraints",
       "name": "Executive Constraints and Emergency Powers",
-      "points": 3.954166666666666,
+      "points": 3.5749999999999997,
       "weight": 13
     },
     {
-      "avg_severity": 0.0,
+      "avg_severity": 1.0,
       "id": "civil_service_integrity",
       "name": "Civil Service and Agency Independence",
-      "points": 0.0,
+      "points": 2.5,
       "weight": 10
     },
     {
-      "avg_severity": 1.0999999999999999,
+      "avg_severity": 0.8666666666666667,
       "id": "civil_liberties_information",
       "name": "Civil Liberties and Information Environment",
-      "points": 2.7499999999999996,
+      "points": 2.166666666666667,
       "weight": 10
     },
     {
-      "avg_severity": 0.0,
+      "avg_severity": 1.0,
       "id": "security_sector_neutrality",
       "name": "Security Sector Neutrality",
-      "points": 0.0,
+      "points": 2.0,
       "weight": 8
     },
     {
-      "avg_severity": 0.475,
+      "avg_severity": 0.3,
       "id": "federalism_oversight",
       "name": "Federalism and Legislative Oversight",
-      "points": 0.95,
+      "points": 0.6,
       "weight": 8
     }
   ],
   "extraction_mode": "ai",
-  "failed_queries": 2,
+  "failed_queries": 0,
   "fetch_errors": [
     "election_certification_interference: courtlistener: HTTP Error 401: Unauthorized",
     "election_delay_or_cancellation: courtlistener: HTTP Error 401: Unauthorized",
@@ -79,20 +79,18 @@
     "opposition_ballot_exclusion: courtlistener: HTTP Error 401: Unauthorized",
     "court_order_noncompliance: courtlistener: HTTP Error 401: Unauthorized",
     "judicial_review_foreclosure: courtlistener: HTTP Error 401: Unauthorized",
-    "legislative_bypass_executive: HTTP Error 429: Too Many Requests",
-    "civil_service_purge_schedule_f: HTTP Error 429: Too Many Requests",
     "independent_agency_capture: courtlistener: HTTP Error 401: Unauthorized",
     "inspector_general_retaliation: courtlistener: HTTP Error 401: Unauthorized",
     "military_domestic_political_use: courtlistener: HTTP Error 401: Unauthorized",
     "legislative_oversight_obstruction: courtlistener: HTTP Error 401: Unauthorized"
   ],
   "formula": "domain_severity = max(mean_signal_severity, max_signal_severity - 1); domain_points = domain_weight * (domain_severity / 4); total_score = max(sum(domain_points), active_trip_wire_floor)",
-  "generated_at": "2026-12-08T12:29:31.348942+00:00",
+  "generated_at": "2026-12-09T12:35:21.605969+00:00",
   "methodology_version": 2,
-  "previous_score": 19,
+  "previous_score": 16,
   "primary_sources": {
-    "documents_confirmed": 2,
-    "documents_fetched": 9,
+    "documents_confirmed": 4,
+    "documents_fetched": 11,
     "providers": [
       "federal_register",
       "courtlistener"
@@ -100,39 +98,39 @@
     "signals_queried": 22
   },
   "provisional": false,
-  "score": 16,
-  "score_raw": 15.68,
-  "score_raw_pre_trip_wire": 15.68,
-  "successful_queries": 23,
+  "score": 15,
+  "score_raw": 15.36,
+  "score_raw_pre_trip_wire": 15.36,
+  "successful_queries": 25,
   "top_signals": [
     {
       "confirmed_hits": 1,
       "critical_hits": 0,
-      "domain_id": "judiciary_rule_of_law",
+      "domain_id": "civil_service_integrity",
       "evidence": [
         {
-          "canonical_link": "https://www.newsbreak.com/wonderwall-316270490/5052117575065-attorney-accuses-donald-trump-and-pete-hegseth-of-direct-action-to-silence-troops-as-military-judge-orders-release-of-active-duty-officer-arrested-and-charged-after-publicly-calling-for-the-president-s-impeachment",
-          "link": "https://news.google.com/rss/articles/CBMiigNBVV95cUxObENkczBtRHBYbnRra1Vzbmd5MzR2ZVB1bGhPRC0zRHJXWklvSnNYdG1XcEdsU2ZQQmw3Uk0yX2tIS0tWMElkeWZlVVBUZGZBSS1CSzczWEM5bldVdFBwdkw2RkpoWFAtTzlBNWJhaUIwNEVhcEpPS0RPS014VVk1TE1KdklSc2oweHI5X21QazlNU2hGeFgtODkwc1lGdVFQRUNPeGxsVkp4MlhVaGdxUWVlY2ZCbjg0SC1INkIwdWsyRlAxdndObVVxcU9aeTJSazlxQldnQjlBQnV5ZjV2Yml2ZHEyZGJ3c0FFaUs2UWVEanRabFFkWkV2a3FaSEo5cWFCZ3hQQ0RaNE04UWdMLXVaUzZMZnBIWi1BanZUZlNFRjFwVzFFQjRldWo0UE8xbS15OFlTSWEtUlVQV195UkNNaTBaeDFRclZtTjllVWttdmM5d3B4ZmR3ODdPNEo5Z29UeWdxOE14blFWNnJSb3lobmtFalJ3enZsMElCUGk3TVZKNmtjcXJn?oc=5",
-          "published": "2026-12-06T21:37:23+00:00",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Attorney accuses Donald Trump and Pete Hegseth of \u2018direct action to silence troops\u2019 as military judge orders release of active-duty officer arrested and charged after publicly calling for the president\u2019s impeachment - NewsBreak: Local News & Alerts"
+          "canonical_link": "https://www.federalregister.gov/documents/2026/12/09/2026-24985/promoting-employee-accountability",
+          "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24985/promoting-employee-accountability",
+          "published": "2026-12-09T00:00:00+00:00",
+          "publisher": "federalregister.gov",
+          "source_name": "federal_register",
+          "source_tier": "primary",
+          "title": "Promoting Employee Accountability"
         }
       ],
       "evidence_mode": "ai",
-      "hits": 3,
-      "id": "judge_intimidation_campaign",
-      "name": "Judge Intimidation Campaign",
+      "hits": 1,
+      "id": "civil_service_purge_schedule_f",
+      "name": "Civil Service Purge / Schedule F",
       "override_note": null,
-      "primary_confirmed": 0,
-      "primary_documents": 0,
-      "primary_source_url": "https://www.newsbreak.com",
-      "rationale": "This reports an allegation by an attorney that Trump and Hegseth engaged in 'direct action to silence troops' by arresting and charging an active-duty officer for publicly calling for the president's impeachment. A military judge ordered the officer's release, suggesting the charge may have lacked merit. This is evidence of an actual action (arrest and charge) taken against someone for a ruling/statement critical of the administration, fitting the judge-intimidation signal (intimidation of judicial actors via government power). The underlying action\u2014arrest for speech critical of the administration\u2014is confirmed. However, the credibility of the 'direct action' motive attribution depends on the attorney's allegation; the fact pattern itself (arrest of service member for political speech, followed by judicial release order) is real and constitutes pressure on judicial independence through arrest. Severity 2 reflects a real but contained action with some evidentiary uncertainty about intent.",
+      "primary_confirmed": 1,
+      "primary_documents": 2,
+      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24985/promoting-employee-accountability",
+      "rationale": "A final OPM rule streamlining adverse-action procedures for federal employees is an accomplished regulatory action that expands agency discretion in removing or disciplining career staff. The rule operationalizes changes to removal procedures effective upon issuance. This is a real, confirmed action that materially facilitates politicization of the civil service through easier removal mechanisms. However, the summary provided is incomplete and does not clearly establish this as a full Schedule F-equivalent reclassification into at-will status, nor does it indicate a campaign-level or structural constitutional failure. The severity is calibrated as 2 (repeated or credible stress signal, real but contained action) rather than 3, because the rule appears to streamline existing adverse-action authority rather than unilaterally abolish tenure protections across the entire civil service. Final confirmation would require review of the full rule text, but the fact of issuance as a final rule means the procedural change has taken legal effect.",
       "severe_hits": 0,
       "severity": 2.0,
       "severity_label": "Yellow",
-      "unique_publishers": 1
+      "unique_publishers": 0
     },
     {
       "confirmed_hits": 2,
@@ -173,10 +171,86 @@
       "unique_publishers": 0
     },
     {
+      "confirmed_hits": 1,
+      "critical_hits": 0,
+      "domain_id": "security_sector_neutrality",
+      "evidence": [
+        {
+          "canonical_link": "https://www.federalregister.gov/documents/2026/12/09/2026-24985/promoting-employee-accountability",
+          "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24985/promoting-employee-accountability",
+          "published": "2026-12-09T00:00:00+00:00",
+          "publisher": "federalregister.gov",
+          "source_name": "federal_register",
+          "source_tier": "primary",
+          "title": "Promoting Employee Accountability"
+        }
+      ],
+      "evidence_mode": "ai",
+      "hits": 0,
+      "id": "security_loyalty_tests",
+      "name": "Security Sector Loyalty Tests",
+      "override_note": null,
+      "primary_confirmed": 1,
+      "primary_documents": 1,
+      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24985/promoting-employee-accountability",
+      "rationale": "This is an OFFICIAL RECORD\u2014a final OPM rule that has been issued and published in the Federal Register. The rule streamlines procedures for adverse actions against federal employees and restricts agency ability to shield misconduct. This is a completed regulatory action, not a proposal. The rule changes what agencies can do immediately without further steps: it alters the legal procedures governing removal and discipline, which affects the institutional autonomy of civil-service protections. This constitutes a real alteration of oversight and accountability procedures within the security/law-enforcement apparatus. However, the summary text is incomplete and does not detail specific loyalty-test provisions or partisan filtering mechanisms. The rule appears to be a general accountability measure rather than a targeted partisan loyalty filter. This is a credible institutional-stress signal (streamlined removals of federal employees can facilitate politicization), but without evidence in the available text of explicit partisan loyalty criteria or targeting of specific security-sector institutions for loyalty vetting, it represents a contained procedural change rather than a structural loyalty-testing regime. Severity 2: a real, confirmed action with potential for downstream constitutional stress, but not yet demonstrating the specific 'loyalty filter' mechanism central to the signal.",
+      "severe_hits": 0,
+      "severity": 2.0,
+      "severity_label": "Yellow",
+      "unique_publishers": 0
+    },
+    {
+      "confirmed_hits": 0,
+      "critical_hits": 0,
+      "domain_id": "judiciary_rule_of_law",
+      "evidence": [
+        {
+          "canonical_link": "https://www.straitstimes.com/asia/east-asia/south-koreas-ruling-party-moves-to-impeach-chief-justice",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRHZCMWN3bmpBcmdxNHNwZmRoQXJET2g2N0FpekxOV2h1VTdUcnpkRGR0eGVQR2pFZGJpanZiZjkwNXFuN09fX2tWUDkwNmU1dkVCTWVsdnJVSUpTVWppVnpxU2hCNHdmVHlUTXNNUTFJbVdBLVM5ZHRTaWh1ckh4RXBLYzZaNnVDcnhpcW1oY1J1Rlp3d1pfZ25CVVptZ0lMX0E?oc=5",
+          "published": "2026-12-09T04:37:00+00:00",
+          "publisher": "The Straits Times",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "South Korea\u2019s ruling party moves to impeach chief justice - The Straits Times"
+        },
+        {
+          "canonical_link": "https://en.sedaily.com/politics/2026/12/09/ppp-reform-party-issue-joint-statement-against-chief",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeWNFUEJ2MVd4SjdVbnBfazJDcjllNFowR1B5dmFoZ0dYVEl2d3JscVhNNFlPZGVWRW9YY25YeWJTdzEtZXBBZjQ1NjZjclVDWThIM0JnRXl2blotbEg0RllrV0p6WjIySjZ2VzdLWllHTmtwMVVaSDE4TWstdVRQX1pUdWF1YWpJYWt2SHF1SnRyODVGdDJnSmhNbw?oc=5",
+          "published": "2026-12-09T01:16:27+00:00",
+          "publisher": "Seoul Economic Daily",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "PPP, Reform Party Issue Joint Statement Against Chief Justice Impeachment - Seoul Economic Daily"
+        }
+      ],
+      "evidence_mode": "ai",
+      "hits": 2,
+      "id": "judge_intimidation_campaign",
+      "name": "Judge Intimidation Campaign",
+      "override_note": null,
+      "primary_confirmed": 0,
+      "primary_documents": 0,
+      "primary_source_url": null,
+      "rationale": null,
+      "severe_hits": 0,
+      "severity": 1.65,
+      "severity_label": "Watch",
+      "unique_publishers": 0
+    },
+    {
       "confirmed_hits": 0,
       "critical_hits": 0,
       "domain_id": "civil_liberties_information",
       "evidence": [
+        {
+          "canonical_link": "https://amwaj.media/en/media-monitor/alleged-abduction-of-outspoken-journalist-sparks-backlash-in-iraqi-kurdistan",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZTBNY3RIcjEtb0hNVnAxM2ZTRFBQSWczNFFfLUFtMXNtLVRLNXNaaUlBZk1tclplUFl5bnlIdjl3SmtzOGJ2X3poY1RVazBZVzFEMm80SVJmSHVGV2V1cXNBWFBWS2g0RlA4ZXd3dXMwUEYyUm9xQ1RCeWVLaDRibDJMUzEzdVJVM0lYamZRbnkwYnZMZDR0ZVdoYWZpS1liMlhvZDItSVFWcDhjR0tTU2JvUQ?oc=5",
+          "published": "2026-12-09T03:53:14+00:00",
+          "publisher": "Amwaj.media",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "Alleged abduction of outspoken journalist sparks backlash in Iraqi Kurdistan - Amwaj.media"
+        },
         {
           "canonical_link": "https://alaska-native-news.com/us-detains-russian-state-tv-correspondent-in-virginia-moscow-threatens-retaliation/87448/",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSFU5NW9rYnVkYnpxcXcyMUEwbUdJYmJraEQzYlNTbU1QYTU4SkEtZWxWN2kyYkJlcTZ6TGNGNnpXOHZ6Yl9pbEY5NURHMzk1dk52ZTlHSlkwbWh2Z0FwaW90bjJMcHU1LWlJMFMwZDBzSFk5QmRZLVBSWWNPUnFhbE8yOUFLVEtwRFVia0NrbEd6MFdCQUV5ZEFvcVg5akJMRXh3N0lIekFUWThnQ0QwaDlzOS1LQWJ6OTVKeA?oc=5",
@@ -197,7 +271,7 @@
         }
       ],
       "evidence_mode": "ai",
-      "hits": 2,
+      "hits": 3,
       "id": "press_restrictions",
       "name": "Press Restrictions or Retaliation",
       "override_note": null,
@@ -206,7 +280,45 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 1.65,
+      "severity": 1.3,
+      "severity_label": "Watch",
+      "unique_publishers": 0
+    },
+    {
+      "confirmed_hits": 0,
+      "critical_hits": 0,
+      "domain_id": "executive_constraints",
+      "evidence": [
+        {
+          "canonical_link": "https://www.facebook.com/gmanews/posts/constitutional-interpretation-is-neither-the-exclusive-province-nor-the-sole-mon/1823056609865988/",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd1YzNUxTRGRQdnRNZEVxd25tUTJHVXNtS3VZbVpmVUpRT1puOXcxU05OOWkxSnAyT251MndMX0pubFp2dTh5SGlFOGdhUVFPR0llVU1PNWpBZlFKMDFZcXdMLV9ISmJxRmVkTjRqSC01NTVQZW9WM2hxMFpjdEY0TGZfcmZkUFdmT3RRQkhqdmlFNFc2RmtOS2RuZGVvNDBQVnZhMFFtTXBZa2pqNFlLRWxUNGpja2QtZ3Jxek9Pa1NHQkJTUHh0ZlVBZzZGbzYzQ04w?oc=5",
+          "published": "2026-12-09T09:39:02+00:00",
+          "publisher": "Facebook",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "'CONSTITUTIONAL INTERPRETATION IS NEITHER THE EXCLUSIVE PROVINCE NOR THE SOLE MONOPOLY OF THE JUDICIAL BRANCH' LOOK: Senate impeachment spokesperson Reginald Tongol's statement on the Supreme Court denial of petitions questioning threshold Interpretation. | via Sandra Aguinaldo/GMA News Visit gmanetwork.com/news for more updates. - Facebook"
+        },
+        {
+          "canonical_link": "https://dailynewnation.com/news/876500",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12X3FFaGtEYmdvbWhUaHZxZkhMN1YwZDJzeDNjNEVPWUtWTXQybkcwVEJCUlBfazJORkxaZkdCZmd4Yl9VS2I2Y0t4N0piTkE?oc=5",
+          "published": "2026-12-08T18:12:52+00:00",
+          "publisher": "The New Nation",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "Trump\u2019s Political Challenges and the Future of American Democracy - The New Nation"
+        }
+      ],
+      "evidence_mode": "ai",
+      "hits": 2,
+      "id": "legislative_bypass_executive",
+      "name": "Legislative Bypass by Executive",
+      "override_note": null,
+      "primary_confirmed": 0,
+      "primary_documents": 0,
+      "primary_source_url": null,
+      "rationale": null,
+      "severe_hits": 0,
+      "severity": 1.3,
       "severity_label": "Watch",
       "unique_publishers": 0
     },
@@ -216,13 +328,13 @@
       "domain_id": "elections_transfer",
       "evidence": [
         {
-          "canonical_link": "https://newjerseyglobe.com/campaigns/state-acknowledges-limitations-in-tracking-removal-of-noncitizen-voters/",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY0Z2OGU0MlFlWlRPdXpyWTgxdDdWempKOHN2Rko0Q3FTXzNLRUREZkdPWmlpbV94SmxIc2RIaV9VU2toU0lySGxCVEFIZThfWXFZbTZ3Tm9MMWJYOWhJNTVHWmVPbzNHMFVnVDNna2dxRkpJSE5qSVZJNnlQSl9yVnRiRVFidjJaRmdOOUk2VXpfcnppRjEtLURUcDdpa04zLW5DVHBwWVdBdktlWkE?oc=5",
-          "published": "2026-12-07T05:28:24+00:00",
-          "publisher": "New Jersey Globe",
+          "canonical_link": "https://www.insideindianabusiness.com/articles/senate-republican-leader-garten-keeps-election-lead-after-recount-attorneys-say",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNWJFVzJibi0zbS1iR2Jsa0oxMF8ySUd0OW8zTXM5OFBnNE5NUzdGUmQ5MUJVSFlEa2owM2ZoUS01MnBrQl9pM2hodXprZERnTGYwSXFxMXdwWXkyUWk0R1ZjRlBqWWp3RWtCZmg2bFhMVXdDYU9EN0FSWllIdTBOTXI1ZXVQazRsZnlidFhadUNYSTRCVmtEQ0JjVEJOeXdDRGNiY3FHOHpReVo0NmlRMnBuZjdzN1RsclZ1SjdKV0NxT2ky?oc=5",
+          "published": "2026-12-08T21:06:00+00:00",
+          "publisher": "Inside INdiana Business",
           "source_name": "google_news",
           "source_tier": "news",
-          "title": "State acknowledges limitations in tracking removal of noncitizen voters - New Jersey Globe"
+          "title": "Senate Republican leader Garten keeps election lead after recount, attorneys say - Inside INdiana Business"
         }
       ],
       "evidence_mode": "ai",
@@ -235,26 +347,7 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 1.65,
-      "severity_label": "Watch",
-      "unique_publishers": 0
-    },
-    {
-      "confirmed_hits": 0,
-      "critical_hits": 0,
-      "domain_id": "executive_constraints",
-      "evidence": [],
-      "evidence_mode": "keyword",
-      "hits": 0,
-      "id": "legislative_bypass_executive",
-      "name": "Legislative Bypass by Executive",
-      "override_note": null,
-      "primary_confirmed": 0,
-      "primary_documents": 0,
-      "primary_source_url": null,
-      "rationale": null,
-      "severe_hits": 0,
-      "severity": 1.65,
+      "severity": 1.3,
       "severity_label": "Watch",
       "unique_publishers": 0
     },
@@ -262,9 +355,19 @@
       "confirmed_hits": 0,
       "critical_hits": 0,
       "domain_id": "civil_liberties_information",
-      "evidence": [],
-      "evidence_mode": "keyword",
-      "hits": 0,
+      "evidence": [
+        {
+          "canonical_link": "https://viewfromthewing.com/conservative-influencers-are-showing-off-qatar-airways-business-class-but-whos-paying-and-whats-expected-in-return/",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPam5qZHF0OVR1bUZDZFM0aWpyeGpPWlR6RkFkY054U0ZETlh2aVFscjRnNHJvZk56bHd1Q3Q2VU9NMDI3WXdTbURIbWZuTUZiaVNrR3VCTDF0a2htZGJrOVZrUHFMSnN2THVnSGoxZTJsNFZ3LUNaSEpQTTRYVUk4S3duUnlPWkJMcmpMY25zRUxkb29qcXpSU3ItdDFIMzNLR3hPaGJFVEllaWJhMFphbUJ2UEtvQVdoZUpweHlfTE5xQ0pJZmFsRXNUWHlMMDVUaXBMNVhxbXVJbmc?oc=5",
+          "published": "2026-12-08T15:04:15+00:00",
+          "publisher": "View from the Wing",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "Conservative Influencers Are Showing Off Qatar Airways Business Class \u2014 But Who\u2019s Paying, And What\u2019s Expected In Return? - View from the Wing"
+        }
+      ],
+      "evidence_mode": "ai",
+      "hits": 1,
       "id": "public_funds_political_promotion",
       "name": "Public Funds for Political Promotion",
       "override_note": null,
@@ -273,7 +376,7 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 1.65,
+      "severity": 1.3,
       "severity_label": "Watch",
       "unique_publishers": 0
     },
@@ -302,8 +405,8 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 0.95,
-      "severity_label": "Watch",
+      "severity": 0.6,
+      "severity_label": "Green",
       "unique_publishers": 0
     },
     {
@@ -321,8 +424,8 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 0.95,
-      "severity_label": "Watch",
+      "severity": 0.6,
+      "severity_label": "Green",
       "unique_publishers": 0
     },
     {
@@ -340,35 +443,6 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 0.6,
-      "severity_label": "Green",
-      "unique_publishers": 0
-    },
-    {
-      "confirmed_hits": 0,
-      "critical_hits": 0,
-      "domain_id": "judiciary_rule_of_law",
-      "evidence": [
-        {
-          "canonical_link": "https://www.freemalaysiatoday.com/category/nation/2026/12/08/bar-lacks-standing-to-challenge-myanmar-repatriation-court-told",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc0hhY1RDQmsySzAzdHNDdWpQelpGREhGVkczYXNuNFUybXpKWVFTVTRXX3lncmswSmFXUDR2VHJ6YjlHVmU1Z1lZbndqYUpKVWM2NEFTeG00SURVVVF6eFFfZ2twSWZIdHdCSUNjSnQxeVNrX1lwWkxaOFUzUDJPcGo3SnRVOGRlS1FqYzZZOTdxcWpiajdIc2g3d25oUHFiLUF6YjZsbThnd3V1SnZDSmFJLTR1R3k1TkVWeVliU3R6dw?oc=5",
-          "published": "2026-12-08T10:56:00+00:00",
-          "publisher": "Free Malaysia Today",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Bar lacks standing to challenge Myanmar repatriation, court told - Free Malaysia Today"
-        }
-      ],
-      "evidence_mode": "ai",
-      "hits": 1,
-      "id": "judicial_review_foreclosure",
-      "name": "Judicial Review Foreclosure",
-      "override_note": null,
-      "primary_confirmed": 0,
-      "primary_documents": 0,
-      "primary_source_url": null,
-      "rationale": null,
-      "severe_hits": 1,
       "severity": 0.25,
       "severity_label": "Green",
       "unique_publishers": 0
