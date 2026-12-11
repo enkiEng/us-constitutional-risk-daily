@@ -4984,6 +4984,16 @@
       "rationale": "International Business Times, Singapore Edition is a non-U.S. source reporting on U.S. events. Per instructions, non-U.S. events or reporting from international outlets covering U.S. news as foreign coverage are not U.S. domestic signal. Mark as non-domestic and event_occurred=false.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZDlaN0FaR3BmMHhuYlF1MjZqTE1TZUs1amtVMlpFLUl2Y1lUNW5ScFhVbERNZUVIenQ3ZC1JMU1KaU9NMlRYWjduN2tDSW5GcDNRR1hZRzI5bndvZU9IdUJkTHhFRWhOLWpselRmdzVWdEZDZmdWcEFJdEVTdnNKVHZIV19sbExNX1dxWF9UNXVTd2VEM3JrNzM3QjhJemFwWFpTMUR4SEdISW1odHc?oc=5": {
+      "actor": "President Trump",
+      "confidence": 0.72,
+      "event_occurred": true,
+      "is_us_domestic": true,
+      "matches_signal": true,
+      "primary_source_url": "https://www.bloomberg.com/news/articles/2026-12-09-how-trump-continues-to-pressure-the-fed-on-interest-rates",
+      "rationale": "The item documents ongoing presidential pressure on the Federal Reserve regarding monetary policy decisions. This represents a credible but contained stress signal to independent agency decision-making. Presidential rhetoric and pressure directed at the Fed constitutes real conduct that weakens the legal/political safeguards insulating monetary policy from executive branch interference, though it does not yet constitute structural failure or defiance of legal constraints. The Fed retains formal independence and no legal safeguard has been formally stripped; however, sustained public pressure on rate-setting by a sitting president is a repeated stress on the norm of central bank independence.",
+      "severity": 2
+    },
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd1RiVThoUVhsWXdDR1luSWZOWExYWENJYjdHWWR0THpDVEFKanFadFJoUEVmTXpJYmR1N2dyN1VwSEtEZFhWTno2OVMzVGdNaXBIOFdEZi1zeFdKZkN0YW9nMHZGVjFJMjNmZkk0Z3llNDRfWHpDckdtbXY1QW9BR1huUGZCU25HM2pheVU5NlpLanpnbEtTRzJTN1Z1UEhQM0lOdWdGMnRNSzJmUEE?oc=5": {
       "actor": "N/A",
       "confidence": 0.95,
@@ -6428,6 +6438,16 @@
       "rationale": "Item is from a South Korean news outlet (\ud5e4\ub7f4\ub4dc\uacbd\uc81c / Herald Economy) reporting on South Korean Democratic Party judicial reform. This is not a US domestic event and therefore does not constitute evidence of judge intimidation in the United States. The signal is defined for US constitutional risk.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56bmt5RVRuZnY1M1k3VlRlVDgzd0g1cTltZWJScWxMclJ2NlJxREZoTTFqbDRoNEF3TGhsWE9hTlo1MjVMaTg0N1RyQ0VORHFYejBiZUFB?oc=5": {
+      "actor": "South Korean political figures",
+      "confidence": 0.99,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "https://www.news1.kr",
+      "rationale": "This item concerns South Korea (\ub274\uc2a41 is a South Korean news outlet), not the United States. The statements by Han Dong-hoon and Kim Hyung-yeon about South Korean judicial matters are foreign political commentary and outside the scope of U.S. constitutional monitoring.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13dk5CUHB2a0hScFFVeTJuMThibU1NbXJsTEg2WUk0Y0dNdXVOY1hIRDd0a3RSc2s5aHhHdXY4Wkk4U19UeGtCYjhYU0pLOWlWeG5yRXh1RS0?oc=5": {
       "actor": "South Korean judiciary and government",
       "confidence": 0.98,
@@ -6626,6 +6646,16 @@
       "matches_signal": false,
       "primary_source_url": "",
       "rationale": "A judge blocking an executive action against a media company is ordinary judicial review, not evidence of judge intimidation. This is a judge ruling against government pressure, which is the opposite of the signal. No intimidation of judges occurred.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TRXpaWUJNSEFRX0FvSFF2ZUphUm04emZ1bUd0blpiZWdYV3NPSHc3MHJZdGVXOTJhOUZzbjBiNXh3ZVlXSURuejRyX21kb1ZEZEItU0JfaHMxV2JmYmEyaUNEdEZyV01ZNktVeTlyQkxjUHY3ZFFVdlAyUXU?oc=5": {
+      "actor": "South Korea opposition",
+      "confidence": 0.99,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "https://www.kansascitystar.com",
+      "rationale": "This item concerns South Korea, not the United States. Despite being reported by a U.S. news outlet, the event itself (South Korean opposition calling for chief justice impeachment) is a foreign occurrence and outside the scope of a U.S. constitutional-risk dashboard.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZk55WE5RZ3FvWU83cU00azBGMDRUVU91QjBBaHEzVTh2MVhyMHpLcFR1OEUwTGNEb1REYWZTWll0RFR6cnBucFNDYWFtTlRoU3VnNWszdC1oUkFGcG9VaHZIUHBBRmhQWV9BcGtWZmgwcjZVUUU1TmNRbmxnNUV5cNIBlAFBVV95cUxQVXRfNkswbVB3RWNVeGlXbE5CYnkxVl9xNFRUeUJFQk5lY0NwN2Y5aWVHQnU1SHBvMFlDVFc2bkkzcl9VaXM1SUpnbFhEWV9hUGN4NmFiWDhFTTFFMkVEaU9WMWhaSFlQd3JIY3JWUnN1VXNEdE40TGlXVmdWUkg3clNncDlqWlJaYXc5RUdNZ0NjWVBF?oc=5": {
@@ -7016,6 +7046,16 @@
       "matches_signal": false,
       "primary_source_url": "",
       "rationale": "This reports on VP Sara's impeachment proceedings in the Philippines, with Omar Duterte's statement to 'senator-judges' to weigh evidence rather than politics. This is a non-U.S. event (Philippines constitutional proceeding) and falls outside the scope of the U.S. constitutional-risk dashboard.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUEtRMDMzNWdCOFl0NDgwNHBSVy1vWHJnenBQVTVWWDNGak1LdTh4eUt5cEhvd2pyZmxRTjh1c3o4SkN1RUZnamU3YnZ6REQxSmR6c1h2aWktUnd0ZV9CdnJoZlU1RS1vQUlXSGpmRUZsSjNrNkQ0R3ppcGN1MGhBZHFReDRKYXAyU3hxSEdadFJXUVN5SkpuLVJ4MURVNk9XNlNWUzBoM09IblFxRmtmNmdJVUJ2UGdWY3NhUjBQYm1xYUROQXRWYUlrRQ?oc=5": {
+      "actor": "South Korea opposition",
+      "confidence": 0.99,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "https://www.reuters.com",
+      "rationale": "This item concerns South Korea, not the United States. The signal applies exclusively to U.S. constitutional risk. Non-U.S. events are out of scope regardless of their nature or severity.",
       "severity": 0
     }
   },
@@ -8524,6 +8564,16 @@
       "rationale": "This item is a commercial briefing on insurance, artificial intelligence, and transatlantic coverage. It contains no information about executive action, legislative bypass, governance shifts, or any constitutional-stress event. The title and summary indicate it is a routine industry publication addressing insurance and AI topics, not a report of any governmental action in the United States. It is unrelated to the signal of legislative bypass by executive action.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSE5HM2tNTUpTMzJMbzBERFRheWZpS2x2QkgteE9ZLURoaDAxS0M5YTJJbWt2YzZ5V19MbVR3bkdXU1ZJSWhJZGgxdVRGSU9vTTlSUXZMUFRBWm5kTnU3SDdiTzRZSm9JbEZlMGk4MXl1VDd2ZE5KU1NxVUZuUTNHaXd5WGMyQQ?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This is a Britannica encyclopedia entry about Donald Trump covering his business background and 2016 election. It is historical/biographical reference material, not reporting of a current governance action or executive bypass of statute. No verifiable event of legislative bypass is described or evidenced.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV2llZVVLUTJlTElUN3I4U1ZDT2dhOVhhdk0zOElfcl9uajNCQVZFVUtMbWdyaFlqM3VkZU04MEZPN3gyT09rSzd0WW5kcjZ4WnNkM3pubzlYWHpYRmFRQXBsR1VoTW9OVXZ5NXFxR0UtSUo0U3lKWjgwWGRGdUU0RWtvX0VKZw?oc=5": {
       "actor": "N/A",
       "confidence": 0.98,
@@ -8542,6 +8592,16 @@
       "matches_signal": false,
       "primary_source_url": "https://nationaldeskdotcom",
       "rationale": "This is an explanatory or educational piece about how executive orders work and the scope of presidential power generally. It is analysis and background, not reporting on a specific executive action that bypassed the legislative process or constitutes unconstitutional governance.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMihwJBVV95cUxQd3FRNWRRbTU0YmNqdkZLVTBoTlBudzFlZTA5WnFLTkEteE9Ba3NxbUxzWTNhQm5kTkVsVU52V1pLY0JMYmlOZFVXOHdHcy1nRUpjTFYzQzJRajZBaFNPMXpic3Q4NWF4ZHJpcjRIaF9ITFd2OE5hYXgyY2xQb1didkFsOGM5VGFVR3NXbnZYZkZXQXhXanI2X0tIZUI1QkRhUnRncWxOUWdHTjhUdF9yRUpxUU5xU0ZMMzB4TXlfSTVxNmY3RWtPLWNFLWtTRjg4dXpmZFdsRkNFRzB1MTBrSUxRQldHZTVmWnRGS2dkZnZBVzdhSkNnMGtFRUx3ZWZlNkNqWUpmUdIBlAJBVV95cUxQc1M1NWt0azdaVjJZUl9IM2N2MWVMcC1QSklObzdWQkFrdWtFYjBSSFB3ZzNnZmpCU3R5anVJLVJwQ0JyX1hYdmtwS0lJd2xWdmFlckRZN3QtZ1Bobkw4MFNrMFJIa2VuZ3BuZkVraWJ1STkxWnFiejdXd3BPa2JQaW92ZnJwaHRDRmFoSDdSYUlTbTA5bTdlMWNfZ1ZlNmRHejZpWGVrMFV6WHJORFJsX0NfalUxc0RlNmhuRFpBT3FJSlhHeW9FVTJseVBYX2o0X0VCRXV5RGlDVC1UQ0pZLUpVaVEzVXdvYW92RUtOZ0FIalU0SXRSQmlmaWFsbVZmMmRfM19QdUh3cU1vQVpFT0wweFk?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.99,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This article is about Indian politics and Congress party activity in Uttar Pradesh. It is not a U.S. domestic event and therefore falls outside the scope of a U.S. constitutional-risk dashboard. No signal of legislative bypass by executive in the United States is present.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLUdmUzgzZU53cnVOZU9mcUhMeFlaTXAyUnNnbDdqR0szSXNJQ0FGd25nd0FxVUsxcmcwSlpPS1prcERJTnRTWTRLSl9oTkFnUV9VallaekQxY085cHBXTHFlR2h2dFJ5R2J5cXduQzBMd2ZjMzI2R3dZdDNjNkRVcUk0M0VtNzZW0gGIAUFVX3lxTE4tR2ZTODNlTndydU5lT2ZxSEx4WVpNcDJSc2dsN2pHSzNJc0lDQUZ3bmd3QXFVSzFyZzBKWk9LWmtwRElOdFNZNEtKX2hOQWdRX1VqWVp6RDFjTzlwcFdMcWVHaHZ0UnlHYnlxd25DMEx3ZmMzMjZHd1l0M2M2RFVxSTQzRW03NlY?oc=5": {
@@ -13342,6 +13402,16 @@
       "matches_signal": false,
       "primary_source_url": "https://www.federalregister.gov/documents/2026/08/14/2026-16603/introduction-to-the-unified-agenda-of-federal-regulatory-and-deregulatory-actions-2026",
       "rationale": "This is a routine Federal Register notice announcing the 2026 Unified Agenda of Federal Regulatory and Deregulatory Actions. It is a standard administrative publication describing regulatory planning mechanisms under existing executive orders (12866 and 13563). The document contains no mention of criminal tools, surveillance expansion, or restrictions on lawful dissent. This is ordinary regulatory procedure with no connection to the signal of political speech criminalization or surveillance.",
+      "severity": 0
+    },
+    "https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans": {
+      "actor": "Department of Homeland Security / U.S. Citizenship and Immigration Services",
+      "confidence": 0.95,
+      "event_occurred": true,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans",
+      "rationale": "This is a confirmed executive action (termination of immigration parole programs for specific nationalities). However, it does not constitute evidence of the signal 'Political Speech Criminalization or Surveillance' or 'Expansion of criminal or surveillance tools around lawful dissent.' The action concerns immigration policy and family reunification processes, not criminal or surveillance tools targeting political speech or lawful dissent. While the policy change is real and verifiable, it falls outside the scope of the constitutional-stress signal being monitored.",
       "severity": 0
     }
   },
@@ -19566,6 +19636,66 @@
       "matches_signal": false,
       "primary_source_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25165/truth-in-lending-regulation-z-annual-threshold-adjustments-credit-cards-hoepa-and-qualified",
       "rationale": "This is a routine annual adjustment of dollar thresholds in Regulation Z as required by statute. Annual inflation-indexed threshold adjustments are a normal administrative function. There is no evidence of political interference with statistical methodology, leadership changes, data suppression, or methodology changes made outside normal procedures. The CFPB is performing its statutory duty.",
+      "severity": 0
+    },
+    "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs": {
+      "actor": "Department of Health and Human Services, Administration for Children and Families",
+      "confidence": 0.95,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs",
+      "rationale": "This rule rescinds and replaces Head Start Program Performance Standards. While it involves regulatory change, it does not concern the three federal statistical agencies (BLS, BEA, Census Bureau) or interference with official economic data production, methodology, definitions, or release timing. No evidence of statistical agency integrity violation.",
+      "severity": 0
+    },
+    "https://www.federalregister.gov/documents/2026/12/11/2026-25176/agency-information-collection-activities-proposed-collection-comment-request-extension-rule-11a-3": {
+      "actor": "Securities and Exchange Commission",
+      "confidence": 0.95,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25176/agency-information-collection-activities-proposed-collection-comment-request-extension-rule-11a-3",
+      "rationale": "This is a routine SEC notice soliciting public comment on an extension of an information collection activity under the Paperwork Reduction Act. It is a procedural proposal with a pending comment period, not an accomplished action interfering with BLS, BEA, or Census Bureau operations or data integrity.",
+      "severity": 0
+    },
+    "https://www.federalregister.gov/documents/2026/12/11/2026-25183/removal-of-reporting-requirements": {
+      "actor": "Equal Employment Opportunity Commission",
+      "confidence": 0.95,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25183/removal-of-reporting-requirements",
+      "rationale": "While this rule removes EEO reporting requirements from certain employers, it does not involve political interference with BLS, BEA, or the Census Bureau\u2014the three federal statistical agencies specified in the signal definition. The EEOC collects compliance data but is not a statistical agency producing official economic data in the manner contemplated by the signal. This action falls outside the scope of Statistical Agency Integrity.",
+      "severity": 0
+    },
+    "https://www.federalregister.gov/documents/2026/12/11/2026-25220/notice-of-certain-operating-cost-adjustment-factors-for-2027": {
+      "actor": "Housing and Urban Development Department",
+      "confidence": 0.95,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25220/notice-of-certain-operating-cost-adjustment-factors-for-2027",
+      "rationale": "This notice establishes operating cost adjustment factors for HUD Section 8 housing contracts. It is a routine administrative notice unrelated to the three federal statistical agencies or interference with official economic data production. No evidence of statistical agency integrity signal.",
+      "severity": 0
+    },
+    "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals": {
+      "actor": "Department of Labor, Employment and Training Administration",
+      "confidence": 0.95,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+      "rationale": "This rule amends prevailing wage regulations for foreign worker programs. While labor-related, this does not involve the three federal statistical agencies (BLS, BEA, Census) or interference with official economic data production, methodology, or release. No evidence of statistical agency integrity violation.",
+      "severity": 0
+    },
+    "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the": {
+      "actor": "Department of Homeland Security, Department of Labor",
+      "confidence": 0.95,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the",
+      "rationale": "This rule exercises time-limited statutory authority to adjust H-2B visa allocations. It is an exercise of delegated rulemaking authority under existing law, not political interference with statistical agencies (BLS, BEA, Census Bureau) or tampering with economic data collection, methodology, or release. No evidence of interference with statistical integrity.",
       "severity": 0
     }
   }
