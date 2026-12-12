@@ -1,10 +1,10 @@
 # Constitutional Risk Dashboard (0-100)
 
-- Generated: 2026-12-11 12:34:49 UTC
+- Generated: 2026-12-12 12:32:08 UTC
 - Methodology: **v2** (extraction: AI event extraction)
 - Score: **11 / 100** (Baseline Institutional Noise)
-- Previous day delta: **-2.0**
-- Delta vs 7-day average: **-5.3**
+- Previous day delta: **0.0**
+- Delta vs 7-day average: **-4.0**
 
 ## Interpretation
 - Band meaning: Normal democratic conflict and routine legal contestation.
@@ -15,12 +15,12 @@
 
 | Domain | Weight | Severity (0-4) | Points |
 |---|---:|---:|---:|
-| Elections and Transfer of Power | 22 | 0.15 | 0.82 |
-| Judicial Independence and Rule of Law | 15 | 0.24 | 0.89 |
+| Elections and Transfer of Power | 22 | 0.06 | 0.34 |
+| Judicial Independence and Rule of Law | 15 | 0.15 | 0.56 |
 | Opposition Rights and Political Pluralism | 14 | 0.00 | 0.00 |
-| Executive Constraints and Emergency Powers | 13 | 1.10 | 3.57 |
+| Executive Constraints and Emergency Powers | 13 | 0.87 | 2.82 |
 | Civil Service and Agency Independence | 10 | 1.00 | 2.50 |
-| Civil Liberties and Information Environment | 10 | 0.40 | 1.00 |
+| Civil Liberties and Information Environment | 10 | 1.00 | 2.50 |
 | Security Sector Neutrality | 8 | 1.00 | 2.00 |
 | Federalism and Legislative Oversight | 8 | 0.00 | 0.00 |
 
@@ -28,21 +28,25 @@
 
 | Signal | Domain | Severity | Source | Confirmed | Coverage |
 |---|---|---:|---|---:|---:|
-| Independent Agency Capture | civil_service_integrity | 2.00 (Yellow) | ai | 1 | 1 |
+| Independent Agency Capture | civil_service_integrity | 2.00 (Yellow) | ai | 1 | 2 |
+| Press Restrictions or Retaliation | civil_liberties_information | 2.00 (Yellow) | ai | 1 | 1 |
 | Civil Service Purge / Schedule F | civil_service_integrity | 2.00 (Yellow) | ai | 1 | 0 |
 | Security Sector Loyalty Tests | security_sector_neutrality | 2.00 (Yellow) | ai | 1 | 0 |
-| Legislative Bypass by Executive | executive_constraints | 1.65 (Watch) | ai | 0 | 3 |
-| Emergency Powers Expansion | executive_constraints | 1.65 (Watch) | keyword | 0 | 0 |
-| Judge Intimidation Campaign | judiciary_rule_of_law | 0.95 (Watch) | ai | 0 | 3 |
-| Public Funds for Political Promotion | civil_liberties_information | 0.60 (Green) | ai | 0 | 2 |
-| Election Administration Capture | elections_transfer | 0.60 (Green) | ai | 0 | 1 |
-| Press Restrictions or Retaliation | civil_liberties_information | 0.60 (Green) | ai | 0 | 1 |
+| Legislative Bypass by Executive | executive_constraints | 1.30 (Watch) | ai | 0 | 2 |
+| Emergency Powers Expansion | executive_constraints | 1.30 (Watch) | keyword | 0 | 0 |
+| Judge Intimidation Campaign | judiciary_rule_of_law | 0.60 (Green) | ai | 0 | 5 |
+| Election Administration Capture | elections_transfer | 0.25 (Green) | ai | 0 | 1 |
+| Public Funds for Political Promotion | civil_liberties_information | 0.25 (Green) | keyword | 0 | 0 |
 
 ## Evidence Samples
 
 ### Independent Agency Capture
-- Assessment: The item documents ongoing presidential pressure on the Federal Reserve regarding monetary policy decisions. This represents a credible but contained stress signal to independent agency decision-making. Presidential rhetoric and pressure directed at the Fed constitutes real conduct that weakens the legal/political safeguards insulating monetary policy from executive branch interference, though it does not yet constitute structural failure or defiance of legal constraints. The Fed retains formal independence and no legal safeguard has been formally stripped; however, sustained public pressure on rate-setting by a sitting president is a repeated stress on the norm of central bank independence.
-- [Bloomberg] How Trump Continues to Pressure the Fed on Interest Rates - Bloomberg (2026-12-09) - https://news.google.com/rss/articles/CBMirgFBVV95cUxOZDlaN0FaR3BmMHhuYlF1MjZqTE1TZUs1amtVMlpFLUl2Y1lUNW5ScFhVbERNZUVIenQ3ZC1JMU1KaU9NMlRYWjduN2tDSW5GcDNRR1hZRzI5bndvZU9IdUJkTHhFRWhOLWpselRmdzVWdEZDZmdWcEFJdEVTdnNKVHZIV19sbExNX1dxWF9UNXVTd2VEM3JrNzM3QjhJemFwWFpTMUR4SEdISW1odHc?oc=5
+- Assessment: A Federal Reserve official (Cook) has alleged that the White House is orchestrating a hostile hearing framed as an 'ambush.' This represents a credible, real confrontation between the Executive Branch and an independent agency head over oversight and pressure. The allegation that a hearing is adversarial and coercive in nature—rather than the neutral fact-finding typical of congressional oversight—indicates attempted pressure on independent decision-making. However, without evidence of actual removal of legal safeguards, formal subordination of the Fed to White House direction, or successful interference with a specific regulatory decision, this registers as a repeated stress signal (confrontation, public challenge to independence) rather than a structural dismantling. The severity is 2: a real but contained action signaling institutional strain.
+- [PBS] Federal Reserve's Cook says White House hearing is an 'ambush' she won't attend. Read the full letter - PBS (2026-12-11) - https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRVphT3VoblpkYU1tQ0pRbWFGRDBWVlZXRllQQ0J5VlhyOFFWNFdjR0cyT2tRUGJHaHBJdHBRSzZzNGhzUm1HUWt3UE4xSlJVbS00VjJ6dkFoTXVXbDlGU2tYVDJxcXM5M2FNb0gxYXc2LVBjUFJsc0l6V2F4Qm5acjVZUHZoNmxQOFhkZFlvUS02RzZ6T0tpRENIUkphOUpNUkp1NVhpNTZTSlpJVEtJMjVrNXVSUUhfNWVIZkFvcWI?oc=5
+
+### Press Restrictions or Retaliation
+- Assessment: ABC News reports that the Trump administration has targeted specific individuals including James Comey. This constitutes a real occurrence of state action that raises costs or legal risk (targeting by name creates reputational, investigative, or potential legal pressure). However, the report is limited to naming individuals targeted; without detail on the specific mechanism of retaliation (prosecution, removal from office, legal action, loss of license), the severity is contained at level 2 rather than escalated. A confirmed, orchestrated campaign with verifiable legal or official action would be severity 3+. This is credible press coverage of a real targeting action.
+- [ABC News - Breaking News, Latest News and Videos] Here's a list of the individuals, including James Comey, targeted by the Trump administration - ABC News - Breaking News, Latest News and Videos (2026-12-11) - https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5
 
 ### Civil Service Purge / Schedule F
 - Assessment: A final OPM rule streamlining adverse-action procedures for federal employees is an accomplished regulatory action that expands agency discretion in removing or disciplining career staff. The rule operationalizes changes to removal procedures effective upon issuance. This is a real, confirmed action that materially facilitates politicization of the civil service through easier removal mechanisms. However, the summary provided is incomplete and does not clearly establish this as a full Schedule F-equivalent reclassification into at-will status, nor does it indicate a campaign-level or structural constitutional failure. The severity is calibrated as 2 (repeated or credible stress signal, real but contained action) rather than 3, because the rule appears to streamline existing adverse-action authority rather than unilaterally abolish tenure protections across the entire civil service. Final confirmation would require review of the full rule text, but the fact of issuance as a final rule means the procedural change has taken legal effect.
@@ -53,17 +57,14 @@
 - [federalregister.gov] **[official record]** Promoting Employee Accountability (2026-12-09) - https://www.federalregister.gov/documents/2026/12/09/2026-24985/promoting-employee-accountability
 
 ### Legislative Bypass by Executive
-- [Britannica] Donald Trump | Birthday, Age, Education, Biography, Impeachments, & Military Parade - Britannica (2026-12-11) - https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zTlNFQlJBYmZmZE9MbUdKWElnLXE0c2pWcVFIenNYSjQwbURvQm5kUmRFQVM1NVlCT24zZktQZHliMEV4ZnZ1QzM0VEpZWS1pWWxON0ZUa3N0RUpmemc?oc=5
-- [Britannica] Donald Trump - Businessman, Politics, 2016 Election - Britannica (2026-12-11) - https://news.google.com/rss/articles/CBMihgFBVV95cUxPSE5HM2tNTUpTMzJMbzBERFRheWZpS2x2QkgteE9ZLURoaDAxS0M5YTJJbWt2YzZ5V19MbVR3bkdXU1ZJSWhJZGgxdVRGSU9vTTlSUXZMUFRBWm5kTnU3SDdiTzRZSm9JbEZlMGk4MXl1VDd2ZE5KU1NxVUZuUTNHaXd5WGMyQQ?oc=5
 - [The New Indian Express] From Rajiv's Faizabad gamble to Rahul's Mathura move: Three decades later, Congress returns to UP's temple politics - The New Indian Express (2026-12-10) - https://news.google.com/rss/articles/CBMihwJBVV95cUxQd3FRNWRRbTU0YmNqdkZLVTBoTlBudzFlZTA5WnFLTkEteE9Ba3NxbUxzWTNhQm5kTkVsVU52V1pLY0JMYmlOZFVXOHdHcy1nRUpjTFYzQzJRajZBaFNPMXpic3Q4NWF4ZHJpcjRIaF9ITFd2OE5hYXgyY2xQb1didkFsOGM5VGFVR3NXbnZYZkZXQXhXanI2X0tIZUI1QkRhUnRncWxOUWdHTjhUdF9yRUpxUU5xU0ZMMzB4TXlfSTVxNmY3RWtPLWNFLWtTRjg4dXpmZFdsRkNFRzB1MTBrSUxRQldHZTVmWnRGS2dkZnZBVzdhSkNnMGtFRUx3ZWZlNkNqWUpmUdIBlAJBVV95cUxQc1M1NWt0azdaVjJZUl9IM2N2MWVMcC1QSklObzdWQkFrdWtFYjBSSFB3ZzNnZmpCU3R5anVJLVJwQ0JyX1hYdmtwS0lJd2xWdmFlckRZN3QtZ1Bobkw4MFNrMFJIa2VuZ3BuZkVraWJ1STkxWnFiejdXd3BPa2JQaW92ZnJwaHRDRmFoSDdSYUlTbTA5bTdlMWNfZ1ZlNmRHejZpWGVrMFV6WHJORFJsX0NfalUxc0RlNmhuRFpBT3FJSlhHeW9FVTJseVBYX2o0X0VCRXV5RGlDVC1UQ0pZLUpVaVEzVXdvYW92RUtOZ0FIalU0SXRSQmlmaWFsbVZmMmRfM19QdUh3cU1vQVpFT0wweFk?oc=5
+- [NewsBreak: Local News & Alerts] Rep. Al Green Defends His Ninth Attempt to Impeach Trump After House Rejects It — Says President Took America to War “Without Congressional Authorization” - NewsBreak: Local News & Alerts (2026-12-10) - https://news.google.com/rss/articles/CBMitwJBVV95cUxNTWlSMFVZYjNVUWhSN2EtNUtFcWd3STFPeTYwNjNsa2txLUQ1T3QwNGNCU01LWmN4dHRHSFEtbFE4bDM1Si1QdkdTaTJCdUl2bEZuaWc0S09xVFVtMXhFRDZqcmJYMEF6VG9QbUw3dllhSFQzUTBJSDZJdEFsT0ZjWEdWbGJtTTdtUlZjeTFsVEtnN1RKc1lVQmlNM253S0xoYnRqNXRjbkRUVWFsVGtIUzAtZ01jYlRfYVJiRkJKbGdpRmRhVmRtcHI4YVVybC1FSzM0RXNCX2tIS00wa1JxanhGOEVsSHB3blhqdzJ4eTlLanExYkhldW1oZlUyZFgtVjBMWjhyRkg1UHYxSlpmMG5vZVNNYkdJaVV5NF8tLVNHTEE5WVkyOUxkUGZ5WTdBRTgyY1BBSQ?oc=5
 
-### Emergency Powers Expansion
-- No fresh evidence links in the current lookback window.
 ## Data Quality
 
 - Query feeds attempted: 25
-- Query feeds successful: 23
-- Query feeds failed: 2
+- Query feeds successful: 25
+- Query feeds failed: 0
 - Primary-source lookups: 22 signals, 10 official documents (Federal Register, CourtListener)
 - Primary-source confirmations: 2
 - Evidence extraction: AI event extraction
@@ -76,8 +77,8 @@
   - opposition_ballot_exclusion: courtlistener: HTTP Error 401: Unauthorized
   - court_order_noncompliance: courtlistener: HTTP Error 401: Unauthorized
   - judicial_review_foreclosure: courtlistener: HTTP Error 401: Unauthorized
-  - martial_law_or_military_language: HTTP Error 429: Too Many Requests
   - independent_agency_capture: courtlistener: HTTP Error 401: Unauthorized
-  - inspector_general_retaliation: HTTP Error 429: Too Many Requests
+  - inspector_general_retaliation: courtlistener: HTTP Error 401: Unauthorized
+  - military_domestic_political_use: courtlistener: HTTP Error 401: Unauthorized
 
 Use this score as an early-warning indicator. Confirm high-severity changes with primary legal documents, court orders, and official records.
