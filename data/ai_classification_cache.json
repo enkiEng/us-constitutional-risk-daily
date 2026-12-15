@@ -3156,6 +3156,16 @@
       "rationale": "This confirms a real event (viral AI deepfake advertisements) but does not match the signal. The signal tracks partisan capture of election administration structures. Deepfakes in political advertising, while a serious election-integrity threat, do not constitute movement of election administration from neutral to partisan control. The story notes lawmakers are struggling to keep up\u2014a policy lag, not an administrative capture.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGZyWm1wODJwNmp1OC1XLVpVU3lLOU53S042d1V1SUpfQm5DcmhYUUNoV1lyVEl0dldDaloyU0d4SUJMTmtsSE5hc1NWNVBrdmF5NEVka3ZkZ1ZxSzVuSnVIM3ZOMDdHUXpGTlRmTjZQbkFYVU8tdWZOS3g2LTEwVzZrYk5LWVJTSFNFbngxOXh2ZkpTaHY5ZTlzU21HVUVfMlFBdWNDa0JWcEZKRHU2S3NsdmdUeGpU?oc=5": {
+      "actor": "USPS",
+      "confidence": 0.05,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "The item is a headline with minimal substance. It reports a watchdog's finding that USPS 'planned to comply' with an alleged Trump order. This is hearsay about an internal plan, not evidence of an actual action taken. The headline does not confirm that USPS actually withheld ballots, that a formal order was issued and in effect, or that election administration has been moved to partisan control. Without a credible primary source (such as an official order, a court document, or a detailed contemporaneous report from a recognized watchdog with named methodology), and without verification that ballots were actually withheld as a policy, this remains a unsubstantiated claim. It may be opinion, speculation, or incomplete reporting. No structural change to election administration has been verified here.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOelhoQVBTZUFVSmJVeGpkb3ctVDdpMXBMcFBXVXBaMjJsckI1akJEeUsyYzhvcWw0azMwUXVLZWFfUVZrSnozcC1IWTk3S0RtUVEzdk5yVlhTZnZpdmdUUjBlSnlnc0tfSlRYUkpuVF9KUWhDbHBKd1hvX2h3LVc2YmtEdTBIT1M5UVlXOG85LW5UM2M5ci1zcl9TZzJQaWxWUzRELVhXUTJ5U0pFMmN1d290RlVlUmFm?oc=5": {
       "actor": "Candidate (Wisconsin Secretary of State race)",
       "confidence": 0.95,
@@ -4334,6 +4344,16 @@
       "rationale": "The establishment of a committee to investigate a Federal Reserve governor represents a concrete action aimed at removing an independent agency official. While not yet successful removal, this is a verifiable attempt to weaken the independence of the Fed through targeted investigation and intimidation of a sitting governor. The Fed's independence depends on insulation from executive pressure to remove officials for policy disagreements. A presidential committee investigating a Fed governor to facilitate her removal constitutes a stress on that independence safeguard, though it remains an investigative action rather than a completed removal or structural dismantling.",
       "severity": 2
     },
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVWxSaWRyMzN5c0ltVHhIZGI0NENKZU5ncWV4clc1ZHJqQTVxS2lTMVdFNEc3d3NwQl9fb216NEFCZHdKTEtyYWZsRlpmWF9lRjhJSnNPbDRsRHZwUlVDVFlKbHZLSkNuSU11WWwzTkJkemJvSHI2NHdLMHFjaHY3SEhISmo1TFlqY2xYOHFTSXlSY2FUM2VXaUYtVmNaVmJaMXNkZUFQSk1OVzRIbE93bnlZS3RoQWR5NmQtdWk1WlFOalg0Tmw5OTV4NHNyRDNnOEdxdzNDMC1peUJrdzMtN1B3?oc=5": {
+      "actor": "White House",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.latimes.com",
+      "rationale": "This is a press report of a White House statement denying an investigation. The event is the statement itself (a denial), not evidence of agency capture or weakening of independent regulatory safeguards. A denial of a criminal investigation does not constitute capture of an independent agency or removal of legal protections for independent decision-making.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54MnBIWUg3Z2JFSS1OaURVQ1dOX3pRRnluaTlvd2tKWWp3cGEzaHJadUo5YUNPNk5xNGJxUU9EcVgxMk9qVGlV?oc=5": {
       "actor": "Trump administration",
       "confidence": 0.65,
@@ -4522,6 +4542,26 @@
       "matches_signal": false,
       "primary_source_url": "https://yalejreg.com",
       "rationale": "This is an academic journal article title only, with no substantive content provided. The title suggests scholarly analysis of Comptroller General reform and constitutional Article II issues, but no actual reform, executive action, or legal instrument is described. Without evidence of a real occurrence\u2014such as an enacted rule, executive order, court decision, or official action that altered the Comptroller General's independence or legal safeguards\u2014this cannot be scored as evidence of independent agency capture. Academic commentary on potential reforms is opinion/analysis, not a material event.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvaHVYa3dCcnNwdWJxR2kzWFdIb2lMcko2OTAxMjVJdlI5X21hYzRsVnJENGNhaWpIZFA5aUlCMW5HNjMzRE53aENKVFpGamQzd2dIZlA4aGNqYUhyWFRYb0dnODF3bkhGSUtqSVdiR3hXSlFWQzdpRGln?oc=5": {
+      "actor": "White House",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.wmtw.com",
+      "rationale": "This is a duplicate of item 1 in substance: a press report of a White House denial of a criminal investigation. This does not evidence weakening of independent agency safeguards or structural capture.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1udndxQ3hoTWpfQTMtNW92Yml3Z2VKSGxibTdOQktRbHFJajQ1djRYRHJrQlRWN2c5d3VjYjU2b3V6aGdhdU81SkxJZ2c0RWVtVGgzelJLNHM0SHp3NjVhZ2k3SklyVlV4alFVdUVyQm10Tmo2RzdkYjlscGo?oc=5": {
+      "actor": "White House",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.aol.co.uk",
+      "rationale": "This is again a press report of a White House statement (described as 'admission') that there is no criminal investigation. A denial or statement about lack of investigation does not constitute evidence of independent agency capture, removal of safeguards, or weakening of legal protections for regulatory independence.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vRkxrWjQ0Yl9TaDFMRS1lVFZiX3ZaNjFucldVQWplUDdydUhueFNYM05idnFSMm40aWM3cURGTTVFQndxV2c1OTlIWVdnNHRfU1FVa2REOW1NVm1hYXdVZE8tbGhqVFRNcldPYi1yNTRCREt0dzEyS0RzcnFRUQ?oc=5": {
@@ -4732,6 +4772,16 @@
       "matches_signal": false,
       "primary_source_url": "https://www.americanbanker.com/",
       "rationale": "This item describes a personnel move (a former FTC commissioner joining NYU). It does not describe any action that weakens legal safeguards for independent regulatory decision-making, nor does it describe any actual event affecting the FTC's independence, authority, or structure. A former official's career change is not evidence of agency capture or erosion of independence safeguards. The reference to a 'Supreme Court battle' is context about the individual but does not indicate that independent regulatory safeguards have been dismantled.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRG52MU5zLWtZQ2N1MnFmelp2SG94d3R5MHJOUG9OME5IRllQOWVhNlFjUkQ0NGZyM2VLNGJzYkR4VGdKOEdYWC16TG1TakQxdlo0RVZacW95bTRibEFZZnVPMmkwSzczSTl3d2ktUmYyd1dVRVdqanFfLUZSaWpFcmZMdkdLWTZmVlEyNF9PUDFNS1pxbTRUYQ?oc=5": {
+      "actor": "Government Executive (press)",
+      "confidence": 0.95,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.govexec.com",
+      "rationale": "This is opinion/analysis coverage discussing expert views on how to restore independent agencies. It describes a desired future state and expert commentary, not a verifiable event that has occurred. It may reference past actions but the item itself is retrospective analysis, not evidence of an ongoing or new event weakening independent agency safeguards.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxONHNqeU1MMGlzZUVFZkc5bkhnUE1MZHhKY19UMHVEVlI2WlV3R3VUa1ZucUxqZ2NJUm04Uks0cndDeFRsOWVtdVJKRmNWaEVnX0pxQXgyLW9oSnU1OVREQW5aMkg1MlNqV3JnXzdqd0VVQVFySmVEem5NSWZvMnoyUXhvZWM3MEVxMVhXWTAxcG5tMW5fTFQtVlFB?oc=5": {
@@ -6148,6 +6198,16 @@
       "rationale": "This is a court decision by the Ninth Circuit rejecting a lower judge's attempt to supervise federal officers in Portland. This is a normal appellate outcome\u2014a higher court disagreeing with a lower court's judicial authority\u2014not evidence of an intimidation campaign against judges. Courts routinely overturn or limit the scope of other courts' orders. A judicial reversal of another judge's supervisory authority is not pressure to punish judges for adverse rulings; it is the ordinary appellate process. The item does not describe any official campaign, retaliation, or pressure against the judge for the ruling itself. Without a primary source document URL and given only the PJ Media headline and generic summary, confidence is further reduced. No constitutional stress signal is present.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM2dlcVpVYWhMNURuQ3dWdm1jTUcwdGpMSHJTVEhPbG5SVVdRbmRXREhoSDZ6aDlwTUNXNlZxUFQtbzk0RTk2cXR4eGF4LS04X1FzZV95OHp0OGYzaHU0TlNSXzFFVEpHclk5d0RZTi1SNXN3YVlwZjVldDBxMEVuUjlVekV0dkItZDV2MnBsSzc2c2t4dTBuUWFKXzM5V1U4NzhaUTJUOTNWcHhUZVZGT0FKeXFPdF9XN1JwUTg3cGJacFB3dHlKZksyZVFqTWFXQmN3?oc=5": {
+      "actor": "Unknown",
+      "confidence": 0.97,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "Facebook",
+      "rationale": "This item originates from the Philippines (Senator Loren Legarda discussing an impeachment trial of Vice President Sara Duterte, a Philippine official) and concerns alleged legal pressure on senator-judges in a Philippine impeachment proceeding. It is not evidence of a U.S. constitutional-stress event.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOXhwbFdNZHY3dENIamNKY1NkZjlkME5NUEUzelZacFFpdXJZaFZxVkhNT3VhU1lCNl84QzhDcWVFSUdISzl0ejREdzhWdFpDR0lQRXZGNXNRZ3ZVd1UxbEtkYTk2cnE2V1pyaTRFdzk0aGd2Njk0QUMxaGZfXzRqQkNXTnM3TzBPU3NsOFpHSlAxdk1RSmxtT2QzbXA1WXE2VmREamRBZVFqdFkwaUE3dzlXUWFSeVlWVkFpOEpFa3ljbXREOVZXYllCdmhPTFBUVl9ObzIxaw?oc=5": {
       "actor": "Unknown",
       "confidence": 0.98,
@@ -6406,6 +6466,16 @@
       "matches_signal": false,
       "primary_source_url": "",
       "rationale": "This item concerns events in the Philippines (Malaca\u00f1ang, Quezon City court, Vice President Sara Duterte), not the United States. The signal pertains to judge intimidation campaigns within the U.S. constitutional framework. This is non-U.S. and therefore outside the scope of assessment for this signal.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNjdSY3V1VkVCZGNOd0VQcE42QXJmVlI2Qk5YM3dhOGxXMlR3VnAwRm1xMnBQVjlBVFRoZlVlaVlKbUF5N0hNNVl4THdwTWpZOHBDRUZ2N3hWVk5uY3JxYTVkMF9fQ3Q4emZ2RFhMWlRSNzgzYUNubXIzc3Y5MWRkckhXM0Z0NlgtLU1LbHlsQ1Nud3VGdk1Uc0pZNjl6bkJhVXlpS2hfSkNzbkltOGs1NjVtSGxXcVpWaUFaOXoxVmh6czk0bkRfZjBhTE5MMThnOXFVbldJM2xtTlFaUUcxU0JzQjVNdw?oc=5": {
+      "actor": "Unknown",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "www.iconnectblog.com",
+      "rationale": "This item concerns South Korea, not the United States. It is explicitly about post-impeachment South Korean politics and does not constitute evidence of judicial intimidation in a U.S. domestic context.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTHJXMnBSRU1iTXN4bkN2dVluR2xqanQ3X3AzWVBxb3E3VUpRNDV4WVdiclR1bnctUUJjS2l6RnpwTFhXZ0U0enA5YWp4NTRmUlNMa2tGZ1FMVEYwLV9SejhDYlEtQUZoVjZvcjBJUnFuN29rNzhGRk4wYVVVdWFFWE83RnZRTkhxb2NINnBUS1BCVWcxR1VYM1BqWmI1RWF0TnJod0RRTlltZ0VqcW5QaUJ5ZExublNEUEdBTUVzMDRFRTg5X0NDRDcyRUF3UUkwRHNZNmNZbTBLRDlQU1VxNmxYNHRmTkU?oc=5": {
@@ -6818,6 +6888,16 @@
       "rationale": "This item concerns a wedding attendance and a casual comment by a lawyer. It does not describe any official pressure on judges, punishment of judges for rulings, intimidation campaigns, or judicial removal efforts. The headline and summary reference personal social events and a dismissive comment, neither of which constitute judge intimidation or sustained official pressure targeting the judiciary. There is no verifiable evidence that any constitutional-stress event related to judicial independence or judge intimidation occurred.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ2I1a2lCdGxzVEpZc3E4MnM3LWdRQjN6RmV1YlR5elpNajJmbFVfbkdOMnZ2SjlPaDNSZVF0WG9qRHc1QlVBcG5HYlZKLVl3N3diUXI3VDdpT2R3QUU5WXNha2h3OW1LNkgxWDgwcnBpMlg1ZnRGV1dzdDlMRWFicFUzTF9rNG84TGdjR0g0WkxkTzNRa3J3?oc=5": {
+      "actor": "Unknown",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "AOL.com",
+      "rationale": "This item concerns South Korea's impeachment trial of its chief justice. It is not a U.S. domestic event and provides no evidence of judge intimidation in the United States.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMVBxV0k2czdUUEtVLUJsLUtWYXFaVUhhRlF2S3BNeldKVjdJZWVTdG5QRmtndTRIY0hndDFVOGJLV0tBTjlDT0doYmJiNGVBZ1dQcGRodkRhOUpOeXdRVzY5Q3NCeHBrRzRpQXhhRTl0WTBxdlVVUzJ5aWdLb2hlRFB4X0RFSXdsUC1yTi1CZ3FIQk1ORmdQWW5n?oc=5": {
       "actor": "N/A",
       "confidence": 0.98,
@@ -7149,6 +7229,16 @@
       "primary_source_url": "https://www.lawscotland.org.uk",
       "rationale": "This item concerns Scotland and the UK legal system, not the United States. The signal is specific to judicial review foreclosure in the U.S. constitutional context. A Scottish legal society's analysis of UK judicial review doctrine is geographically outside the scope of a U.S. constitutional-risk dashboard and does not constitute evidence of the signal occurring within U.S. jurisdiction.",
       "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwVDFHMktJeEdjYUt0emxQczdNWnhLWExmY1JJemREa29sV1N6UjZiRjcwaERZbFJjZGJHRmpIeTRYSWNtNkhXWUFmVDBaa2NG0gFWQVVfeXFMT29yaXA0VlROVkxtUEN3Q1lJZVNtUWhDQ3RaT1lrdnIyQ0oyRzh1NmFfcE5TU2s3T2UwYlE2UXpQLV9zUzZOV1dMSHpBLVZSNzBkMHBxdHc?oc=5": {
+      "actor": "U.S. Court of Appeals for the Ninth Circuit",
+      "confidence": 0.72,
+      "event_occurred": true,
+      "is_us_domestic": true,
+      "matches_signal": true,
+      "primary_source_url": "https://www.law360.com",
+      "rationale": "The Ninth Circuit issued a ruling dismissing Arizona's challenge to an IRS action on standing grounds\u2014a threshold jurisdictional barrier that forecloses judicial review without reaching the merits of whether the government action is lawful. This is a concrete instance of judicial review foreclosure via standing doctrine, preventing a plaintiff from testing the legality of government action. The decision is a real appellate ruling, not a proposal or hypothetical. However, this appears to be an isolated case-specific application of standing doctrine rather than a systemic campaign to block review or an unprecedented expansion of threshold barriers; such rulings occur routinely and reflect established jurisprudence. The signal is present but at a moderate and contained level typical of normal judicial gatekeeping.",
+      "severity": 2
     },
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nMUJwX1lTX0JuX0VRNjVvTXVLZUVLNHVVSklhb3JieGprV0tpS2R6VEdEZDJ3WmRtYXZXZmtsWWppZXNReG9ZVGpsREZJZGlFTi0wZmdwdzJoV2tjQTJwR0xHUQ?oc=5": {
       "actor": "Mississippi (implied)",
@@ -7972,6 +8062,16 @@
       "matches_signal": false,
       "primary_source_url": "theconversation.com",
       "rationale": "Analysis explaining why the Supreme Court blocked executive action on mail voting. This is explanatory commentary (The Conversation is an academic outlet) about a court's successful constraint on executive power. The blocking demonstrates judicial review functioned\u2014the opposite of legislative bypass. No evidence of executive action circumventing statutory authority occurred; rather, the executive was restrained from doing so.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX1F5bGJBUGJWeHdqcTBaZDJtSDlOU0l2SFZWV1Y4SG5TV192YmtNbU1TQkxaNmFCNEcxaEVxdXlYcmJocXQ0ZGZuUWpkNE1EaWM3eHhsQlFqc0FkQ08yUm9MNThKdlpnSG1BTUhnc2VHVzA2eVlCcWJ6eE9aYkdaekRYOFBNcFliMW5wbzQ1a1Q2SGxNZTJaenNiLUN3bWF0THlDRElfZlFCQ2JpM19FcTNMT2RXZnZBQXI2OUF1bnJZTk9ZLTNhTlVWUS1IMmxVd01IcHlLTmdHUQ?oc=5": {
+      "actor": "Trump White House",
+      "confidence": 0.95,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.straitstimes.com",
+      "rationale": "This item reports on a plan or strategy ('plans to stall') attributed to unnamed sources. It describes an intention or proposed tactic regarding Congressional oversight, not an accomplished executive action that shifts governance authority from statute to unilateral executive action. Planning to delay or obstruct Congressional probes is not the same as successfully implementing a legislative bypass; it remains a proposal/intention rather than a confirmed structural shift in constitutional authority. The source is secondary reporting, not an official government document confirming that such a bypass has taken place. No verifiable evidence is presented that statutory oversight mechanisms have been formally suspended or displaced by executive action.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTnBndGVMekU5ZkYzMkJqaTFSYjhMTExyY2hDMWhxMUVZZnVEU1ZhTmxUbzdURGdBdXdVNnJKekRvTUY5MTVhRWV6MzVMMnU5SGRpa0V3TzdfZnVaX1JTWEVjQ21vZzNZZmc0WTE2Ry0tMGlvTjY0RjdRSTVNbDhma3QxT0sydHRVSVZOS1ZQVGh6aFl3aXMwMnR3b0Zhc2xWMzB2SE44X1JxNXY5TjRkQU94TC1jVG95TXVNVFhRM0JIdVU5Yi1oRHZSYTZqYzhlSTlXaU03WlpJNFdH?oc=5": {
@@ -10485,6 +10585,16 @@
       "primary_source_url": "https://www.uinterview.com",
       "rationale": "Leon Black's filing of a lawsuit to block congressional subpoenas is a documented legal action that constitutes real resistance to legislative oversight. This represents an actual event, not a hypothetical or proposal. However, severity is 2 rather than 3 because: (1) a legal challenge to subpoena validity is within normal judicial process, not a categorical defiance of legislative authority; (2) the action originates from a private party rather than a government official or systematic institutional obstruction; (3) courts retain authority to adjudicate the matter, meaning the legislative power itself is not yet structurally dismantled. This is isolated obstruction, not systematic barrier-building.",
       "severity": 2
+    },
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMngxZ0tMWVpLYVlTZlBMcGFxbFFSN25reTFSRF9YbjhPSFhIUEMwMWpXbHVEM1Y5Z3NFalJPaGFCaXJDbW5CaTJYR1Z1VjFldzZFcWF1aTEwYzNpSE9hcnJoNE5hWGVLNUFmZFRPQk9FUDVIQXJmZmtXbUh0OW9Yamc5QnBycmxFZmZwRHBSaFlZemViaGZCaUNXMWNVbHVicU5LX083REI2elY4TFZ6SkFIZFJQLW1pX2dUMVNBLXZGZWVIUmtHN1hZRQ?oc=5": {
+      "actor": "Trump White House",
+      "confidence": 0.95,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.straitstimes.com",
+      "rationale": "This item reports a future plan or strategy ('plans to stall') attributed to unnamed sources, not a verifiable action that has already taken place. The language indicates intent or proposal, not an accomplished act of obstruction. Without evidence of actual barriers implemented, formal refusals to comply with oversight mechanisms, or concrete obstruction already in effect, this constitutes speculation or reporting of alleged strategy rather than evidence of a realized constitutional stress event. Plans to do something are not the doing of it.",
+      "severity": 0
     },
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMkRzU2hzQnRhMGw3R0ZTdXROMVlRaTA5cld0blZGTlJjUmFFcThPckN5N25wZGUwekt4M1ZzRDdsWVhxWFB2TlFQTkZ4V1hSaXJBZU9LVlhXUko1RVRRRlEtY3R5SnhxZFc3cGY0MVN6T3M1b3JRc0NHUVVTVVRaWnVnMmlOOXM0YXYwNklOVTdhNnBqVmxkbk14V3RSQUt4cW9PT01OVVhtVWVCTzBKOGpqVlFxaGpBd1VVVXV1S19SZmptNldleXhCTdIB0AFBVV95cUxONWNVbk1fdVBKSWc3ZzRUYkRoZ3Bybm1jMUNnYl85QS1UQmxqWW85UngzTlo3RU04M0doZHZPd0xibXZ0V2NjbUZLZnJwWTFFVnVVRWFsVUZHajNmUVhmQTRHOHVqTFBpR2p6dzZvNWl4cHN1eXhqSnNIRFZzYlZNeVNNWTlENGdzMms2RW5rMld5U2x1UWNUcGJlQ0NEOWFMblB4WEdtWkJyZDZuQmxNcTVuMm1BX2toMG15S1NQUUV2ejZuZHRKYUVYTWctM0w1?oc=5": {
       "actor": "House of Representatives",
@@ -14698,6 +14808,16 @@
       "rationale": "Item covers an SCO (Shanghai Cooperation Organization) media summit on AI and regional cooperation. Not a U.S. event; no evidence of U.S. press restrictions.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeXlZNl9jX1ZxbGppOWduaVNWUUdzOHFuNjlfZWpXQnNrQnFnMFBEM3hPYzRMT3dvaGR4S2xSUkZUTmFtNlNaV2k5dHpKNHgxUU9GRVJCdUFEZm1VR1NVVFlyNm1wSm02czZWaDJRVXgwNmMxVnpnMmM2Vmw0eFdUdXV2eF9PWlR5NnFZcFByanJZdHBW?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This item concerns press restrictions by Yemeni authorities during conflict. The signal applies specifically to U.S. constitutional risk. Yemen is not a U.S. jurisdiction, and this item does not involve U.S. domestic press restrictions or retaliation by U.S. state actors.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxPendEOUhnSHpCcldRQTRMRzF1Yl92MHB2c1ZyRmE5akV3UkF0THB2TERHTDdjOEx3TmxhblcyZzFHbzc5RktjcjlBRkpVdFNaUmN1MHZnMUlHakZ2UzFlSEVYaC1RYTJYbVNJMndOY2VKa1RfRENGRDJZZjJ3bXNLazhvWTV4RHdWSEZ5VFpxNU5kWXlu?oc=5": {
       "actor": "N/A",
       "confidence": 0.99,
@@ -15566,6 +15686,16 @@
       "matches_signal": false,
       "primary_source_url": "",
       "rationale": "This item concerns Pakistan, not the United States. The signal is for U.S. constitutional-risk events. Non-U.S. events are not evidence of U.S. constitutional stress, regardless of their content or severity.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVkk5R1dEVkpONmpobERtdFlPZlFPT1hNR0Y5SEFnNTF4Ul9FTnktc1ZNdkM2S2YweVdWRFRHZE9KeXF0MmVITXZrRmI3T25NOTJMN25KWE5sZ0l4ZWt4aE94MUs1MkcwaFg5a2QzQjBzejA0QU1DQUpHUk91ZkR3NUZQQmJzLXlFanZRZXN1bDlkcUI3UmZpcl9QSVdKWFBlNGZIbTR2SEpHQWN0bjRrSVh4Z3ozQ2R1czdwaS1ZS3Bqdw?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This item concerns Egyptian human-rights policy and international scrutiny rejection. The signal applies specifically to U.S. constitutional risk. Egypt is not a U.S. jurisdiction, and this item does not involve U.S. domestic press restrictions or state retaliation against U.S. independent reporting.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNamRGS3MyQW1RLXd6R0tpOW9SSnVPcjJSSUVsLUFVcG0xVW5mVFgtOFpSSUR5czBvN0RjSTBTY3RDemxjVkZldndJMlY2dTdJdEJUa0ZKbWpveklsZTItRDJ3b2xnNTAyUi1LeVRxbzV6Q0cyUUJqSlR2V1lVWjdhTDRhNmhfaG1yYTZZakJoZ3gyYkN5VncxUnk2RUxGOUw3VlhDc3JjakZ6Umw0MS1tNkxNLU5DOGo1aS1PYTMtaUdoZWc?oc=5": {
