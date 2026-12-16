@@ -1,6 +1,6 @@
 {
   "attempted_queries": 25,
-  "average_7d": 11.24,
+  "average_7d": 10.72,
   "band": {
     "description": "Normal democratic conflict and routine legal contestation.",
     "label": "Baseline Institutional Noise",
@@ -9,8 +9,8 @@
   },
   "confidence": "Medium",
   "data_available": true,
-  "delta_previous_day": 3.0,
-  "delta_vs_7d": -0.51,
+  "delta_previous_day": 1.0,
+  "delta_vs_7d": 1.05,
   "domain_breakdown": [
     {
       "avg_severity": 0.0,
@@ -34,10 +34,10 @@
       "weight": 14
     },
     {
-      "avg_severity": 0.5166666666666667,
+      "avg_severity": 0.31666666666666665,
       "id": "executive_constraints",
       "name": "Executive Constraints and Emergency Powers",
-      "points": 1.679166666666667,
+      "points": 1.0291666666666666,
       "weight": 13
     },
     {
@@ -48,10 +48,10 @@
       "weight": 10
     },
     {
-      "avg_severity": 0.31666666666666665,
+      "avg_severity": 1.0,
       "id": "civil_liberties_information",
       "name": "Civil Liberties and Information Environment",
-      "points": 0.7916666666666666,
+      "points": 2.5,
       "weight": 10
     },
     {
@@ -70,7 +70,7 @@
     }
   ],
   "extraction_mode": "ai",
-  "failed_queries": 1,
+  "failed_queries": 0,
   "fetch_errors": [
     "election_certification_interference: courtlistener: HTTP Error 401: Unauthorized",
     "election_delay_or_cancellation: courtlistener: HTTP Error 401: Unauthorized",
@@ -80,16 +80,14 @@
     "court_order_noncompliance: courtlistener: HTTP Error 401: Unauthorized",
     "judicial_review_foreclosure: courtlistener: HTTP Error 401: Unauthorized",
     "independent_agency_capture: courtlistener: HTTP Error 401: Unauthorized",
-    "inspector_general_retaliation: HTTP Error 429: Too Many Requests",
     "inspector_general_retaliation: courtlistener: HTTP Error 401: Unauthorized",
     "military_domestic_political_use: courtlistener: HTTP Error 401: Unauthorized",
-    "legislative_oversight_obstruction: courtlistener: HTTP Error 401: Unauthorized",
-    "link resolution: 1 link(s) left as Google redirects (6 resolved, 3 cached)"
+    "legislative_oversight_obstruction: courtlistener: HTTP Error 401: Unauthorized"
   ],
   "formula": "domain_severity = max(mean_signal_severity, max_signal_severity - 1); domain_points = domain_weight * (domain_severity / 4); total_score = max(sum(domain_points), active_trip_wire_floor)",
-  "generated_at": "2026-12-15T12:35:42.377973+00:00",
+  "generated_at": "2026-12-16T12:27:13.148500+00:00",
   "methodology_version": 2,
-  "previous_score": 8,
+  "previous_score": 11,
   "primary_sources": {
     "documents_confirmed": 2,
     "documents_fetched": 10,
@@ -100,11 +98,40 @@
     "signals_queried": 22
   },
   "provisional": false,
-  "score": 11,
-  "score_raw": 10.72,
-  "score_raw_pre_trip_wire": 10.72,
-  "successful_queries": 24,
+  "score": 12,
+  "score_raw": 11.78,
+  "score_raw_pre_trip_wire": 11.78,
+  "successful_queries": 25,
   "top_signals": [
+    {
+      "confirmed_hits": 1,
+      "critical_hits": 0,
+      "domain_id": "civil_liberties_information",
+      "evidence": [
+        {
+          "canonical_link": "https://abcnews.com/Politics/trump-administrations-campaign-style-ad-fox-news-taxpayer/story?id=136723829",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEc3UWRPWjdaWkt2Wk9vcklvTkd3LUU0eEFHNnBTNGE1M01jZ1ZsczFwN0o1VjVmMk9rU3kxOUx5M1N2V1MtLVRqNjFfUXJYV0FQeFJSV3pBSEJ1Y2NFV29FMzFGLUxmVGVRa2tVVnhwM3hRYVhzSnFRM2YzUklyR3BjQm4xOUltenU0V2lRSHB2SzJlVmpMLV9lMHdGT2dJU3FBZG5FVVnSAa4BQVVfeXFMT2lPdUJtQ0JKMEs1aVhMMUFfOXFWRmxwZlBsSk9LYjFHX3pMamdNOUV6c1BNZnQwdGtVUzRTMS1IVzJoWjl4c3Z1elZtdWotY2MwazN5UzhQNGk1TGtnSGJhMzI3WUNlY3BlemEzWGlNMkpGNnFjNXZiZU1vQVZ3SFRPYklhZjN1ek4wWUN3ZUt4YUxMcDJpTmhGMjhaVkg4Wm0tMm9CbERyWnVENjNB?oc=5",
+          "published": "2026-12-15T11:50:30+00:00",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "Administration's pro-Trump TV ad is taxpayer-funded - ABC News - Breaking News, Latest News and Videos"
+        }
+      ],
+      "evidence_mode": "ai",
+      "hits": 2,
+      "id": "public_funds_political_promotion",
+      "name": "Public Funds for Political Promotion",
+      "override_note": null,
+      "primary_confirmed": 0,
+      "primary_documents": 0,
+      "primary_source_url": "https://abcnews.com",
+      "rationale": "News report confirming that an administration aired TV advertisements promoting the officeholder using taxpayer funds. This constitutes spending of appropriated public money on communications that promote the officeholder rather than serve a public-information purpose, which directly matches the signal definition. The report itself treats this as a real occurrence (not hypothetical, opinion, or allegation), though the severity is moderate because this appears to be a discrete action that has been detected and is now subject to public scrutiny and potential legal challenge. No court order has been defied, no structural constitutional breakdown has occurred, but the alleged violation of the 1950s appropriations prohibition on 'publicity or propaganda purposes' is material.",
+      "severe_hits": 0,
+      "severity": 2.0,
+      "severity_label": "Yellow",
+      "unique_publishers": 1
+    },
     {
       "confirmed_hits": 1,
       "critical_hits": 0,
@@ -155,7 +182,7 @@
       "name": "Civil Service Purge / Schedule F",
       "override_note": null,
       "primary_confirmed": 1,
-      "primary_documents": 2,
+      "primary_documents": 1,
       "primary_source_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24985/promoting-employee-accountability",
       "rationale": "A final OPM rule streamlining adverse-action procedures for federal employees is an accomplished regulatory action that expands agency discretion in removing or disciplining career staff. The rule operationalizes changes to removal procedures effective upon issuance. This is a real, confirmed action that materially facilitates politicization of the civil service through easier removal mechanisms. However, the summary provided is incomplete and does not clearly establish this as a full Schedule F-equivalent reclassification into at-will status, nor does it indicate a campaign-level or structural constitutional failure. The severity is calibrated as 2 (repeated or credible stress signal, real but contained action) rather than 3, because the rule appears to streamline existing adverse-action authority rather than unilaterally abolish tenure protections across the entire civil service. Final confirmation would require review of the full rule text, but the fact of issuance as a final rule means the procedural change has taken legal effect.",
       "severe_hits": 0,
@@ -198,35 +225,17 @@
       "domain_id": "executive_constraints",
       "evidence": [
         {
-          "canonical_link": "https://wkzo.com/2026/12/14/trump-white-house-plots-to-run-out-clock-on-democratic-investigations-sources-say/",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2NuNDNTT3Vfa3ZtdTZ3OHlKaWJ0b1ItZDZzTkhLdUxpQWZfVWFsSzU0bXJ0M2EtN1JMdWNDNlhZQ0hSQ2FfUG9tOUhiOXU0RE1pTEx0Z0RkRElvdEhqTV9LNXZKd3ZFUVNQdkR3ZGVyb2pyMkxDLVRFTE5HOXNZYTItanhqZ05HWGo3a0FaWUhBZ1hTVURfX2ozemh1UmN2b29NdVRXY0pHTGxuTjVR?oc=5",
-          "published": "2026-12-14T11:25:39+00:00",
-          "publisher": "WKZO",
+          "canonical_link": "https://democracyforward.org/news/press-releases/federal-government-agrees-to-settlement-after-legal-challenge-to-mass-federal-worker-layoffs-and-agency-reorganizations/",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOcld6TkxCQlZWQUdTQ2ZaZGcwVHpKbjN5THlKeEF1bjh1TkdXQ180bDdndllRREN3YjJUbmp5MGNVWEtTVGNQeWdFVlZzSVRMd0h1QllpZDlwLXM4MFlDaWdrdjduUFBuZ0ZjRkE3N3NtN1JCQXRjeW83bVRQT1Y4WEpmeXQtckpjMm5SXy1VOEtZZFFHamRjVEltZXdZbnpHLUhFc2trUjhYZkVmSERsNUV0VU1HSUJVYl9tRF9CVUpoUUFvX1l3Uk1hUFl1X3J1eHYtc1BONVhjYW9KRTM5MGZlLWNRQnBwSXlENG51MUFvWEdkb3JrRjg3YmhSdw?oc=5",
+          "published": "2026-12-14T18:16:33+00:00",
+          "publisher": "Democracy Forward",
           "source_name": "google_news",
           "source_tier": "news",
-          "title": "Trump White House plots to run out clock on Democratic investigations, sources say - WKZO"
-        },
-        {
-          "canonical_link": "https://www.straitstimes.com/world/united-states/trump-white-house-plans-to-stall-democratic-probes-until-his-term-ends-sources-say?ref=latest",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX1F5bGJBUGJWeHdqcTBaZDJtSDlOU0l2SFZWV1Y4SG5TV192YmtNbU1TQkxaNmFCNEcxaEVxdXlYcmJocXQ0ZGZuUWpkNE1EaWM3eHhsQlFqc0FkQ08yUm9MNThKdlpnSG1BTUhnc2VHVzA2eVlCcWJ6eE9aYkdaekRYOFBNcFliMW5wbzQ1a1Q2SGxNZTJaenNiLUN3bWF0THlDRElfZlFCQ2JpM19FcTNMT2RXZnZBQXI2OUF1bnJZTk9ZLTNhTlVWUS1IMmxVd01IcHlLTmdHUQ?oc=5",
-          "published": "2026-12-14T12:05:00+00:00",
-          "publisher": "The Straits Times",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Trump White House plans to stall Democratic probes until his term ends, sources say - The Straits Times"
-        },
-        {
-          "canonical_link": "https://www.fedsmith.com/2026/12/14/union-challenges-fsip-appointments/",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96amZIZXVwaWJ5M2RLdWNreTBVSTRFVmg2aWFST1pRQW9GdzdPQ0dzMXFuNWdQNDNjYzdFcXlRcXFRUEhwdE5SdHVPMXhydS0xWGJHM1lrZE01SmxXV1ZqbS1Xbzk4ZW5LN3AxbjlBakNtME11WFkzVkJKZw?oc=5",
-          "published": "2026-12-14T12:05:00+00:00",
-          "publisher": "FedSmith.com",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Politics Or Constitutional Law? Federal Union Challenges FSIP Appointments - FedSmith.com"
+          "title": "Federal Government Agrees to Settlement After Legal Challenge to Mass Federal Worker Layoffs and Agency Reorganizations - Democracy Forward"
         }
       ],
       "evidence_mode": "ai",
-      "hits": 3,
+      "hits": 1,
       "id": "legislative_bypass_executive",
       "name": "Legislative Bypass by Executive",
       "override_note": null,
@@ -235,7 +244,7 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 1.3,
+      "severity": 0.95,
       "severity_label": "Watch",
       "unique_publishers": 0
     },
@@ -244,6 +253,15 @@
       "critical_hits": 0,
       "domain_id": "civil_service_integrity",
       "evidence": [
+        {
+          "canonical_link": "https://talkingpointsmemo.com/fivepoints/trump-hassett-chaotic-hearing-against-federal-reserve-lisa-cook",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT2hOM2w1akFsV1dNeGI4T0Vmck5CLUxBVnIzNFFTR19CdWg5eFRuSWQ2Y1RjQUlxalBLXzg5Ulc2ZWl2Qm1XNDVHaEVDSlVEMk96M2k3Zk14U3Y3LVhHanl4eGlUVGJDOE8zQkRXUVJ1c21GckRDTDZIVlZ5ZEdjWlIzNFVPakxJbVVwVDRGZzAyVkVjd29LOGQzR01jcF9PU1UzTU1FSQ?oc=5",
+          "published": "2026-12-15T19:27:00+00:00",
+          "publisher": "Talking Points Memo",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "5 Points on Trump\u2019s Chaotic, Made-Up \u2018Hearing\u2019 Against Fed Governor Lisa Cook - Talking Points Memo"
+        },
         {
           "canonical_link": "https://www.govexec.com/management/2026/12/creativity-independent-agencies-post-trump/417787/",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRG52MU5zLWtZQ2N1MnFmelp2SG94d3R5MHJOUG9OME5IRllQOWVhNlFjUkQ0NGZyM2VLNGJzYkR4VGdKOEdYWC16TG1TakQxdlo0RVZacW95bTRibEFZZnVPMmkwSzczSTl3d2ktUmYyd1dVRVdqanFfLUZSaWpFcmZMdkdLWTZmVlEyNF9PUDFNS1pxbTRUYQ?oc=5",
@@ -254,26 +272,17 @@
           "title": "\u2018Creativity\u2019 needed to restore independent agencies post-Trump, experts argue - Government Executive"
         },
         {
-          "canonical_link": null,
+          "canonical_link": "https://www.latimes.com/world-nation/story/2026-12-14/white-house-says-there-is-no-active-criminal-investigation-of-feds-lisa-cook-on-day-of-hearing",
           "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVWxSaWRyMzN5c0ltVHhIZGI0NENKZU5ncWV4clc1ZHJqQTVxS2lTMVdFNEc3d3NwQl9fb216NEFCZHdKTEtyYWZsRlpmWF9lRjhJSnNPbDRsRHZwUlVDVFlKbHZLSkNuSU11WWwzTkJkemJvSHI2NHdLMHFjaHY3SEhISmo1TFlqY2xYOHFTSXlSY2FUM2VXaUYtVmNaVmJaMXNkZUFQSk1OVzRIbE93bnlZS3RoQWR5NmQtdWk1WlFOalg0Tmw5OTV4NHNyRDNnOEdxdzNDMC1peUJrdzMtN1B3?oc=5",
           "published": "2026-12-14T19:05:46+00:00",
           "publisher": "Los Angeles Times",
           "source_name": "google_news",
           "source_tier": "news",
           "title": "White House says there is no active criminal investigation of the Fed's Lisa Cook on day of hearing - Los Angeles Times"
-        },
-        {
-          "canonical_link": "https://www.wmtw.com/article/lisa-cook-federal-reserve-firing/74696441",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvaHVYa3dCcnNwdWJxR2kzWFdIb2lMcko2OTAxMjVJdlI5X21hYzRsVnJENGNhaWpIZFA5aUlCMW5HNjMzRE53aENKVFpGamQzd2dIZlA4aGNqYUhyWFRYb0dnODF3bkhGSUtqSVdiR3hXSlFWQzdpRGln?oc=5",
-          "published": "2026-12-14T15:11:00+00:00",
-          "publisher": "WMTW",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "White House says there is no criminal investigation of the Fed's Cook before hearing - WMTW"
         }
       ],
       "evidence_mode": "ai",
-      "hits": 4,
+      "hits": 6,
       "id": "independent_agency_capture",
       "name": "Independent Agency Capture",
       "override_note": null,
@@ -282,8 +291,8 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 0.95,
-      "severity_label": "Watch",
+      "severity": 0.6,
+      "severity_label": "Green",
       "unique_publishers": 0
     },
     {
@@ -292,15 +301,6 @@
       "domain_id": "civil_liberties_information",
       "evidence": [
         {
-          "canonical_link": "https://reliefweb.int/report/yemen/yemen-authorities-curb-information-during-conflict-enar",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeXlZNl9jX1ZxbGppOWduaVNWUUdzOHFuNjlfZWpXQnNrQnFnMFBEM3hPYzRMT3dvaGR4S2xSUkZUTmFtNlNaV2k5dHpKNHgxUU9GRVJCdUFEZm1VR1NVVFlyNm1wSm02czZWaDJRVXgwNmMxVnpnMmM2Vmw0eFdUdXV2eF9PWlR5NnFZcFByanJZdHBW?oc=5",
-          "published": "2026-12-14T06:19:13+00:00",
-          "publisher": "ReliefWeb",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Yemen: Authorities Curb Information During Conflict [EN/AR] - ReliefWeb"
-        },
-        {
           "canonical_link": "https://www.copticsolidarity.org/2026/12/14/egypt-prepares-new-human-rights-strategy-while-rejecting-international-scrutiny/",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVkk5R1dEVkpONmpobERtdFlPZlFPT1hNR0Y5SEFnNTF4Ul9FTnktc1ZNdkM2S2YweVdWRFRHZE9KeXF0MmVITXZrRmI3T25NOTJMN25KWE5sZ0l4ZWt4aE94MUs1MkcwaFg5a2QzQjBzejA0QU1DQUpHUk91ZkR3NUZQQmJzLXlFanZRZXN1bDlkcUI3UmZpcl9QSVdKWFBlNGZIbTR2SEpHQWN0bjRrSVh4Z3ozQ2R1czdwaS1ZS3Bqdw?oc=5",
           "published": "2026-12-14T20:03:13+00:00",
@@ -308,19 +308,10 @@
           "source_name": "google_news",
           "source_tier": "news",
           "title": "Egypt Prepares New Human-Rights Strategy\u2014While Rejecting International Scrutiny - Coptic Solidarity"
-        },
-        {
-          "canonical_link": "https://www.journalismpakistan.com/behind-falling-journalist-deaths-repression-persists",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMW9DNzZLaGNJZkVaLUJmR3Z3YTVvVzN6TmlfakxHNC1sSU9KWXdxYTNJLV9ITVRaSVdkN2VoVnhGRm9keHcwVTE3TkRfZnJ3dHE1N2RzTnhQa0owMXpwSUZJQUdETHU0d2gwNG4xeU5oNGJTTmM3ZF9yLW5HRUpTem9faTlONncyNWJFWFlSbnc?oc=5",
-          "published": "2026-12-13T17:40:17+00:00",
-          "publisher": "Journalism Pakistan",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Behind falling journalist deaths, repression persists - Journalism Pakistan"
         }
       ],
       "evidence_mode": "ai",
-      "hits": 3,
+      "hits": 1,
       "id": "press_restrictions",
       "name": "Press Restrictions or Retaliation",
       "override_note": null,
@@ -329,26 +320,7 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 0.95,
-      "severity_label": "Watch",
-      "unique_publishers": 0
-    },
-    {
-      "confirmed_hits": 0,
-      "critical_hits": 0,
-      "domain_id": "executive_constraints",
-      "evidence": [],
-      "evidence_mode": "keyword",
-      "hits": 0,
-      "id": "emergency_powers_expansion",
-      "name": "Emergency Powers Expansion",
-      "override_note": null,
-      "primary_confirmed": 0,
-      "primary_documents": 0,
-      "primary_source_url": null,
-      "rationale": null,
-      "severe_hits": 0,
-      "severity": 0.25,
+      "severity": 0.6,
       "severity_label": "Green",
       "unique_publishers": 0
     }
