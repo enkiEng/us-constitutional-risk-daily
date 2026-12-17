@@ -554,6 +554,16 @@
       "rationale": "Civil rights groups are alleging that ICE has defied a court detention order from San Francisco. This is a credible mention of alleged executive noncompliance with a judicial order, reported by a legitimate news outlet. The allegation itself indicates a real potential stress event (an agency allegedly flouting court authority), though the use of 'allegedly' and the fact that this is framed as groups seeking enforcement (rather than confirmed defiance) places it at severity 2\u2014a credible but contested signal requiring verification through enforcement proceedings.",
       "severity": 2
     },
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93RjVmTUd6SFRPNmhxNXBaXzJPVktTLXByWVljdG9EcTh0UVJxQ0ZpRkx1Z2hFTlJsV0plX1FWanJCb0lWQ2JvNGtYYU5GNjhCVkhSOHJwTXY0SEZMRVFXRUZsdGFXTnN3?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This item is a historical retrospective about the 1970 US postal strike. It is not reporting on a current or recent court order noncompliance event. It is analysis/commentary about a past labor event from over 50 years ago, which does not constitute evidence of executive or administrative refusal to comply with a court order occurring in the United States today. The signal requires evidence of an actual present occurrence of court order noncompliance, not historical review.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZc3ZGVVRCZ3ktQ3JnbHhGRzJJVzVtNDFEajlDME5ORHZ3aWRVby14WlBHbWM2ckN4Nk1ZcHd0QkdhYll2VjFsbkhsQlpiUVpVZ1RkTzBqSFJEOUlTZVI0QzZhLXhEOVUxZ2RZejdNZw?oc=5": {
       "actor": "Just Security",
       "confidence": 0.95,
@@ -1256,6 +1266,16 @@
       "rationale": "This item reports on political marches planned in India by the Indian National Congress party. It is entirely non-U.S. and therefore irrelevant to assessment of U.S. constitutional risk. It does not match the signal and should not be scored as U.S. evidence.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNkRqRlpnQmlWdVd0NDN2WlROTjBoMjZ2OVRFdkRYblcyajBvVnJiamx6eWpOYl83RVBHTkdQNXB6Tk5vZG1lUUdVdE4xVTQyU3BSWkdoaGRtZExKd3N3VHhDYmwxMGZ5RVZEUUV4REY0V2szYWpHWUM5X0ZyWHVnZXJnZUNNcjRRd1Z4bDc0alVNRjVBWG9lYVJmMnJvQlp3eV9pcDVSSjFjSnB4RGR5Q3lBdHdqVERnQkpiVTdFMUxhSF9FeGZBQVlRbE9DWHpUNWhYRUExSdIB3AFBVV95cUxPWGRHd2xTVjV5UFRDeDVickwwTGg1MWpSeXpwMlhRUThvd1pmdUFlcnhubTR3Ung2UWF4RGMyWGpTRUZCcDhBOXhzb1k2c1BtVzVsV1pUVzhmb1gzXy1ySFRzcnpvbTN2ek4wc2VzamJYRVhOazY2cG5mQ2FyWVlEeEUzdDVGQmdBU0k4U1JwV2Z4RHAxMDZmTGVBNERZSE1Ycl9sSlBwVDhjTTlCMU5haDZHMVBZeDZOYThFcmtIbWgtT3FIZFVvaWZveGVqUVBJWFN1R1dIYUVYbHpO?oc=5": {
+      "actor": "Ohio Secretary of State",
+      "confidence": 0.75,
+      "event_occurred": true,
+      "is_us_domestic": true,
+      "matches_signal": true,
+      "primary_source_url": "https://news10.com",
+      "rationale": "An Ohio secretary of state demanded resignation of local election board officials following a failure to count votes in a legislative race. This represents a partisan state official using authority pressure against election administrators, though the severity is moderate (demand for resignation, not removal or defiance of court order). The missing votes were discovered, and administrative action was taken in response.",
+      "severity": 2
+    },
     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbzhmeW1EeDQzWHRFYlFGOVdKbXgyUnhGVTZXY3REU2tid1JJRTZyaGdUNGxSeV9xWVQtMlhfM19QR0owWnBZbGd0R0ttTkUzekVfY3J4Qzd3ZEtGd0FqZlNQX3p0UW5RYzVxbmIta2lUVGJjLU9wWERlYjZmaEJGYlBoblJXTlVhWXlwNU9UZC13UFJKeHJGTlZ0SFM1RFFKVFZBZy1qT1AzcFQ1dGxneGZZTHRDRlNlRlNiM2xnWGRmeE5SZmFEUTVoSlBvcnlvMkFpU21Zbmw?oc=5": {
       "actor": "voters",
       "confidence": 0.95,
@@ -1386,6 +1406,16 @@
       "rationale": "Article reports a governor-elect's announcement of a bipartisan transition. A transition announcement is not evidence of election administration capture or partisan control of election processes. Normal governance transition coverage.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZFc3Q1M2NktFYktMbThPNkt4bXZTcjVDT2pxVS1vaVE3N1RESTBlM2lGdGF5OWxDa2xEXzRaNDV6emtoUGMxWjFfVERCUE43enVzSEMyel9Pbzd3MlZzS3ZqS3AtX0xmd1FSVHZrNzJLQWZ3YTBMYUNZUWtKSVpwajVEWHdIakFTSmtiWGE3bEdwVElpdGRGcHpuTDI1SWpLVGNsVmU0VktyT3ozR2EzYWZ0Z0ZnNzZkTGVJV0hFbG5ySGxMZmJRZUJSUmdITFVfY0paLUlXSjl2SGwwcFRMMg?oc=5": {
+      "actor": "Ohio Secretary of State or state election authority",
+      "confidence": 0.76,
+      "event_occurred": true,
+      "is_us_domestic": true,
+      "matches_signal": true,
+      "primary_source_url": "https://newsbreak.com",
+      "rationale": "Lucas County elections board told to resign following discovery of 437 additional missed ballots. This is a third corroborating account of state election officials demanding local board resignation(s) for counting failures. Real action, credible stress, but severity remains 2 (administrative pressure response to failure, not structural capture or defiance).",
+      "severity": 2
+    },
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSHQ5akQyeWo0MGNwcHJtc1JybmZjcWRudFFNWHdoMFh4WEpPNHJ4Tk1nSFFFMUNDUklra0E5bzU1SWNlMmQtcjNpTnQ3MEFsYUZzc0xYa2tLME1wQ3FfLXZoeks1VU05eFBFUEtrVXduSnVBVGxSTDJIVmw4cUloY1RrLVVxQ1pVZTFsdkthNFhuWWNZQU5MS09wME50Z0JyOXdLRXpMMXgwLUc0RVU4dnZ4WnVUbDBHal9vQ0dUenJtVTFJbDdaU2hpVGxpMHFVUGFYQzhxcWpkQmZCY3R5MUJERQ?oc=5": {
       "actor": "Unknown",
       "confidence": 0.95,
@@ -1504,6 +1534,16 @@
       "matches_signal": false,
       "primary_source_url": "",
       "rationale": "Item reports India domestic political dispute involving opposition and BJP over Election Commission dissent report. Non-U.S. event; irrelevant to U.S. constitutional signal.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRVpKYmphcGJTaVBKbGVxWmdaMnVzT1p2SmF2OVo5alNSbmxUWjF4ck1NZmJsRmRYSlVsVmhvNGoyaU1aZlRZVWxOUGxmN3JpemZjaVBFLWx1RlV5dHR5SjY1V0ZnbVV5V25rdTlFeUp0MEhSM0UtSFEtSjROY2tydEZaQkdrS2dfUE45TDM4Xy1mWENIVmdDeS1hZExQNWFsS3h0OTdONmRJWWlRQUhiX0dacXZ0UUE0VHpLTDFfQk9CZ2xLaGRMaTdJMExPY2haLTJjZDNlLWpwRWJ2R1VCb3k4dUlSSWp3SFl2N3dSNA?oc=5": {
+      "actor": "USPS",
+      "confidence": 0.82,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This reports a watchdog backing a whistleblower allegation about a proposed or planned USPS policy ('was set to impose'). It is a proposed rule or allegation, not evidence of an actual implemented policy change. No concrete action by election administration itself is documented here. Not evidence of election administration capture.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQN3ZBc2VaajVjaUhldXlWSlVhX2xEWXdCQmhDR0RRblZ2T1EzTkhtVl9EUzZvZUdwUUlaS1I5czFWdGkyX1EtLUNkVFMyTlJqNDFnV0ZPajRqWHhPc0prNUIwWUo2ZkhIeTAtalBMQi1TdkVqQ0kzZ29lVXlvRk93STJibTRnLUFmUDZ3SWcwbjVtUHVpRzBuMVRTOUFZS1hpUGQza2prSDJURFBjWUZTSHh2REtCbTN6aW1BLUt6TDYtOG0tbzJMU3RPZnZjLWNWVmxrZjJaWFhNVGdsSEh4MHpMYUZxZ21JRC01UU9PcTg4QS0yMDZOR0lNSWFlWTZObzNwUWs3Q0dXMFdkc0NtT0FPSVFkTjlsN0h1WGxMci02Y0hZZjZQU1c1bmliVDhIeEM5VTFzTHpHbWR1c2N3dmVLUFlHcHBEVTVGc3J2OXU1cXJWd1laU3FWclV3RzF2V2FzV2NZN045aEVhOWRMTQ?oc=5": {
@@ -1655,6 +1695,16 @@
       "primary_source_url": "https://newrepublic.com",
       "rationale": "The provided item contains only a bare headline stub with no substantive content. 'Breaking News - The New Republic' is insufficient to confirm any real occurrence related to election administration capture. No verifiable facts, dates, actors, or actions are present in the item. Without actual reporting detail or official documentation, this cannot be evaluated as evidence of constitutional stress.",
       "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZY01mdWV4NXFXdjRFRUJVUWR2bUtkaHVxZTZJTXRzSHBoR3M4ODlLZDQ4eWpKb2l6X3gzWXM2RkZ3R2ptN083VzhRbUJmM2ZqUU1lblhMQmZGUXJlbTdn?oc=5": {
+      "actor": "Election deniers (unnamed)",
+      "confidence": 0.88,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": true,
+      "primary_source_url": "",
+      "rationale": "An opinion/analysis article alleging that election deniers 'are trying' (present progressive, forward-looking) to 'booby-trap' a state board. This is punditry/allegation about alleged ongoing or future attempts, not documented evidence of a completed action of election administration capture. AlterNet is opinion-driven; no specific, verifiable action is reported as having occurred.",
+      "severity": 1
     },
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52aTBxYVpyem1GeVVxY3hjXzZndElheEZuQkpRN080Y3FRdXBfVzR0ZEpNTzRGaW5YTm9KVGVEdmkySXVnLXZTX2R3cEVrbG84TUdybTZqNzF1a1YzaHc?oc=5": {
       "actor": "Democrats (political campaign)",
@@ -2096,6 +2146,16 @@
       "rationale": "A lawsuit alleging FOIA violations and questioning an executive's removal is a real legal action. However, the filing of a civil suit for records violations does not constitute evidence that election administration has been captured and moved to partisan control. This is a dispute over transparency and personnel procedure, not evidence of systematic partisan takeover of election administration functions.",
       "severity": 1
     },
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTFhkVUNCQ1dBOXlXTDYxelRCTGplWTFlaEVDYVpKYmw5cDJpQTZtZUdWQlM2WTFDeWFDb2NPVF84RUprbVI0WV8ydjMyeHFTTklPUExoZldIVDEwd1JXZ0dVVXpxSDA1dHdTYm8yRnA0Vi1TMkNDbmFnM3FJYkplMUp30gGCAUFVX3lxTE5FWU1mSl9GR0RKUlotZEs4bXpQaTU1ME1Mb3ZPcl9ydUdKOU9mX1g5SnllOGNub0czNm1YN2dsVDRMLXpqdG4zMlJYa0Fyd3FxX1JzOWg2cThVdEN5TFlFbjJ0RDdoaUFweDJKNGIteURrNWRob3ZCMmNUZWxQRFNIQVE?oc=5": {
+      "actor": "NC GOP lawmaker",
+      "confidence": 0.95,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This reports that a threatened removal did NOT occur ('CMS escapes...without facing'). The item describes a threat that was not carried out, not an actual event of election administration capture.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZW5QVTgtWFhobXNwNVRZVlhJRFRrWm9UcnFHWnFldmM2VWJ2aEJYUnlkVlpIazV0bDBoWnpZRGFHZTBZbWlHVkcwTC0zZXBvV2lGMnFBMzhmeURPNlpYYVA2SDFzRU5CcXNQZW9vM3BidnZFVVFWd2Q3Vk9UazA3Yk9uaw?oc=5": {
       "actor": "Trump administration (hypothetical)",
       "confidence": 0.95,
@@ -2255,6 +2315,16 @@
       "primary_source_url": "https://CA.gov",
       "rationale": "Statement by a governor affirming commitment to free and fair elections and defending against attacks is not evidence of election administration capture or partisan takeover. This is standard executive rhetoric affirming democratic principles, not a verifiable event showing movement toward partisan control of election administration.",
       "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlgyTUdmUWxubXpQbktnUm1rSGwtQXhXUFk2RF9zUVI4c1dSaHd3X1Npd0tKRUdXU2lpc3NsaW1kS2x3bTRVam9GYzljc2x5c2d1d1pxeGN2V3lYV0Vpc2hZSllPQkpXLVI1VE5nX0xJVjBJOHE2UUNGc3FoTE91X2dNM1VfMDNvSGc?oc=5": {
+      "actor": "Ohio Secretary of State",
+      "confidence": 0.78,
+      "event_occurred": true,
+      "is_us_domestic": true,
+      "matches_signal": true,
+      "primary_source_url": "https://news.yahoo.com",
+      "rationale": "Corroborating report of Ohio secretary of state demanding resignations after discovery of 2,567 missing votes that flipped a legislative seat. This is a real action by a state election official pressuring local election administrators for performance failure. Severity 2: credible stress signal (actual demand for resignation), but not a structural capture event and potentially justified response to administrative failure.",
+      "severity": 2
     },
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNDU4dlREWDZuaVRvNnU5SktLR1ZUTExrZ1JxdGUyV2lmVkRoNTlRVWhaaTVLblp4QWlRVUM3R2tuWS1jX2NacmVPNFp5eXpOODlha0FTWkU5T1VMamtyN1Z0bTNYVmJQcTYzWVFsV0lWRmkxckVGd1dpRzQ3eE95VW1hSEh3TDdINVE?oc=5": {
       "actor": "Election officials in North Carolina",
@@ -2534,6 +2604,16 @@
       "matches_signal": false,
       "primary_source_url": "",
       "rationale": "Item describes bill filing by Democrats in the Texas Legislature during a legislative session. This is routine legislative activity, not evidence of election administration capture. No specific action affecting election procedures, electoral neutrality, or administration staffing is described.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSklWQnMzMXZUdEF1RTVXNTZaaktHSUtvU0lIaXhVUEpPQ0taSzhPUWk4YW96M1dOQXBRUDlrSXYxRENSNnlndzNYWWR5dTFJc3FBN09ubXF1c3c3b2Q3R1hOM3Q3X3NkV09fUC1JSXJkSDJ2a1JyNkp3OVRkRWNkUnUzRGFEcThkRGlUNTRUQklNVDI2ekZJ0gGcAUFVX3lxTE5VVVZkTUVnS2p1VTBkTTJCOW5ieUsweU5xNWNGcDR5cE05MVhJQ1NrSnVveDExbXllWllQOHdCRWJjM1lvNVZMTWd3TFo3ZTEzMmcxTWlVcWZyaEZCem1FTVNuVjBOMG0yUVlWSGpac25YU1l4Q0cyQTRIY2ItTWdFSG44elQwX09xS2JsOWdsVzRfLUZsMHNHV3Ryaw?oc=5": {
+      "actor": "Trump (chief executive staffing)",
+      "confidence": 0.98,
+      "event_occurred": true,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://abcnews.go.com",
+      "rationale": "Personnel change in the executive office (chief of staff replacement). This is unrelated to election administration. It is not evidence of election administration capture or movement toward partisan control of election processes.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbWo3aTBQVUFXRkVCcjhpLVZmamF4VkN5b05jTFBXQXhralRTdDI4cnFvUDBNMGM3WkFBbWpTclFjR2JYZURZdHB2UWpsOVo1Zm5xSDU1aDVnaGd4RTB1YWVkLVV2LXVpT0g1ZGJUeGVkNkpGeFRkMDYyZHFOYlR0aDJudWJxcDlBVG9WenRxeVNSWmJxb0tV?oc=5": {
@@ -4624,6 +4704,16 @@
       "rationale": "Item provides only a headline without substantive content. Cannot assess whether any verifiable action weakening independent regulatory safeguards actually occurred. A headline about 'unaccountability' may reflect opinion, analysis, or discussion rather than evidence of a specific constitutional-stress event.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMiigJBVV95cUxNYTBtdjRhUzEzSkNpQkEwOER0S0JGTUduNVZJTkdJQmRtRDdMeE9hTG5xZFQ2Z1A0a0FtS2R2YVMyTGtRVi1fa3ljV19BNjFhaEw1WXczUC1lanVuemVOQ284ZXdhSlQzSzVNOFNxTUx5N0N0ejNLekJsZ3JvUkdhZ2haQ2tRcXdndndNY0tSaWpzNUJKRlRPWVRoM1VGWWJ4NGI3ZHBNUE84Um9vdlNXNzNZR2E0SDNlbUkzcENlbF9wZVkzNXl3YTZaX3R4V3BzWHdDcGszdmtPVFBqck1DVkhaWjQ1UGUteFEzdmNlNXo5U0I0Tk1ZQnowNVhlV3hEa0lfYVMtR1BVUQ?oc=5": {
+      "actor": "Supreme Court",
+      "confidence": 0.85,
+      "event_occurred": true,
+      "is_us_domestic": true,
+      "matches_signal": true,
+      "primary_source_url": "https://www.legal500.com",
+      "rationale": "The Supreme Court has issued a ruling that overturns removal protections for independent agency commissioners, specifically allowing removal of an FTC Commissioner. This represents a confirmed, high-severity structural action that weakens legal safeguards preserving independent regulatory decision-making. The removal of statutory protections against removal is itself the dismantling of an independence safeguard, not merely a proposal or warning of future loss. This materially changes what executive officials can now do without additional legal steps\u2014they may now remove FTC commissioners previously protected from arbitrary removal. This is a serious, confirmed action meeting the severity-3 threshold: a court has verifiably altered the legal landscape governing agency independence.",
+      "severity": 3
+    },
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSDNkQXYtVktHT2IwVkpGQXBwbHJzdVNmOEcxN3VpVTcyYm1ydlRZQjNiTmM4Q19jMl9aYTVPS0dYOXU2MTF1M2ZMdXRDQ0w0OFFrbW5MNnFyejJkS3pfMHNtcjNQZEVOVmI4bmJZWDFvMjY0UWlPZzJiQWtqcW1oX1NOS0RnbHBuOG1z?oc=5": {
       "actor": "The Daily Economy",
       "confidence": 0.92,
@@ -6278,6 +6368,16 @@
       "rationale": "This item describes judicial proceedings in a foreign jurisdiction (Philippines - ABS-CBN is Philippine news; 'senator-judges' and '#VPOnTrial' format suggest impeachment proceedings under the Philippine system). The signal concerns sustained official pressure to punish U.S. judges for adverse rulings. This is non-U.S., therefore not evidence of the signal occurring in the United States. No U.S. constitutional stress is present.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZmxJS1JEeFh2VTZEV25PdzMybzdJc192OHNDVWJ5MVRtbmo2SUhHNFVocHdqNjRmaUdsMjUwci1zTFZHNi1OTnRIYmdtQ0EtNWxJVENqSlVZeG5RSHJUcnBrWDliSnRUb0RocTBHdm5wZVF3eU9VV0g0VXRId0pLT0ttVG5ES1FKRFhSTUNoLW9tVjg5TlU2OWoya0N3dGxlMjg3RmdwNFpJcWpLR3p4TVJwRlRobFUtRUExbl9DeXUwSUZsOXowLWJ6ZV9YNlg3Z2NpRXhTOA?oc=5": {
+      "actor": "Philippine Impeachment Court",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "https://www.facebook.com",
+      "rationale": "Event is from the Philippines, not the United States. Signal applies to U.S. constitutional threats only. This concerns Philippine impeachment proceedings, which are outside the scope of a U.S. constitutional-risk dashboard.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaUQ3SU54dVpRamFqd3R3SlByWHpUdUxqbGFja25qSUY3N2hodm9pTHExbkplZ2E5Yzk1YTk0aTdhdzJ5M1RzdUUxa21mMU5Qdk91djF2bnd5MVhwRHcxSlE2Q2xET2RkTm4yTlNjaEk3LXhRdk5qVHVRY1BSRzRGM2JFOFhWa2xpenJ6djdZVVc2cm1ZQURONTJ3bnFPT2otSDdnRVVBWXhjU3Y0REZpZnBhdDI3RXNuTllOUVBzd2dZTGVlck5YZUJjSW9NRXdBajg4a1VTaw?oc=5": {
       "actor": "Philippine Senate",
       "confidence": 0.99,
@@ -6738,6 +6838,16 @@
       "rationale": "This is analysis of international law issues related to impeachment charges against Hegseth. Like the previous items, it concerns impeachment of an executive official and is unrelated to the judge intimidation signal. It is commentary/analysis, not a report of actual pressure on judges for rulings.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yeThQNkJjb0x0a09SWC1zVW1Fbkt2OFFIU2l2OFJ0cWsySmR5enFKeG1mVk5NT3hLRmo2MkNaZ3RXSnl0Mk1QTEtndWU0N0x3OHV1VGY5MFF5WVBXRmM0SlNjWFZsTjRxVkVBTFFGSDhJYXR4MEE?oc=5": {
+      "actor": "Philippine Senate",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "https://www.demokratis.co.id",
+      "rationale": "Source is Indonesian news outlet Demokratis.co.id reporting on Philippine Senate impeachment proceedings. Event is located in the Philippines, not the United States. Outside scope of U.S. constitutional-risk dashboard.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3RFlJM2dLXy1JQnpHU1YxRnFOTnNDcUpLVm81SmYwZ2V1SFBhM0RGWFBpMGFDWm5fblJKTzlzVXRhOU1iX2V1dVFzTFlYZ3BJNGFNMDRid29VeVZOUHNEcEZfNEtQV3E0ZEloSW5qVEh2Uk81bWc?oc=5": {
       "actor": "N/A",
       "confidence": 0.99,
@@ -6866,6 +6976,16 @@
       "matches_signal": false,
       "primary_source_url": "",
       "rationale": "This is an editorial commentary about South Korean judiciary, not a U.S. domestic event. The signal concerns U.S. constitutional stress. Non-U.S. events are out of scope regardless of content.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbkR5TFhySVFoWE5sY0t2R2FWbElqR242dlBiRWtmenl5clViM09wSkFnY0didUhNQVg2cXdHYUFsMFI3c2ZteHV1clpHZ04wdWI2YXhNWWZGYUZZWFFYbmJfcnNSUWRaNVQxMWs2ZUV2OW5SOVg2Nkc5aEVCbGxTMTkxdDVEVzYw?oc=5": {
+      "actor": "South Korean conservatives",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "https://www.chosun.com",
+      "rationale": "Source is \uc870\uc120\uc77c\ubcf4 (Chosun Ilbo), a South Korean newspaper. Content concerns South Korean political divisions, not U.S. constitutional matters. Outside scope of U.S. domestic signal.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX0p3QkRXbDN0NXdwdnNlSXV1TXRkR0k5SmlJZ2pUZllPZFNpVzFmNkF4VkF4QXhNT0ZPRWlZTU8tSXdjVlMxbUFJTWZxU3JWc3c1LWFxbDBKM0poWjB5c0J4WnVqZWl5ZF94cWIwb0g2enlET3A3NlpaRk1xSTNkLWdQWnBacnVy?oc=5": {
@@ -7297,9 +7417,29 @@
       "primary_source_url": "https://www.reuters.com",
       "rationale": "This item concerns South Korea, not the United States. The signal applies exclusively to U.S. constitutional risk. Non-U.S. events are out of scope regardless of their nature or severity.",
       "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWUREZTdLVmhLdzF3aklNN01LaG1ja2NCY0JLdmFlTTRuOEtfN05YVDdzTzlsRlE5cl9hS2RYZkozaXh5ZDkwbW1QYThWZGZkUlBlaVJJNGtvR0xlUnh1N25HNy1pdUFJZjdKM1poVlhHbVBiU2tYTmh4a2Jnck1OV3NuV2RmdmVYRGtpQkpSNkF3TEJnc195azBqWm9GMjVpUU9JTEZQTWdDbk1PdXAtTC1SMXN0MmRnSXV2RUhTb0h6eF9rMnBxRXVWcFo?oc=5": {
+      "actor": "Philippine authorities",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "https://www.gmanetwork.com",
+      "rationale": "GMA Network is a Philippine media outlet. Content concerns Philippine impeachment trial of Sara Duterte (Vice President of the Philippines), not U.S. judicial or constitutional matters. Outside scope of U.S. domestic signal.",
+      "severity": 0
     }
   },
   "judicial_review_foreclosure": {
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPS3BoN1owN0tsRTg2ckxueUROeE95Z3pDMzIzSDh6Mk42a3JXN0h4eFRjNFdXVm1WV053MXNwbXpJSzRhaGhLRXM3dW5JU2pNX28yQ09TTThFYVFKUTJNTFU2c004RnBHNUprQngxUFpyMkJmSmhHMzRTYlJDOGZxcDVvTTA2LW5XaGpJcFpvLW9qVVVjTG9iaEw1dl9kZFFtalFsYnZRTzZhTnJpREJHM1dNamNnVjVQQzNyb0FLTDVfMEFIUHdsTy1BMFhvd0g2TXhlSUthQnhVRVVZ?oc=5": {
+      "actor": "Philippine Senate",
+      "confidence": 0.99,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "https://www.facebook.com",
+      "rationale": "This item describes an impeachment trial verdict proceeding in the Philippines (Vice President Sara Duterte). It is not a U.S. domestic event and does not relate to judicial review foreclosure in the United States. It is geographically outside the scope of this analysis.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSXZTeHFtYmpRY3FwZW5sdVI0MEZSVkIwTXBGa3QwQ3p1WDhfS1JvdjloRzdsVHg3RHhIQ2R0blhjQjllNnRsQklHN09fMWpJRzdITUpRTXlYM3RSUGR6bk1QMzUxcU1wRDBtLXdiRTk5STlBQTcyRUdmTC04VzYyanBPTXVOaF93TjFqR2pkLVYwMWRfOUZhUEladzZ3LV9aS0VuZWxRRm1JTXQwQmlnVWpqd0s0WkFQRVRFZGpneUJ6XzlacDluTTJGeTVpYjJfU253Njk5UHZ1UW9q?oc=5": {
       "actor": "Supreme Court",
       "confidence": 0.99,
@@ -7610,6 +7750,16 @@
       "rationale": "The item is a headline-only stub from SCOTUSblog dated 2026-11-10 (a future date). No substantive content is provided\u2014only a cryptic reference to a 'White House ballroom battle' returning to the Supreme Court. Without detail on what legal question is involved, what court action is being taken, whether standing or justiciability is being foreclosed, or whether any judicial decision has actually been rendered, this cannot be assessed as evidence of judicial review foreclosure. The vague descriptor 'ballroom battle' suggests this may be satirical, a reference to a historical dispute, or merely a headline without supporting facts. No actual event can be confirmed from this stub alone.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSEVUMC0wb211ZTB5S2xZU05LWnRBb2ZCOHFWcHllMVNKcDd6RlJEMktmZHMtZE9KTkxJc1ZSWW8teW9iUGhVLUM1MmV6alFZUFE5NUJBdEZLbTVCVjFYUVo0N3ZXTThvM1o4ZnFpdnB2WEtzU295Y2E4SkZKQmROUWFGTG1PRmZLRTlFdXhQMllnUHlaVDVaUFJNTmpIaVNZYngwV1NWZVZuUHd1bnNDRlVYUmw?oc=5": {
+      "actor": "Tennessee Supreme Court",
+      "confidence": 0.72,
+      "event_occurred": true,
+      "is_us_domestic": true,
+      "matches_signal": true,
+      "primary_source_url": "https://www.thetennesseetribune.com",
+      "rationale": "A state supreme court rejecting state constitutional challenges to redistricting on threshold grounds (likely justiciability or standing) is evidence of judicial review foreclosure. The court has closed the door on legal review of government redistricting action without addressing the underlying legality of the statutes. This is a real occurrence by an official court body that forecloses judicial review. However, without the full opinion text, severity is capped at 2 (credible but contained state-level action) rather than 3, as this appears to be a single decision in one state and does not yet demonstrate a structural pattern or defiance of prior orders.",
+      "severity": 2
+    },
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN1ZXUHUxWTM0blNrR0hPZVJHdWhJbFJHUk9wWk5qclVhNGV6bmoxYUpkemNOT1lNS2xLdndsR095UGYyazVZT21FVHJFaHVFS2ptS1dTQUxCcFlhRlBYMlEzRWdGV2NpSEp0NVF3TTVEcldXMjJ6N29Fdkh2YWYwQ1pYSmlzRklYRG1CQXEwWkVONHl2NS1hR1llRndLVzZnMWcyeVVfYndUUDRhMVgzWkVFUzNGQQ?oc=5": {
       "actor": "KFF",
       "confidence": 0.95,
@@ -7871,6 +8021,16 @@
       "primary_source_url": "immigration-analytics.com",
       "rationale": "A federal court (E.D. Pa.) has applied Section 1252(g) of the Immigration and Nationality Act to bar a specific category of plaintiffs (Special Immigrant Juvenile visa holders) from accessing federal court review of removal proceedings. This is a confirmed judicial action narrowing court jurisdiction over a constitutional dispute class\u2014removal cases for a vulnerable population. While this reflects a statutory interpretation rather than a legislative or executive stripping action, it represents a material reduction in judicial review availability for a specific constitutional-adjacent dispute area. The action has verifiably occurred (the court ruling is issued and operative), and Section 1252(g) itself contains jurisdictional preclusions. Severity 2 reflects that this is a confirmed, real jurisdictional limitation affecting a specific group, but it stems from established statutory language interpreted by a single district court, not a novel structural dismantling or multi-branch campaign. The evidence is credible but limited in scope to one court's application of existing law.",
       "severity": 2
+    },
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdkhmRHJlZ3RISTZwNC11WngxYnpRY0tPZjdtUFZLVHIzX2N4X2EwVjZpdEdMc2tET05lb1JVOVZlVmlpMmRSNDBSeHNPOVBRcC1DX3ZxYVFTVlA5NGhfWTBmUVprVkhtX1RPUW5DdmRkdEZDUEVKMWVZQ1BsV1BlNUZGeXhjemFlMnlQYlFhaTNTb0pJenJtN1dsakMwRE0?oc=5": {
+      "actor": "Brennan Center for Justice",
+      "confidence": 0.95,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.brennancenter.org",
+      "rationale": "This item is a title/summary only with no substantive content provided. 'Major Legislation Regulating the Supreme Court' describes a potential legislative proposal or policy analysis, not a completed action that strips court review authority or removes jurisdiction. The Brennan Center is a think tank that publishes analysis and advocacy; a publication about legislation is commentary and proposal discussion, not an accomplished act of jurisdiction stripping. Without details of what legislation exists, was enacted, or is merely being proposed, this cannot be scored as evidence of a real constitutional-stress event. The absence of a date-consistent, specific statutory or regulatory text, and the generic nature of the title, indicates this is likely a research or advocacy publication rather than evidence of an actual jurisdictional removal.",
+      "severity": 0
     },
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeXJ0WllvZ0QzVGhIUEh2eFFJOXY3Tmx5d2dfcUI3bjhlUlViZDVVY3ljSExNSW5kMUdMTEZFU2ZlczZSdHBNOWJFRThWOWpvTVZCc0lCVVJGejVBblF3QlR0cjBmcFdSUmZEWjQtMFF2TW84WDl2NS1wcDNyZWV1ZUhZWGtSZmo4SS1TaDVNUTV0RXZSbVlTYlVaeWVxbmvSAacBQVVfeXFMTWJ1Y0thRXdPY1EyOUdoRUhmUkJDRDhac05GS1VpeElTZ3NFakFkcDVLb1JsUFlqS3Bja2dKRklxWENJaGRaUGpXNFRiNUozXzJYa2ZqZkYtMEtXMHJRMnY1WVJfX1V5WHZiaUJtOTNMRWk2b2pyMHFWN0RDVVFmYWZHM2lGampUeVd5SFVnekVDanVDdDREWlBXcld6WVJIR2ZRVFFhU1E?oc=5": {
       "actor": "TTAP; Governor of K-P",
@@ -8162,6 +8322,16 @@
       "matches_signal": false,
       "primary_source_url": "https://www.straitstimes.com",
       "rationale": "This item reports on a plan or strategy ('plans to stall') attributed to unnamed sources. It describes an intention or proposed tactic regarding Congressional oversight, not an accomplished executive action that shifts governance authority from statute to unilateral executive action. Planning to delay or obstruct Congressional probes is not the same as successfully implementing a legislative bypass; it remains a proposal/intention rather than a confirmed structural shift in constitutional authority. The source is secondary reporting, not an official government document confirming that such a bypass has taken place. No verifiable evidence is presented that statutory oversight mechanisms have been formally suspended or displaced by executive action.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeTU0UjVGdDdURXJHMmFZbnFiaG9oLVFKS2pRS1o1STNwVkRoaW5xNURQUzVfbXk5SWtSSUdrNXdnWWlOSFc0aHpueW9hckkwTFZxTllzaXJSdVBDQ1pRRFNxcGxSQ2RxU2RmTGtBcWoxQ3JqZXpWVTBKZmVQTDFOZEdIalI2VmZ0WUlUUDdOVDRzUi1BMms2ZzlMZkNGcXQwcHk3bGdnSEFubnY4VW5Da1pKbmxPaFJyWWxPeEpHNVN2eFJMeFFTTUliSGxNY3NZb05tNDliczNvT2M?oc=5": {
+      "actor": "President Trump",
+      "confidence": 0.95,
+      "event_occurred": true,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://nyakundi.com",
+      "rationale": "A presidential veto of legislation is a constitutionally enumerated power (U.S. Constitution, Article I, Section 7) exercised within the legislative process. While a veto against overwhelming congressional support (419-0) may be politically significant, it is not a bypass of legislative authority or a shift of governance actions from statute to unilateral executive action. The veto IS the legislative process functioning as designed. Congress retains the power to override with a two-thirds majority. This is routine constitutional operation, not executive overreach or legislative bypass. No structural constitutional stress is evidenced.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTnBndGVMekU5ZkYzMkJqaTFSYjhMTExyY2hDMWhxMUVZZnVEU1ZhTmxUbzdURGdBdXdVNnJKekRvTUY5MTVhRWV6MzVMMnU5SGRpa0V3TzdfZnVaX1JTWEVjQ21vZzNZZmc0WTE2Ry0tMGlvTjY0RjdRSTVNbDhma3QxT0sydHRVSVZOS1ZQVGh6aFl3aXMwMnR3b0Zhc2xWMzB2SE44X1JxNXY5TjRkQU94TC1jVG95TXVNVFhRM0JIdVU5Yi1oRHZSYTZqYzhlSTlXaU03WlpJNFdH?oc=5": {
@@ -10768,6 +10938,16 @@
       "rationale": "This article concerns Ukraine and discusses discharge provisions for military spouses during Ukraine's martial law. It is neither a U.S. domestic event nor evidence of U.S. military governance rhetoric or policy. The signal monitors U.S. constitutional risks, not other nations' martial law regimes.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdmN3MUxuT1dVYjFpZWhDcXRDNkRkdWxtY0lnY3FfZlN5SHFxVEZyb1VBT1Bxc3htRUViSnUwWW11WFdOWkFDNXV2eE92WHQxN1NqN1JZU1ZJUlR6RFRWSFVHQWpaWmtfMXVPVlVCOGVITU0xQlRKemhYR190Q3ZNa21XZmxSX0dEdHJHakY5R2lxTzhZWFlrNnJlWmF0dTgwTUg0ZUEyenNkUW5GejM3TUl6WTlTTHczbjhPN3pYQlVSbmFsR1ZjOVdjOXhTNHVKcmNaR091ZXJYdnlVbEptQ01EUjZMWFRnSUtiM1BST3pMT1RPS0djNi13?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This item is from a Ukrainian legal publication (\u0421\u0443\u0434\u043e\u0432\u043e-\u044e\u0440\u0438\u0434\u0438\u0447\u043d\u0430 \u0433\u0430\u0437\u0435\u0442\u0430) reporting on a Ukrainian court decision regarding military mobilization and medical fitness. It is not a U.S. domestic event and does not involve U.S. constitutional governance or military-civil disputes within the United States.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNelBPMTAzMnNtYk5YcTFNaS1FQ2hJbzRhMUM3NGNUVmVrZ1hBeDNjRmxlSTI0Rkg5SzFfbnV5eFBTQnd1STJhRWJRSXMtU2dlS3Z4ZzFJdHpsa241WDhLcmxmOERQcWxYMk9vWWRjNThnRkppSGU1Vm0tUlRQOEtSMDRHUlNQeFZtRWZMVUh1Rm1UZmp6NzgzLUxuQkhITzAtTk1PYzBYVElTX21KLUdybTQ5Q3VjZXJURHpzQnZ1eHNEQ2lOTlQ0TW93R3ctT0RmMUI2V3czOVhndXRLbXBKRWNVMC1pMUZLdEhEenNhRkFNdnZkZnlqZXM2OA?oc=5": {
       "actor": "Somalia military",
       "confidence": 0.98,
@@ -11056,6 +11236,16 @@
       "matches_signal": false,
       "primary_source_url": "",
       "rationale": "This item reports a Supreme Court decision allowing implementation of a mail-in voting executive order. While a real constitutional event (judicial authorization of executive action), this involves electoral administration policy, not military governance or martial law rhetoric. The signal specifically targets rhetoric or policy toward military management of political disputes. A mail-in voting rule, even if controversial, does not constitute evidence of martial law or military governance language. No military involvement is indicated.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMiggJBVV95cUxNaHlkYzhzYlFYeUhaT2hKMktGNHZsLTk0YlhZNG5lYklJRmtiMlpTQmZZUkpzNFpvQkxhdVhjM1FJbkVQcjl5SHo2LTI4VjkxOWprdlppMWtYeEdnckM1T2REVUtqR1hVT0M5RF9rR1hXOUF0TEVMTkprajhNcTRlRTczUXdaa1ZOWHVuX0dfMzhxNE9TMldRSjQxdmxoY3dBVlJ3TnVnTHFueV9WZDZkYzRtclQ3Sk9kLUx2ZmhNUkw4SDBuV1B1R09UYzh5Z3dfX1hsN2MtTVAzM3FVZHFadFl3RENpOVV1b1pPalVRdjRWR1RrWEJ3RUJFb0hGZXFUUFE?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This item is from a Ukrainian legal publication reporting on a Ukrainian court decision regarding wrongful termination and reinstatement of a medical academy employee. It is not a U.S. domestic event and contains no signal of martial law, military governance, or military management of political disputes in the United States.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaTJIM3BraEIwT3FRazYyU2lHVS04bEplOHItLXJlbHpzX1RlM19vZ182NXpQZXcwUENtcmdzUGtxSGxMMHpVbVVQMlRxd2FkejlqdklrbFRfUFhpVjVTVjhyOVNnZThfd3FjaEt6cUlHak5ZcmRMZlRSRnBiU1Z1QmN2X0lpZGktMll1anJZamJGdmk2cVlBeGp4aUo3R3c3c1hoNTU3TUhfZjZLT1ZsQnpZTWF4cWd3Sk9oQnVwcWh5ZVdWUUhhckNCcDBQXzMweG5JYXBmbVhqWklkRDg5ajctVjdpa2lhU3BlM0hzWDZLOXkxRVJzSUEtTUdpYVFnN2c?oc=5": {
@@ -14488,6 +14678,16 @@
       "rationale": "This item describes civil society opposition to Azerbaijan's potential leadership of an international organization. It is a non-U.S. international political event and does not constitute U.S. state action against independent reporting or press freedom. It is outside the scope of a U.S. constitutional-risk dashboard.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Qd2hLTjhhM1RXdk5RMkNXSlVhVDB5WmkyVHE5ZHJZajgydXBSVkFqQWZoMndOb0F4RXQzN2gyQXNzSWcwR1o1S1R5dmlWS1JULUNsQnp6NWRkWXl1dWg4S3plcndCRHBsQThvSWNtMA?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This is a data-driven news report about immigration deportation patterns, not a report of state action restricting press freedom or retaliating against journalists. The story concerns the nature of deportation enforcement targeting, not press restrictions, legal retaliation against reporters, or actions that raise costs or legal risk for independent reporting. The Reporters Committee aggregated it, but that does not convert a deportation-policy story into a press-restriction event.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE82RVpIUFhEZDRZSkNURHI2MEFFZHBmM1VPYS11VW9qd3p0and2S3kzVFVoSFdheDdfeUtUTFhIX2ZXVUVycmYtMGtyMWI0WU10SzZYLVhlRVM5UmV5MFVqelNWam51eVVmQjN1UQ?oc=5": {
       "actor": "Nigerian judiciary",
       "confidence": 0.98,
@@ -14636,6 +14836,16 @@
       "matches_signal": false,
       "primary_source_url": "",
       "rationale": "This item concerns Iran's media crackdown, not a U.S. domestic constitutional event. Outside the scope of a U.S. constitutional-risk dashboard.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa0NSTTItWV9JLVZiSTNhV080YjVMRWxadnB2MXduOXcybTZPU1ZKc0xYS0I1MGJLNFZxTjhOcjUwV0FMX1hDNm54bFFyUWJ0Sm9NMVNQN2dTUUJFNWF0Z2lXbWd1SHdoVnZHbTA2LXAxR3p4SlRDdnU1N0FzWmNPcXN5dmdmbW8?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.99,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This item concerns Tunisia, not the United States. The signal is defined for U.S. constitutional risk. Non-U.S. events are out of scope regardless of their severity or relevance to global press freedom.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVlFEcy1URTlzV0V1ejlPN1FvZFVLYVltX0NOVng2X0p4VTk4WjhQM1VPZ01TZ1hhSGlPbUN3a0QyTmFIVXhHZmV5Smx6TUNDd1NDNEVwQS1iUEFsQS12Z2pBcTZITWtlcGdlTGxnNDJvMTBFZzJJLVlEQTBZd3Z1dDNnYlkwdHZ6?oc=5": {
@@ -20256,6 +20466,56 @@
       "matches_signal": false,
       "primary_source_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25534/section-8-housing-assistance-payments-program-annual-adjustment-factors-fiscal-year-2027",
       "rationale": "This is a routine administrative notice from HUD announcing annual adjustment factors for Section 8 housing contracts. It is a standard, recurring fiscal procedure with no indication of political interference with statistical agencies (BLS, BEA, Census Bureau), removal of career leadership, irregular methodology changes, or withheld/delayed data releases. The item falls entirely outside the signal scope and represents normal agency operations.",
+      "severity": 0
+    },
+    "https://www.federalregister.gov/documents/2026/12/17/2026-25651/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to": {
+      "actor": "Securities and Exchange Commission",
+      "confidence": 0.99,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25651/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to",
+      "rationale": "This is an SEC notice of filing of a proposed rule change by the Texas Stock Exchange regarding independent director qualifications. It concerns securities regulation and exchange governance, not federal statistical agencies or the production of official economic data by BLS, BEA, or the Census Bureau. No signal to statistical agency integrity.",
+      "severity": 0
+    },
+    "https://www.federalregister.gov/documents/2026/12/17/2026-25674/notice-of-annual-factors-for-determining-administrative-fees-for-the-section-8-housing-choice": {
+      "actor": "Housing and Urban Development Department",
+      "confidence": 0.99,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25674/notice-of-annual-factors-for-determining-administrative-fees-for-the-section-8-housing-choice",
+      "rationale": "This is an HUD notice of annual fee factors for the Section 8 Housing Choice Voucher program. It concerns housing administration, not federal statistical agencies (BLS, BEA, Census Bureau) or economic data production. No interference with statistical agency integrity.",
+      "severity": 0
+    },
+    "https://www.federalregister.gov/documents/2026/12/17/2026-25713/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-for": {
+      "actor": "Transportation Department, National Highway Traffic Safety Administration",
+      "confidence": 0.99,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25713/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-for",
+      "rationale": "This is a routine Federal Register notice from NHTSA regarding submission of a generic clearance for qualitative feedback on agency service delivery. It concerns administrative feedback collection, not economic data, statistical agency leadership, or the BLS, BEA, or Census Bureau. No signal to the specified agencies' integrity.",
+      "severity": 0
+    },
+    "https://www.federalregister.gov/documents/2026/12/17/2026-25732/proposed-extension-of-information-collection-producer-price-index-survey": {
+      "actor": "Department of Labor, Bureau of Labor Statistics",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25732/proposed-extension-of-information-collection-producer-price-index-survey",
+      "rationale": "This is a standard Paperwork Reduction Act notice for the Producer Price Index Survey, announcing a pre-clearance consultation period. It is a routine administrative proposal for comment, not evidence of political interference with PPI methodology, suppression, or compromise of statistical integrity. The normal notice and comment process is operating as designed.",
+      "severity": 0
+    },
+    "https://www.federalregister.gov/documents/2026/12/17/2026-25741/proposed-extension-information-collection-general-inquiries-to-state-agency-contacts": {
+      "actor": "Department of Labor, Bureau of Labor Statistics",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25741/proposed-extension-information-collection-general-inquiries-to-state-agency-contacts",
+      "rationale": "This is a routine Paperwork Reduction Act notice announcing a pre-clearance consultation period for comment on a proposed extension of an information collection. It is a procedural proposal soliciting public input, not an accomplished action that restricts or interferes with statistical agency independence, methodology, or data release. No political interference, leadership removal, or methodology change outside normal notice has occurred.",
       "severity": 0
     }
   }

@@ -1,22 +1,22 @@
 {
   "attempted_queries": 25,
-  "average_7d": 10.72,
+  "average_7d": 11.6,
   "band": {
-    "description": "Normal democratic conflict and routine legal contestation.",
-    "label": "Baseline Institutional Noise",
-    "max": 14,
-    "min": 0
+    "description": "Repeated norm-breaking attempts, but institutional checks mostly holding.",
+    "label": "Elevated Strain",
+    "max": 29,
+    "min": 15
   },
   "confidence": "Medium",
   "data_available": true,
-  "delta_previous_day": 1.0,
-  "delta_vs_7d": 1.05,
+  "delta_previous_day": 8.0,
+  "delta_vs_7d": 7.99,
   "domain_breakdown": [
     {
-      "avg_severity": 0.0,
+      "avg_severity": 1.0,
       "id": "elections_transfer",
       "name": "Elections and Transfer of Power",
-      "points": 0.0,
+      "points": 5.5,
       "weight": 22
     },
     {
@@ -34,31 +34,31 @@
       "weight": 14
     },
     {
-      "avg_severity": 0.31666666666666665,
+      "avg_severity": 0.19999999999999998,
       "id": "executive_constraints",
       "name": "Executive Constraints and Emergency Powers",
-      "points": 1.0291666666666666,
+      "points": 0.6499999999999999,
       "weight": 13
     },
     {
-      "avg_severity": 1.0,
+      "avg_severity": 2.0,
       "id": "civil_service_integrity",
       "name": "Civil Service and Agency Independence",
-      "points": 2.5,
+      "points": 5.0,
       "weight": 10
     },
     {
-      "avg_severity": 1.0,
+      "avg_severity": 1.2166666666666666,
       "id": "civil_liberties_information",
       "name": "Civil Liberties and Information Environment",
-      "points": 2.5,
+      "points": 3.0416666666666665,
       "weight": 10
     },
     {
-      "avg_severity": 1.0,
+      "avg_severity": 0.825,
       "id": "security_sector_neutrality",
       "name": "Security Sector Neutrality",
-      "points": 2.0,
+      "points": 1.65,
       "weight": 8
     },
     {
@@ -70,10 +70,10 @@
     }
   ],
   "extraction_mode": "ai",
-  "failed_queries": 0,
+  "failed_queries": 1,
   "fetch_errors": [
     "election_certification_interference: courtlistener: HTTP Error 401: Unauthorized",
-    "election_delay_or_cancellation: courtlistener: HTTP Error 401: Unauthorized",
+    "election_delay_or_cancellation: courtlistener: The read operation timed out",
     "alternate_elector_scheme: courtlistener: HTTP Error 401: Unauthorized",
     "politicized_prosecution_opposition: courtlistener: HTTP Error 401: Unauthorized",
     "opposition_ballot_exclusion: courtlistener: HTTP Error 401: Unauthorized",
@@ -82,15 +82,17 @@
     "independent_agency_capture: courtlistener: HTTP Error 401: Unauthorized",
     "inspector_general_retaliation: courtlistener: HTTP Error 401: Unauthorized",
     "military_domestic_political_use: courtlistener: HTTP Error 401: Unauthorized",
-    "legislative_oversight_obstruction: courtlistener: HTTP Error 401: Unauthorized"
+    "state_election_preemption: HTTP Error 429: Too Many Requests",
+    "legislative_oversight_obstruction: courtlistener: HTTP Error 401: Unauthorized",
+    "link resolution: 5 link(s) left as Google redirects (1 resolved, 1 cached)"
   ],
   "formula": "domain_severity = max(mean_signal_severity, max_signal_severity - 1); domain_points = domain_weight * (domain_severity / 4); total_score = max(sum(domain_points), active_trip_wire_floor)",
-  "generated_at": "2026-12-16T12:27:13.148500+00:00",
+  "generated_at": "2026-12-17T12:26:42.522644+00:00",
   "methodology_version": 2,
-  "previous_score": 11,
+  "previous_score": 12,
   "primary_sources": {
-    "documents_confirmed": 2,
-    "documents_fetched": 10,
+    "documents_confirmed": 0,
+    "documents_fetched": 8,
     "providers": [
       "federal_register",
       "courtlistener"
@@ -98,35 +100,111 @@
     "signals_queried": 22
   },
   "provisional": false,
-  "score": 12,
-  "score_raw": 11.78,
-  "score_raw_pre_trip_wire": 11.78,
-  "successful_queries": 25,
+  "score": 20,
+  "score_raw": 19.59,
+  "score_raw_pre_trip_wire": 19.59,
+  "successful_queries": 24,
   "top_signals": [
+    {
+      "confirmed_hits": 1,
+      "critical_hits": 0,
+      "domain_id": "civil_service_integrity",
+      "evidence": [
+        {
+          "canonical_link": "https://www.legal500.com/intelligence/united-states/government-public-sector/supreme-court-overturns-independent-agency-removal-protections-and-allows-removal-of-ftc-commissioner",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNYTBtdjRhUzEzSkNpQkEwOER0S0JGTUduNVZJTkdJQmRtRDdMeE9hTG5xZFQ2Z1A0a0FtS2R2YVMyTGtRVi1fa3ljV19BNjFhaEw1WXczUC1lanVuemVOQ284ZXdhSlQzSzVNOFNxTUx5N0N0ejNLekJsZ3JvUkdhZ2haQ2tRcXdndndNY0tSaWpzNUJKRlRPWVRoM1VGWWJ4NGI3ZHBNUE84Um9vdlNXNzNZR2E0SDNlbUkzcENlbF9wZVkzNXl3YTZaX3R4V3BzWHdDcGszdmtPVFBqck1DVkhaWjQ1UGUteFEzdmNlNXo5U0I0Tk1ZQnowNVhlV3hEa0lfYVMtR1BVUQ?oc=5",
+          "published": "2026-12-16T13:01:41+00:00",
+          "publisher": "Legal 500",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "Supreme Court Overturns Independent Agency Removal Protections And Allows Removal Of FTC Commissioner - Legal 500"
+        }
+      ],
+      "evidence_mode": "ai",
+      "hits": 3,
+      "id": "independent_agency_capture",
+      "name": "Independent Agency Capture",
+      "override_note": null,
+      "primary_confirmed": 0,
+      "primary_documents": 0,
+      "primary_source_url": "https://www.legal500.com",
+      "rationale": "The Supreme Court has issued a ruling that overturns removal protections for independent agency commissioners, specifically allowing removal of an FTC Commissioner. This represents a confirmed, high-severity structural action that weakens legal safeguards preserving independent regulatory decision-making. The removal of statutory protections against removal is itself the dismantling of an independence safeguard, not merely a proposal or warning of future loss. This materially changes what executive officials can now do without additional legal steps\u2014they may now remove FTC commissioners previously protected from arbitrary removal. This is a serious, confirmed action meeting the severity-3 threshold: a court has verifiably altered the legal landscape governing agency independence.",
+      "severe_hits": 0,
+      "severity": 3.0,
+      "severity_label": "Orange",
+      "unique_publishers": 1
+    },
+    {
+      "confirmed_hits": 3,
+      "critical_hits": 0,
+      "domain_id": "elections_transfer",
+      "evidence": [
+        {
+          "canonical_link": null,
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNkRqRlpnQmlWdVd0NDN2WlROTjBoMjZ2OVRFdkRYblcyajBvVnJiamx6eWpOYl83RVBHTkdQNXB6Tk5vZG1lUUdVdE4xVTQyU3BSWkdoaGRtZExKd3N3VHhDYmwxMGZ5RVZEUUV4REY0V2szYWpHWUM5X0ZyWHVnZXJnZUNNcjRRd1Z4bDc0alVNRjVBWG9lYVJmMnJvQlp3eV9pcDVSSjFjSnB4RGR5Q3lBdHdqVERnQkpiVTdFMUxhSF9FeGZBQVlRbE9DWHpUNWhYRUExSdIB3AFBVV95cUxPWGRHd2xTVjV5UFRDeDVickwwTGg1MWpSeXpwMlhRUThvd1pmdUFlcnhubTR3Ung2UWF4RGMyWGpTRUZCcDhBOXhzb1k2c1BtVzVsV1pUVzhmb1gzXy1ySFRzcnpvbTN2ek4wc2VzamJYRVhOazY2cG5mQ2FyWVlEeEUzdDVGQmdBU0k4U1JwV2Z4RHAxMDZmTGVBNERZSE1Ycl9sSlBwVDhjTTlCMU5haDZHMVBZeDZOYThFcmtIbWgtT3FIZFVvaWZveGVqUVBJWFN1R1dIYUVYbHpO?oc=5",
+          "published": "2026-12-16T18:28:23+00:00",
+          "publisher": "NEWS10 ABC",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "Ohio secretary of state demands local election board resign after missing votes in legislative race - NEWS10 ABC"
+        },
+        {
+          "canonical_link": null,
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlgyTUdmUWxubXpQbktnUm1rSGwtQXhXUFk2RF9zUVI4c1dSaHd3X1Npd0tKRUdXU2lpc3NsaW1kS2x3bTRVam9GYzljc2x5c2d1d1pxeGN2V3lYV0Vpc2hZSllPQkpXLVI1VE5nX0xJVjBJOHE2UUNGc3FoTE91X2dNM1VfMDNvSGc?oc=5",
+          "published": "2026-12-16T21:35:59+00:00",
+          "publisher": "Yahoo News UK",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "Ohio secretary of state demands resignations after 2,567 missing votes flipped seat - Yahoo News UK"
+        },
+        {
+          "canonical_link": null,
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZFc3Q1M2NktFYktMbThPNkt4bXZTcjVDT2pxVS1vaVE3N1RESTBlM2lGdGF5OWxDa2xEXzRaNDV6emtoUGMxWjFfVERCUE43enVzSEMyel9Pbzd3MlZzS3ZqS3AtX0xmd1FSVHZrNzJLQWZ3YTBMYUNZUWtKSVpwajVEWHdIakFTSmtiWGE3bEdwVElpdGRGcHpuTDI1SWpLVGNsVmU0VktyT3ozR2EzYWZ0Z0ZnNzZkTGVJV0hFbG5ySGxMZmJRZUJSUmdITFVfY0paLUlXSjl2SGwwcFRMMg?oc=5",
+          "published": "2026-12-16T17:07:38+00:00",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "Lucas County elections board told to resign amid revelation of 437 more missed ballots - NewsBreak: Local News & Alerts"
+        }
+      ],
+      "evidence_mode": "ai",
+      "hits": 10,
+      "id": "election_administration_capture",
+      "name": "Election Administration Capture",
+      "override_note": null,
+      "primary_confirmed": 0,
+      "primary_documents": 0,
+      "primary_source_url": "https://news10.com",
+      "rationale": "An Ohio secretary of state demanded resignation of local election board officials following a failure to count votes in a legislative race. This represents a partisan state official using authority pressure against election administrators, though the severity is moderate (demand for resignation, not removal or defiance of court order). The missing votes were discovered, and administrative action was taken in response.",
+      "severe_hits": 0,
+      "severity": 2.0,
+      "severity_label": "Yellow",
+      "unique_publishers": 3
+    },
     {
       "confirmed_hits": 1,
       "critical_hits": 0,
       "domain_id": "civil_liberties_information",
       "evidence": [
         {
-          "canonical_link": "https://abcnews.com/Politics/trump-administrations-campaign-style-ad-fox-news-taxpayer/story?id=136723829",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEc3UWRPWjdaWkt2Wk9vcklvTkd3LUU0eEFHNnBTNGE1M01jZ1ZsczFwN0o1VjVmMk9rU3kxOUx5M1N2V1MtLVRqNjFfUXJYV0FQeFJSV3pBSEJ1Y2NFV29FMzFGLUxmVGVRa2tVVnhwM3hRYVhzSnFRM2YzUklyR3BjQm4xOUltenU0V2lRSHB2SzJlVmpMLV9lMHdGT2dJU3FBZG5FVVnSAa4BQVVfeXFMT2lPdUJtQ0JKMEs1aVhMMUFfOXFWRmxwZlBsSk9LYjFHX3pMamdNOUV6c1BNZnQwdGtVUzRTMS1IVzJoWjl4c3Z1elZtdWotY2MwazN5UzhQNGk1TGtnSGJhMzI3WUNlY3BlemEzWGlNMkpGNnFjNXZiZU1vQVZ3SFRPYklhZjN1ek4wWUN3ZUt4YUxMcDJpTmhGMjhaVkg4Wm0tMm9CbERyWnVENjNB?oc=5",
-          "published": "2026-12-15T11:50:30+00:00",
+          "canonical_link": "https://abcnews.com/US/list-individuals-including-lisa-cook-targeted-trump-administration/story?id=124968309",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5",
+          "published": "2026-12-16T07:51:38+00:00",
           "publisher": "ABC News - Breaking News, Latest News and Videos",
           "source_name": "google_news",
           "source_tier": "news",
-          "title": "Administration's pro-Trump TV ad is taxpayer-funded - ABC News - Breaking News, Latest News and Videos"
+          "title": "Here's a list of the individuals, including James Comey, targeted by the Trump administration - ABC News - Breaking News, Latest News and Videos"
         }
       ],
       "evidence_mode": "ai",
-      "hits": 2,
-      "id": "public_funds_political_promotion",
-      "name": "Public Funds for Political Promotion",
+      "hits": 3,
+      "id": "press_restrictions",
+      "name": "Press Restrictions or Retaliation",
       "override_note": null,
       "primary_confirmed": 0,
       "primary_documents": 0,
-      "primary_source_url": "https://abcnews.com",
-      "rationale": "News report confirming that an administration aired TV advertisements promoting the officeholder using taxpayer funds. This constitutes spending of appropriated public money on communications that promote the officeholder rather than serve a public-information purpose, which directly matches the signal definition. The report itself treats this as a real occurrence (not hypothetical, opinion, or allegation), though the severity is moderate because this appears to be a discrete action that has been detected and is now subject to public scrutiny and potential legal challenge. No court order has been defied, no structural constitutional breakdown has occurred, but the alleged violation of the 1950s appropriations prohibition on 'publicity or propaganda purposes' is material.",
+      "primary_source_url": "https://abcnews.go.com",
+      "rationale": "ABC News reports that the Trump administration has targeted specific individuals including James Comey. This constitutes a real occurrence of state action that raises costs or legal risk (targeting by name creates reputational, investigative, or potential legal pressure). However, the report is limited to naming individuals targeted; without detail on the specific mechanism of retaliation (prosecution, removal from office, legal action, loss of license), the severity is contained at level 2 rather than escalated. A confirmed, orchestrated campaign with verifiable legal or official action would be severity 3+. This is credible press coverage of a real targeting action.",
       "severe_hits": 0,
       "severity": 2.0,
       "severity_label": "Yellow",
@@ -138,85 +216,84 @@
       "domain_id": "judiciary_rule_of_law",
       "evidence": [
         {
-          "canonical_link": "https://www.law360.com/articles/2566287",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwVDFHMktJeEdjYUt0emxQczdNWnhLWExmY1JJemREa29sV1N6UjZiRjcwaERZbFJjZGJHRmpIeTRYSWNtNkhXWUFmVDBaa2NG0gFWQVVfeXFMT29yaXA0VlROVkxtUEN3Q1lJZVNtUWhDQ3RaT1lrdnIyQ0oyRzh1NmFfcE5TU2s3T2UwYlE2UXpQLV9zUzZOV1dMSHpBLVZSNzBkMHBxdHc?oc=5",
-          "published": "2026-12-14T23:02:15+00:00",
-          "publisher": "Law360",
+          "canonical_link": null,
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSEVUMC0wb211ZTB5S2xZU05LWnRBb2ZCOHFWcHllMVNKcDd6RlJEMktmZHMtZE9KTkxJc1ZSWW8teW9iUGhVLUM1MmV6alFZUFE5NUJBdEZLbTVCVjFYUVo0N3ZXTThvM1o4ZnFpdnB2WEtzU295Y2E4SkZKQmROUWFGTG1PRmZLRTlFdXhQMllnUHlaVDVaUFJNTmpIaVNZYngwV1NWZVZuUHd1bnNDRlVYUmw?oc=5",
+          "published": "2026-12-17T04:04:21+00:00",
+          "publisher": "The Tennessee Tribune",
           "source_name": "google_news",
           "source_tier": "news",
-          "title": "9th Circ. Says Ariz. Lacks Standing In Rebate Fight With IRS - Law360"
+          "title": "Tennessee Supreme Court Rejects State Constitutional Challenges to Redistricting Statutes - The Tennessee Tribune"
         }
       ],
       "evidence_mode": "ai",
-      "hits": 1,
+      "hits": 2,
       "id": "judicial_review_foreclosure",
       "name": "Judicial Review Foreclosure",
       "override_note": null,
       "primary_confirmed": 0,
       "primary_documents": 0,
-      "primary_source_url": "https://www.law360.com",
-      "rationale": "The Ninth Circuit issued a ruling dismissing Arizona's challenge to an IRS action on standing grounds\u2014a threshold jurisdictional barrier that forecloses judicial review without reaching the merits of whether the government action is lawful. This is a concrete instance of judicial review foreclosure via standing doctrine, preventing a plaintiff from testing the legality of government action. The decision is a real appellate ruling, not a proposal or hypothetical. However, this appears to be an isolated case-specific application of standing doctrine rather than a systemic campaign to block review or an unprecedented expansion of threshold barriers; such rulings occur routinely and reflect established jurisprudence. The signal is present but at a moderate and contained level typical of normal judicial gatekeeping.",
+      "primary_source_url": "https://www.thetennesseetribune.com",
+      "rationale": "A state supreme court rejecting state constitutional challenges to redistricting on threshold grounds (likely justiciability or standing) is evidence of judicial review foreclosure. The court has closed the door on legal review of government redistricting action without addressing the underlying legality of the statutes. This is a real occurrence by an official court body that forecloses judicial review. However, without the full opinion text, severity is capped at 2 (credible but contained state-level action) rather than 3, as this appears to be a single decision in one state and does not yet demonstrate a structural pattern or defiance of prior orders.",
       "severe_hits": 0,
       "severity": 2.0,
       "severity_label": "Yellow",
       "unique_publishers": 1
     },
     {
-      "confirmed_hits": 1,
+      "confirmed_hits": 0,
       "critical_hits": 0,
       "domain_id": "civil_service_integrity",
-      "evidence": [
-        {
-          "canonical_link": "https://www.federalregister.gov/documents/2026/12/09/2026-24985/promoting-employee-accountability",
-          "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24985/promoting-employee-accountability",
-          "published": "2026-12-09T00:00:00+00:00",
-          "publisher": "federalregister.gov",
-          "source_name": "federal_register",
-          "source_tier": "primary",
-          "title": "Promoting Employee Accountability"
-        }
-      ],
-      "evidence_mode": "ai",
+      "evidence": [],
+      "evidence_mode": "keyword",
       "hits": 0,
       "id": "civil_service_purge_schedule_f",
       "name": "Civil Service Purge / Schedule F",
       "override_note": null,
-      "primary_confirmed": 1,
-      "primary_documents": 1,
-      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24985/promoting-employee-accountability",
-      "rationale": "A final OPM rule streamlining adverse-action procedures for federal employees is an accomplished regulatory action that expands agency discretion in removing or disciplining career staff. The rule operationalizes changes to removal procedures effective upon issuance. This is a real, confirmed action that materially facilitates politicization of the civil service through easier removal mechanisms. However, the summary provided is incomplete and does not clearly establish this as a full Schedule F-equivalent reclassification into at-will status, nor does it indicate a campaign-level or structural constitutional failure. The severity is calibrated as 2 (repeated or credible stress signal, real but contained action) rather than 3, because the rule appears to streamline existing adverse-action authority rather than unilaterally abolish tenure protections across the entire civil service. Final confirmation would require review of the full rule text, but the fact of issuance as a final rule means the procedural change has taken legal effect.",
+      "primary_confirmed": 0,
+      "primary_documents": 0,
+      "primary_source_url": null,
+      "rationale": null,
       "severe_hits": 0,
-      "severity": 2.0,
-      "severity_label": "Yellow",
+      "severity": 1.65,
+      "severity_label": "Watch",
       "unique_publishers": 0
     },
     {
-      "confirmed_hits": 1,
+      "confirmed_hits": 0,
+      "critical_hits": 0,
+      "domain_id": "civil_liberties_information",
+      "evidence": [],
+      "evidence_mode": "keyword",
+      "hits": 0,
+      "id": "public_funds_political_promotion",
+      "name": "Public Funds for Political Promotion",
+      "override_note": null,
+      "primary_confirmed": 0,
+      "primary_documents": 0,
+      "primary_source_url": null,
+      "rationale": null,
+      "severe_hits": 0,
+      "severity": 1.65,
+      "severity_label": "Watch",
+      "unique_publishers": 0
+    },
+    {
+      "confirmed_hits": 0,
       "critical_hits": 0,
       "domain_id": "security_sector_neutrality",
-      "evidence": [
-        {
-          "canonical_link": "https://www.federalregister.gov/documents/2026/12/09/2026-24985/promoting-employee-accountability",
-          "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24985/promoting-employee-accountability",
-          "published": "2026-12-09T00:00:00+00:00",
-          "publisher": "federalregister.gov",
-          "source_name": "federal_register",
-          "source_tier": "primary",
-          "title": "Promoting Employee Accountability"
-        }
-      ],
-      "evidence_mode": "ai",
+      "evidence": [],
+      "evidence_mode": "keyword",
       "hits": 0,
       "id": "security_loyalty_tests",
       "name": "Security Sector Loyalty Tests",
       "override_note": null,
-      "primary_confirmed": 1,
-      "primary_documents": 1,
-      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24985/promoting-employee-accountability",
-      "rationale": "This is an OFFICIAL RECORD\u2014a final OPM rule that has been issued and published in the Federal Register. The rule streamlines procedures for adverse actions against federal employees and restricts agency ability to shield misconduct. This is a completed regulatory action, not a proposal. The rule changes what agencies can do immediately without further steps: it alters the legal procedures governing removal and discipline, which affects the institutional autonomy of civil-service protections. This constitutes a real alteration of oversight and accountability procedures within the security/law-enforcement apparatus. However, the summary text is incomplete and does not detail specific loyalty-test provisions or partisan filtering mechanisms. The rule appears to be a general accountability measure rather than a targeted partisan loyalty filter. This is a credible institutional-stress signal (streamlined removals of federal employees can facilitate politicization), but without evidence in the available text of explicit partisan loyalty criteria or targeting of specific security-sector institutions for loyalty vetting, it represents a contained procedural change rather than a structural loyalty-testing regime. Severity 2: a real, confirmed action with potential for downstream constitutional stress, but not yet demonstrating the specific 'loyalty filter' mechanism central to the signal.",
+      "primary_confirmed": 0,
+      "primary_documents": 0,
+      "primary_source_url": null,
+      "rationale": null,
       "severe_hits": 0,
-      "severity": 2.0,
-      "severity_label": "Yellow",
+      "severity": 1.65,
+      "severity_label": "Watch",
       "unique_publishers": 0
     },
     {
@@ -225,95 +302,19 @@
       "domain_id": "executive_constraints",
       "evidence": [
         {
-          "canonical_link": "https://democracyforward.org/news/press-releases/federal-government-agrees-to-settlement-after-legal-challenge-to-mass-federal-worker-layoffs-and-agency-reorganizations/",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOcld6TkxCQlZWQUdTQ2ZaZGcwVHpKbjN5THlKeEF1bjh1TkdXQ180bDdndllRREN3YjJUbmp5MGNVWEtTVGNQeWdFVlZzSVRMd0h1QllpZDlwLXM4MFlDaWdrdjduUFBuZ0ZjRkE3N3NtN1JCQXRjeW83bVRQT1Y4WEpmeXQtckpjMm5SXy1VOEtZZFFHamRjVEltZXdZbnpHLUhFc2trUjhYZkVmSERsNUV0VU1HSUJVYl9tRF9CVUpoUUFvX1l3Uk1hUFl1X3J1eHYtc1BONVhjYW9KRTM5MGZlLWNRQnBwSXlENG51MUFvWEdkb3JrRjg3YmhSdw?oc=5",
-          "published": "2026-12-14T18:16:33+00:00",
-          "publisher": "Democracy Forward",
+          "canonical_link": null,
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeTU0UjVGdDdURXJHMmFZbnFiaG9oLVFKS2pRS1o1STNwVkRoaW5xNURQUzVfbXk5SWtSSUdrNXdnWWlOSFc0aHpueW9hckkwTFZxTllzaXJSdVBDQ1pRRFNxcGxSQ2RxU2RmTGtBcWoxQ3JqZXpWVTBKZmVQTDFOZEdIalI2VmZ0WUlUUDdOVDRzUi1BMms2ZzlMZkNGcXQwcHk3bGdnSEFubnY4VW5Da1pKbmxPaFJyWWxPeEpHNVN2eFJMeFFTTUliSGxNY3NZb05tNDliczNvT2M?oc=5",
+          "published": "2026-12-17T07:09:48+00:00",
+          "publisher": "Nyakundi Report",
           "source_name": "google_news",
           "source_tier": "news",
-          "title": "Federal Government Agrees to Settlement After Legal Challenge to Mass Federal Worker Layoffs and Agency Reorganizations - Democracy Forward"
+          "title": "Trump Vetoes Epstein Files Bill Minutes Before It Became Law, Defying 419 House Votes and a Unanimous Senate - Nyakundi Report"
         }
       ],
       "evidence_mode": "ai",
       "hits": 1,
       "id": "legislative_bypass_executive",
       "name": "Legislative Bypass by Executive",
-      "override_note": null,
-      "primary_confirmed": 0,
-      "primary_documents": 0,
-      "primary_source_url": null,
-      "rationale": null,
-      "severe_hits": 0,
-      "severity": 0.95,
-      "severity_label": "Watch",
-      "unique_publishers": 0
-    },
-    {
-      "confirmed_hits": 0,
-      "critical_hits": 0,
-      "domain_id": "civil_service_integrity",
-      "evidence": [
-        {
-          "canonical_link": "https://talkingpointsmemo.com/fivepoints/trump-hassett-chaotic-hearing-against-federal-reserve-lisa-cook",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT2hOM2w1akFsV1dNeGI4T0Vmck5CLUxBVnIzNFFTR19CdWg5eFRuSWQ2Y1RjQUlxalBLXzg5Ulc2ZWl2Qm1XNDVHaEVDSlVEMk96M2k3Zk14U3Y3LVhHanl4eGlUVGJDOE8zQkRXUVJ1c21GckRDTDZIVlZ5ZEdjWlIzNFVPakxJbVVwVDRGZzAyVkVjd29LOGQzR01jcF9PU1UzTU1FSQ?oc=5",
-          "published": "2026-12-15T19:27:00+00:00",
-          "publisher": "Talking Points Memo",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "5 Points on Trump\u2019s Chaotic, Made-Up \u2018Hearing\u2019 Against Fed Governor Lisa Cook - Talking Points Memo"
-        },
-        {
-          "canonical_link": "https://www.govexec.com/management/2026/12/creativity-independent-agencies-post-trump/417787/",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRG52MU5zLWtZQ2N1MnFmelp2SG94d3R5MHJOUG9OME5IRllQOWVhNlFjUkQ0NGZyM2VLNGJzYkR4VGdKOEdYWC16TG1TakQxdlo0RVZacW95bTRibEFZZnVPMmkwSzczSTl3d2ktUmYyd1dVRVdqanFfLUZSaWpFcmZMdkdLWTZmVlEyNF9PUDFNS1pxbTRUYQ?oc=5",
-          "published": "2026-12-14T23:22:29+00:00",
-          "publisher": "Government Executive",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "\u2018Creativity\u2019 needed to restore independent agencies post-Trump, experts argue - Government Executive"
-        },
-        {
-          "canonical_link": "https://www.latimes.com/world-nation/story/2026-12-14/white-house-says-there-is-no-active-criminal-investigation-of-feds-lisa-cook-on-day-of-hearing",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVWxSaWRyMzN5c0ltVHhIZGI0NENKZU5ncWV4clc1ZHJqQTVxS2lTMVdFNEc3d3NwQl9fb216NEFCZHdKTEtyYWZsRlpmWF9lRjhJSnNPbDRsRHZwUlVDVFlKbHZLSkNuSU11WWwzTkJkemJvSHI2NHdLMHFjaHY3SEhISmo1TFlqY2xYOHFTSXlSY2FUM2VXaUYtVmNaVmJaMXNkZUFQSk1OVzRIbE93bnlZS3RoQWR5NmQtdWk1WlFOalg0Tmw5OTV4NHNyRDNnOEdxdzNDMC1peUJrdzMtN1B3?oc=5",
-          "published": "2026-12-14T19:05:46+00:00",
-          "publisher": "Los Angeles Times",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "White House says there is no active criminal investigation of the Fed's Lisa Cook on day of hearing - Los Angeles Times"
-        }
-      ],
-      "evidence_mode": "ai",
-      "hits": 6,
-      "id": "independent_agency_capture",
-      "name": "Independent Agency Capture",
-      "override_note": null,
-      "primary_confirmed": 0,
-      "primary_documents": 0,
-      "primary_source_url": null,
-      "rationale": null,
-      "severe_hits": 0,
-      "severity": 0.6,
-      "severity_label": "Green",
-      "unique_publishers": 0
-    },
-    {
-      "confirmed_hits": 0,
-      "critical_hits": 0,
-      "domain_id": "civil_liberties_information",
-      "evidence": [
-        {
-          "canonical_link": "https://www.copticsolidarity.org/2026/12/14/egypt-prepares-new-human-rights-strategy-while-rejecting-international-scrutiny/",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVkk5R1dEVkpONmpobERtdFlPZlFPT1hNR0Y5SEFnNTF4Ul9FTnktc1ZNdkM2S2YweVdWRFRHZE9KeXF0MmVITXZrRmI3T25NOTJMN25KWE5sZ0l4ZWt4aE94MUs1MkcwaFg5a2QzQjBzejA0QU1DQUpHUk91ZkR3NUZQQmJzLXlFanZRZXN1bDlkcUI3UmZpcl9QSVdKWFBlNGZIbTR2SEpHQWN0bjRrSVh4Z3ozQ2R1czdwaS1ZS3Bqdw?oc=5",
-          "published": "2026-12-14T20:03:13+00:00",
-          "publisher": "Coptic Solidarity",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Egypt Prepares New Human-Rights Strategy\u2014While Rejecting International Scrutiny - Coptic Solidarity"
-        }
-      ],
-      "evidence_mode": "ai",
-      "hits": 1,
-      "id": "press_restrictions",
-      "name": "Press Restrictions or Retaliation",
       "override_note": null,
       "primary_confirmed": 0,
       "primary_documents": 0,
