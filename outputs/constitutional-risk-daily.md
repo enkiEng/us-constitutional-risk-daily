@@ -1,10 +1,10 @@
 # Constitutional Risk Dashboard (0-100)
 
-- Generated: 2026-12-19 12:25:20 UTC
+- Generated: 2026-12-20 12:26:18 UTC
 - Methodology: **v2** (extraction: AI event extraction)
-- Score: **20 / 100** (Elevated Strain)
-- Previous day delta: **-4.0**
-- Delta vs 7-day average: **+5.1**
+- Score: **19 / 100** (Elevated Strain)
+- Previous day delta: **-1.0**
+- Delta vs 7-day average: **+2.6**
 
 ## Interpretation
 - Band meaning: Repeated norm-breaking attempts, but institutional checks mostly holding.
@@ -15,47 +15,49 @@
 
 | Domain | Weight | Severity (0-4) | Points |
 |---|---:|---:|---:|
-| Elections and Transfer of Power | 22 | 1.65 | 9.07 |
-| Judicial Independence and Rule of Law | 15 | 0.65 | 2.44 |
+| Elections and Transfer of Power | 22 | 1.30 | 7.15 |
+| Judicial Independence and Rule of Law | 15 | 0.33 | 1.22 |
 | Opposition Rights and Political Pluralism | 14 | 0.00 | 0.00 |
-| Executive Constraints and Emergency Powers | 13 | 0.00 | 0.00 |
-| Civil Service and Agency Independence | 10 | 1.65 | 4.12 |
+| Executive Constraints and Emergency Powers | 13 | 1.00 | 3.25 |
+| Civil Service and Agency Independence | 10 | 1.30 | 3.25 |
 | Civil Liberties and Information Environment | 10 | 1.33 | 3.33 |
-| Security Sector Neutrality | 8 | 0.47 | 0.95 |
+| Security Sector Neutrality | 8 | 0.30 | 0.60 |
 | Federalism and Legislative Oversight | 8 | 0.00 | 0.00 |
 
 ## Highest-Risk Signals Today
 
 | Signal | Domain | Severity | Source | Confirmed | Coverage |
 |---|---|---:|---|---:|---:|
-| Election Administration Capture | elections_transfer | 2.65 (Yellow) | ai | 3 | 7 |
-| Independent Agency Capture | civil_service_integrity | 2.65 (Yellow) | keyword | 0 | 0 |
-| Press Restrictions or Retaliation | civil_liberties_information | 2.00 (Yellow) | ai | 1 | 3 |
-| Public Funds for Political Promotion | civil_liberties_information | 2.00 (Yellow) | ai | 1 | 3 |
-| Judicial Review Foreclosure | judiciary_rule_of_law | 1.65 (Watch) | keyword | 0 | 0 |
-| Civil Service Purge / Schedule F | civil_service_integrity | 0.95 (Watch) | keyword | 0 | 0 |
-| Security Sector Loyalty Tests | security_sector_neutrality | 0.95 (Watch) | keyword | 0 | 0 |
+| Election Administration Capture | elections_transfer | 2.30 (Yellow) | ai | 1 | 4 |
+| Independent Agency Capture | civil_service_integrity | 2.30 (Yellow) | ai | 0 | 1 |
+| Legislative Bypass by Executive | executive_constraints | 2.00 (Yellow) | ai | 1 | 4 |
+| Press Restrictions or Retaliation | civil_liberties_information | 2.00 (Yellow) | ai | 1 | 2 |
+| Public Funds for Political Promotion | civil_liberties_information | 2.00 (Yellow) | ai | 1 | 2 |
+| Judicial Review Foreclosure | judiciary_rule_of_law | 1.30 (Watch) | ai | 0 | 1 |
+| Civil Service Purge / Schedule F | civil_service_integrity | 0.60 (Green) | keyword | 0 | 0 |
+| Security Sector Loyalty Tests | security_sector_neutrality | 0.60 (Green) | keyword | 0 | 0 |
 
 ## Evidence Samples
 
 ### Election Administration Capture
 - Assessment: A state election official (LaRose) has issued an order removing a county elections board, apparently due to failure to count ballots properly. This is a verifiable action by a partisan-elected official that affects election administration. However, the action appears to be corrective (ballots left uncounted) rather than evidence of systematic capture to partisan control per se. It is a contained, credible action but not yet a structural takeover. Severity 2: real action by an official affecting election administration, but isolated and potentially justified by operational failure.
 - [Mercer County Outlook] LaRose Orders Lucas County Elections Board Out After 2,567 Ballots Left Uncounted - Mercer County Outlook (2026-12-18) - https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdm1kUGhWT0ZvNFR4XzlsQmNxemU1MC0wZFJnVGM1SkJqNG53ampfbW1LejBMcW9lRnlxZms5VHZ6UjhGOUR0UWM4Vjhhd0dfcUhuX2U2cWt4TmlaZXNJNVRPMHMwMFNRVDNxZzVDX01FdzBSUzgtbkVzZGdLR1pOTm80Y2taVWNTVlcxQWsyYlMtWFNBNUJISlYxLXQ1bVZhajhJcHY0bHE1ZlNIc2NiRjg4Q2FNUkdvYmk1WVY3VjRHdw?oc=5
-- [WTVG] First Lucas County elections board member removed ahead of Friday resignation deadline - WTVG (2026-12-17) - https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaE5WSWNoX2JybXJ4bWo5bWlObzZWWVpoWXRKMEZCUDhFSUlndGpuR3hMbDRMM2VXS1IxZ0tjc25PbmIxZ0ViMjQ5MHRvZlYwSHVxNjc0U1M5dWY3d1paWDRNTFM2STZEb1VuT3l0TkRyQjhjZzB5djl2R2JwMjNOTzk2dGpWYTRWdENERjZnMGh4cjh5MlFnNHhlbEN4Y05YeHgxNlktVm52RTVFazJhcnF2WFpuSWZO?oc=5
-- [ABC News - Breaking News, Latest News and Videos] Trump director of election security sparked Georgia office raid, affidavit says - ABC News - Breaking News, Latest News and Videos (2026-12-18) - https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFNyVlNGblFCd3ZfSEo5RGl2Z1htZGh0eGhxRkJBeGFGU2JKUG5haW5VYlM5RDBXTEV0Y2R0WVdzQTh3MU5lcFgyXzJ4aXJjcm1xcjE2Vzh0T3NzWVl6ck96eDF2MW1lREd1TFZ5Rl9MT2JVcFdyelFwOUJhbGMwWWg3VGZzSi1OYlRrQXUzaVk1YUJWelJjXzJfVmV1dFExRm1hYzNteDFwZ9IBrwFBVV95cUxNU0ljTjFlZmY5cExkci1ETmZKU2d5bm5lZ2NFVTBNUjM2RmdGVHhlNi1EMDFQYzl2Y2FtbXpGY3JDSlZmejZYWGpfenBlaHdQSFJqNENPNWhCWFVJTk0wUW15V3FwTjlFLWpUR3BacEF6U2theFBDdHUwNDZac0NzN3JyR1pEcG9pWU5WTVh6MmxDVHpzT2JJQ0FLNlR3Q25nWjhYcHdKT05mSk5xaDEw?oc=5
 
 ### Independent Agency Capture
-- No fresh evidence links in the current lookback window.
+- [ABC News - Breaking News, Latest News and Videos] Here's a list of the individuals, including James Comey, targeted by the Trump administration - ABC News - Breaking News, Latest News and Videos (2026-12-20) - https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5
+
+### Legislative Bypass by Executive
+- Assessment: Multiple credible sources report that the Supreme Court allowed Trump to implement parts of a mail-in voting executive order. This represents a shift of voting-rule authority from statutory/legislative control to unilateral executive action via EO. The Court's allowance (likely through stay or injunction ruling) enabled executive implementation without requiring legislative authorization. This is a real, confirmed action that transfers governance authority from statute to executive fiat, but is narrowly scoped to mail-voting procedures rather than a broader structural dismantling. Severity 2 reflects this as a real, credible stress signal of limited scope, not yet structural failure.
+- [ABC News - Breaking News, Latest News and Videos] Supreme Court allows Trump to implement parts of his mail-in voting executive order - ABC News - Breaking News, Latest News and Videos (2026-12-19) - https://news.google.com/rss/articles/CBMigAFBVV95cUxQLUpWVmxZNkVNNGxlamhNRjkteVhjUVJNMXhDQ3Vyc3V3UkdTVEcyeUM0ZnEzTUlJQXRYMUZsNkZ5LTN5Q0VzWDFrVmVFSVlpOFBSaEpwa19qd0Q4SExzankxMEpIQjMxT2k5R0Z3emE0cDFCNng3V3lwVjBQUDg1NNIBhgFBVV95cUxOWGtmd1BpZ1U2QlJOeTZIcXhKMTVTOVFEZDJKcDJPS1NzX2NsOG1RT2w2TkpUMDkwTWY1QzlZcGt4LVlmNV9NZlFVUG04S0Y1U2hUSUdFSk5sUlFId1VsZzlnd1JvOGlWQnY2LThiN1J6cjZDSjdSWHd3elNWS3FpYWJqMXFnUQ?oc=5
+
 ### Press Restrictions or Retaliation
 - Assessment: ABC News reports that the Trump administration has targeted specific individuals including James Comey. This constitutes a real occurrence of state action that raises costs or legal risk (targeting by name creates reputational, investigative, or potential legal pressure). However, the report is limited to naming individuals targeted; without detail on the specific mechanism of retaliation (prosecution, removal from office, legal action, loss of license), the severity is contained at level 2 rather than escalated. A confirmed, orchestrated campaign with verifiable legal or official action would be severity 3+. This is credible press coverage of a real targeting action.
-- [ABC News - Breaking News, Latest News and Videos] Here's a list of the individuals, including James Comey, targeted by the Trump administration - ABC News - Breaking News, Latest News and Videos (2026-12-18) - https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5
+- [ABC News - Breaking News, Latest News and Videos] Here's a list of the individuals, including James Comey, targeted by the Trump administration - ABC News - Breaking News, Latest News and Videos (2026-12-20) - https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5
 
 ### Public Funds for Political Promotion
-- Assessment: Article reports that Trump has spent millions on taxpayer-funded promotional ads and is defending the practice. This constitutes a real, documented occurrence of public funds being used for communications promoting an officeholder, which directly matches the signal definition. The defense offered ('For the country') does not negate that the action has occurred. Severity is 2 (repeated or credible stress signal, real but contained action) rather than higher because the report describes a single administration's campaign rather than a structural constitutional breakdown. The event is confirmed as occurring, not hypothetical or opinion.
-- [ABC7 Los Angeles] Trump defends spending millions on taxpayer-funded promotional ads: 'For the country' - ABC7 Los Angeles (2026-12-18) - https://news.google.com/rss/articles/CBMixwhBVV95cUxPT3M5RlhjU3NPdVhsN1pjbUJwck5hYUd3M0hXYjdNRnllN2VnUEdVelYwc0swakExRUctZGZPMjVUSndQRGZoOXZaVFNLaEFBN0ZVSVZGNzc2ZWl6Y0hBVkFJeDV3a2JiZEhVb3llZ1RuaEQ5cDl2MDdmTHBYNDJUSmFGN3B5X2ZSY0RqVTZUM01EVWdFLVFoQ3pkTUFQTzByYzNuZ0pPNnd0S3VrS3JuV05jcFZLclJlUHF2c2FPYmgyM2FtSnBsaUU2UVB2TGNJcW9tdWpUWF9Zc3lRRHNIRVZoM3c3bW9uT21lbTRDMTZQQ1RvdVJ5M3VCVlNiTTlQUmdLYUYxRWFwWklTNjFTNmx3QkI4WEtEUi1JUTRxX2pobWgxd3lPRV9ldXdpakZBY3dNY256QWFRbnB4ckQyMTNWU3pLRS1xOVBlOEdJcnYyRVU0QUpsMW5vS1RWWWpER2VrODR4NkZfZjFWM1Y3bE04N0hGLVNYZ3Qtd2NnVDdIY0l3WHNpWktYb1ltZnZ5TVpTMWNubUxTeWdPWkFibEZyYXFGdUdtRjBIS2JSTGE1U0hHMEJrME5QeG41ekFpMFpqUjNxdFJBbmZlSFRSdVJWeVdFbFFleENUNmhTeWFEUWpUaW9lLTZkV3dleU43Z1U4YlN4SWwzSHBNR2paaEl3SWcwQVJULWdOYTZZQnBhXzJNTzViZmE0TjMyZEtMVHJkMWlMcEFWeWs4SWNTUFJ4RkthR0x2a1dHMG96OFNjbVJheElQVlpIaHJXeGJ3ZzU2Tl9hYlVYUmo1Tk5YSGdsY1l0QTU0RjJtOV8wQ1E5Y2w1TjFDX0dTUHpFZ2c2RWE1NXc4Z25PR09PWl9zeE83UXQ1YXBlelZsLW0wSG9Ic3JpYVBvcnBnazZBV1l2anRmSUcwblNDSW83VUtXaXRmSjFCVDZCdnFPRWtIS21FeDQxMFNtYVRwWERBZHRxdTU5RXlvdDdsTmgyVzRKckgtdkFTSHFiZzM0clFYaWVvbngyZVBwTFltZWswZnYtNlNBT1FwZEtvS0JNdFBtMVZIaGVCUDdSVTdZcjZTeFNEUnlnV1o1bG9hcnRoU2lnZVc4Wkd4UTNiaXItRGM5X3YzTFZKRFVydzl2UzNPS3U5YkZxQWtySTM4a0dTczh4czMxbExmemxzVkxVVDJSU2VyVXhpMGRuMFB0RjNHOFptdFI3MTk3T1I5UjMtZnFqSmdjMWZ5YmxWb0ZwVW0zQ0dGdkQ1TThwNVAya3FiZUtBcW9ETV84aWVqcGtibW45RWJkbURQR3ZQSjhGUjl6M3k4TmRhQUtZOU5OZnI3UzBrQndYNi1XSU9pTDZScWRkNzhfRFFlQ0F5REFwLVhwTUprdzFwT3dSelcycTRTX3pFLUZ0T3Rwam0xb1FMMFN3OXN1cmZtazA4NG9SRWZDQU9ZdW0xaDg?oc=5
+- Assessment: News report confirming that an administration aired TV advertisements promoting the officeholder using taxpayer funds. This constitutes spending of appropriated public money on communications that promote the officeholder rather than serve a public-information purpose, which directly matches the signal definition. The report itself treats this as a real occurrence (not hypothetical, opinion, or allegation), though the severity is moderate because this appears to be a discrete action that has been detected and is now subject to public scrutiny and potential legal challenge. No court order has been defied, no structural constitutional breakdown has occurred, but the alleged violation of the 1950s appropriations prohibition on 'publicity or propaganda purposes' is material.
+- [ABC News - Breaking News, Latest News and Videos] Administration's pro-Trump TV ad is taxpayer-funded - ABC News - Breaking News, Latest News and Videos (2026-12-19) - https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEc3UWRPWjdaWkt2Wk9vcklvTkd3LUU0eEFHNnBTNGE1M01jZ1ZsczFwN0o1VjVmMk9rU3kxOUx5M1N2V1MtLVRqNjFfUXJYV0FQeFJSV3pBSEJ1Y2NFV29FMzFGLUxmVGVRa2tVVnhwM3hRYVhzSnFRM2YzUklyR3BjQm4xOUltenU0V2lRSHB2SzJlVmpMLV9lMHdGT2dJU3FBZG5FVVnSAa4BQVVfeXFMT2lPdUJtQ0JKMEs1aVhMMUFfOXFWRmxwZlBsSk9LYjFHX3pMamdNOUV6c1BNZnQwdGtVUzRTMS1IVzJoWjl4c3Z1elZtdWotY2MwazN5UzhQNGk1TGtnSGJhMzI3WUNlY3BlemEzWGlNMkpGNnFjNXZiZU1vQVZ3SFRPYklhZjN1ek4wWUN3ZUt4YUxMcDJpTmhGMjhaVkg4Wm0tMm9CbERyWnVENjNB?oc=5
 
-### Judicial Review Foreclosure
-- No fresh evidence links in the current lookback window.
 ## Data Quality
 
 - Query feeds attempted: 25
