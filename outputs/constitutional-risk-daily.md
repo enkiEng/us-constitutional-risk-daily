@@ -1,10 +1,10 @@
 # Constitutional Risk Dashboard (0-100)
 
-- Generated: 2026-12-20 12:26:18 UTC
+- Generated: 2026-12-21 12:28:24 UTC
 - Methodology: **v2** (extraction: AI event extraction)
-- Score: **19 / 100** (Elevated Strain)
-- Previous day delta: **-1.0**
-- Delta vs 7-day average: **+2.6**
+- Score: **16 / 100** (Elevated Strain)
+- Previous day delta: **-3.0**
+- Delta vs 7-day average: **-0.9**
 
 ## Interpretation
 - Band meaning: Repeated norm-breaking attempts, but institutional checks mostly holding.
@@ -15,48 +15,50 @@
 
 | Domain | Weight | Severity (0-4) | Points |
 |---|---:|---:|---:|
-| Elections and Transfer of Power | 22 | 1.30 | 7.15 |
-| Judicial Independence and Rule of Law | 15 | 0.33 | 1.22 |
+| Elections and Transfer of Power | 22 | 0.95 | 5.22 |
+| Judicial Independence and Rule of Law | 15 | 1.00 | 3.75 |
 | Opposition Rights and Political Pluralism | 14 | 0.00 | 0.00 |
-| Executive Constraints and Emergency Powers | 13 | 1.00 | 3.25 |
-| Civil Service and Agency Independence | 10 | 1.30 | 3.25 |
-| Civil Liberties and Information Environment | 10 | 1.33 | 3.33 |
-| Security Sector Neutrality | 8 | 0.30 | 0.60 |
+| Executive Constraints and Emergency Powers | 13 | 0.65 | 2.11 |
+| Civil Service and Agency Independence | 10 | 0.95 | 2.38 |
+| Civil Liberties and Information Environment | 10 | 1.10 | 2.75 |
+| Security Sector Neutrality | 8 | 0.12 | 0.25 |
 | Federalism and Legislative Oversight | 8 | 0.00 | 0.00 |
 
 ## Highest-Risk Signals Today
 
 | Signal | Domain | Severity | Source | Confirmed | Coverage |
 |---|---|---:|---|---:|---:|
-| Election Administration Capture | elections_transfer | 2.30 (Yellow) | ai | 1 | 4 |
-| Independent Agency Capture | civil_service_integrity | 2.30 (Yellow) | ai | 0 | 1 |
-| Legislative Bypass by Executive | executive_constraints | 2.00 (Yellow) | ai | 1 | 4 |
-| Press Restrictions or Retaliation | civil_liberties_information | 2.00 (Yellow) | ai | 1 | 2 |
-| Public Funds for Political Promotion | civil_liberties_information | 2.00 (Yellow) | ai | 1 | 2 |
-| Judicial Review Foreclosure | judiciary_rule_of_law | 1.30 (Watch) | ai | 0 | 1 |
-| Civil Service Purge / Schedule F | civil_service_integrity | 0.60 (Green) | keyword | 0 | 0 |
-| Security Sector Loyalty Tests | security_sector_neutrality | 0.60 (Green) | keyword | 0 | 0 |
+| Judicial Review Foreclosure | judiciary_rule_of_law | 2.00 (Yellow) | ai | 1 | 2 |
+| Election Administration Capture | elections_transfer | 1.95 (Yellow) | ai | 0 | 2 |
+| Independent Agency Capture | civil_service_integrity | 1.95 (Yellow) | ai | 0 | 1 |
+| Legislative Bypass by Executive | executive_constraints | 1.65 (Watch) | ai | 0 | 4 |
+| Press Restrictions or Retaliation | civil_liberties_information | 1.65 (Watch) | ai | 0 | 3 |
+| Public Funds for Political Promotion | civil_liberties_information | 1.65 (Watch) | ai | 0 | 1 |
+| Civil Service Purge / Schedule F | civil_service_integrity | 0.25 (Green) | keyword | 0 | 0 |
+| Security Sector Loyalty Tests | security_sector_neutrality | 0.25 (Green) | keyword | 0 | 0 |
 
 ## Evidence Samples
 
+### Judicial Review Foreclosure
+- Assessment: The Trump administration has filed or advanced a legal argument that Jan. 6 defendants cannot sue for malicious prosecution because they were arrested with probable cause. This is a threshold-ground defense (qualified immunity / prosecutorial immunity) designed to foreclose judicial review of the legality of prosecutorial decisions without reaching the merits of whether prosecution was retaliatory or politically motivated. The argument operates to close the door on review of government action on legal/immunity grounds. This is a real occurrence (the administration has made this argument in actual litigation), not a hypothetical or opinion. However, it is an isolated defensive pleading in a subset of cases, not yet a systematic pattern or confirmed structural failure, and the courts have not yet ruled on it wholesale. Severity 2: a credible, confirmed stress signal (a real argument advanced by the executive) that uses threshold grounds to block review, but contained to a specific class of cases and not yet a wholesale foreclosure of review.
+- [NewsBreak: Local News & Alerts] 'Immune': Trump admin says Jan. 6 defendants were arrested with 'probable cause' and therefore cannot sue Biden-era AG or US attorneys for 'malicious prosecution' - NewsBreak: Local News & Alerts (2026-12-19) - https://news.google.com/rss/articles/CBMitgJBVV95cUxNWGt3T0hERVFqR2NYUDNkQ2NJQzJHNzhYblFITUVscjNPaVZEOGFjWDc3c0Q5d2pyVzZZMVM4S0R5M25HbjdqOEpzbmduTWRpWnU2WThOZEtKc2NIVEg3NmV6czhnLUExR04yZnhvQldGRkxYNHpUMnpyMENoR3VaZXYwVjR0U3ozejBvaEZBMGhCb25OSkt0VS1WRFRRYTBGU002eVRhQ1pLUlRuVzlOLVh5T2dpMlRoWG1TVkN0RlIyUEl2TGZtVC1ZUVM2b3JleWYzV1g0QldDalNhaHFNYTQzYlFGMGRZb3ZfV2gzMXQxX18xMjc0eUp1RG5RbE1OU0c2RXdmMlN2S0ljNEdVcV9zMXlDdkItZm56VWNRcmc2TVRlZUo5VzIxYmllUEVBQ2p3dDZR?oc=5
+
 ### Election Administration Capture
-- Assessment: A state election official (LaRose) has issued an order removing a county elections board, apparently due to failure to count ballots properly. This is a verifiable action by a partisan-elected official that affects election administration. However, the action appears to be corrective (ballots left uncounted) rather than evidence of systematic capture to partisan control per se. It is a contained, credible action but not yet a structural takeover. Severity 2: real action by an official affecting election administration, but isolated and potentially justified by operational failure.
-- [Mercer County Outlook] LaRose Orders Lucas County Elections Board Out After 2,567 Ballots Left Uncounted - Mercer County Outlook (2026-12-18) - https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdm1kUGhWT0ZvNFR4XzlsQmNxemU1MC0wZFJnVGM1SkJqNG53ampfbW1LejBMcW9lRnlxZms5VHZ6UjhGOUR0UWM4Vjhhd0dfcUhuX2U2cWt4TmlaZXNJNVRPMHMwMFNRVDNxZzVDX01FdzBSUzgtbkVzZGdLR1pOTm80Y2taVWNTVlcxQWsyYlMtWFNBNUJISlYxLXQ1bVZhajhJcHY0bHE1ZlNIc2NiRjg4Q2FNUkdvYmk1WVY3VjRHdw?oc=5
+- [Toledo Blade] To the editor: LaRose to Lucas County - An unacceptable failure to execute - Toledo Blade (2026-12-20) - https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSnpwNzVjMHBMMWJoc1BkTmdiZlBwclQ5VGJRMUtMNVhRNFZvcmNSeE1mdjRkSXloYmVKTUhFOFowRzIzbm5UaHd2dXYxV0x6d1dWeWJDa3E4dXVlak5ZcXQtcVAzR0l3NjF6VWFyMVdYTXFib1NHTHlMcW5QdXN6eFN3MDg1ZEM0aUdTMFhxVkFMbmVLZGVRaVQxU0JEMHZfNTdKc1Z3S0FvSTRzWWRyX0E5Sms5d3B0YkVQZkJwdmRYUXFGbG1KNUMyM3lORUhuaWU5ZTU1VFZ6eWllTHhERA?oc=5
+- [The Current] Election deniers scramble to keep hold over Georgia’s election board before Democrats take office - The Current (2026-12-19) - https://news.google.com/rss/articles/CBMizgFBVV95cUxOTkJhT3Z1bmMzdXFmanZxRUlFMjRXckxuRHFMY3N2STVTNURDSC1EZkF0S2FJSXBROHg4M2lxZ2NTdFhjRVg4al9hZEVFT1NHWTlBVTYxWHpDT0hqd2tCVEhJNmZ6U3M5NWFyX2RVT3oxUEhVakVOUXh3Z2FWNmZVdnZrRnQ2aHBPUTlJemFxQVE2dmpuNThmWk9LazF6MWRxZlJZLXZKX3RfRjJ0OGNEUjRIX1dZX2ZFeFl2bUVMd25RV0RlNnh6VnFYRWk0QQ?oc=5
 
 ### Independent Agency Capture
-- [ABC News - Breaking News, Latest News and Videos] Here's a list of the individuals, including James Comey, targeted by the Trump administration - ABC News - Breaking News, Latest News and Videos (2026-12-20) - https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5
+- [Legal Desire] Landmark Judgments of 2026: 5 US Supreme Court Rulings That Changed the Law - Legal Desire (2026-12-21) - https://news.google.com/rss/articles/CBMib0FVX3lxTFB0aUNPa3p3cVZlQnliOXktdXViWFJoOHJTVkVTR0hqdUV2N2JxU3RKSHg0cW9QXzZmc1NsZDlxLW92R1UyZWFVdHN4UjBKQ2dUNnd2LUpYRExvZmZsVDNZSkt3RXpMVHZaa3JfTkNjYw?oc=5
 
 ### Legislative Bypass by Executive
-- Assessment: Multiple credible sources report that the Supreme Court allowed Trump to implement parts of a mail-in voting executive order. This represents a shift of voting-rule authority from statutory/legislative control to unilateral executive action via EO. The Court's allowance (likely through stay or injunction ruling) enabled executive implementation without requiring legislative authorization. This is a real, confirmed action that transfers governance authority from statute to executive fiat, but is narrowly scoped to mail-voting procedures rather than a broader structural dismantling. Severity 2 reflects this as a real, credible stress signal of limited scope, not yet structural failure.
-- [ABC News - Breaking News, Latest News and Videos] Supreme Court allows Trump to implement parts of his mail-in voting executive order - ABC News - Breaking News, Latest News and Videos (2026-12-19) - https://news.google.com/rss/articles/CBMigAFBVV95cUxQLUpWVmxZNkVNNGxlamhNRjkteVhjUVJNMXhDQ3Vyc3V3UkdTVEcyeUM0ZnEzTUlJQXRYMUZsNkZ5LTN5Q0VzWDFrVmVFSVlpOFBSaEpwa19qd0Q4SExzankxMEpIQjMxT2k5R0Z3emE0cDFCNng3V3lwVjBQUDg1NNIBhgFBVV95cUxOWGtmd1BpZ1U2QlJOeTZIcXhKMTVTOVFEZDJKcDJPS1NzX2NsOG1RT2w2TkpUMDkwTWY1QzlZcGt4LVlmNV9NZlFVUG04S0Y1U2hUSUdFSk5sUlFId1VsZzlnd1JvOGlWQnY2LThiN1J6cjZDSjdSWHd3elNWS3FpYWJqMXFnUQ?oc=5
+- [Howl.link] A little-noticed Trump order is a ticking time bomb for Congress - Howl.link (2026-12-20) - https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BRVZrODVsaWd1b3JmQmY5YVViWVlTa2RqZGdxT1Q4SERBbDV0M1NZcldRUXpic1BPNnhB?oc=5
+- [LEVEL Man] Who Is Going to Explain to Trump That a Re-Veto Isn't a Thing - LEVEL Man (2026-12-19) - https://news.google.com/rss/articles/CBMijwFBVV95cUxNdWdLREVBX0p2SHo1cEo1cTZ2WEhxMTVkLVZXNE1LNFFlYWp3clVkUHZaYklTcFZsZHMtUHUtZ1hRYXRHaFdxNl9lLXBBSFI1QW9WTTI0clNXb3NILWExLWdfRDVZeFpnTnQwT2x2STVzZTZaNWlzV1VEWlh0ajRZRFJ4cnBHencyTDdNMEtvQQ?oc=5
+- [LEVEL Man] Why the NRA Has Nothing to Say About David Alston - LEVEL Man (2026-12-20) - https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2hxMWh3N3N0Vy01WkRodjdiOW5kZS04VUhKckNmNmZnZVdTck41UlJiRmZBcG1qMHpOdEpySWctZTVlaUFZM3lUQlNQZkVwWEVmVVVMd2NXaHlTazlNekx1bzJqblBRR2kwOTVEZzJYWjJDRVhNalNvNHQ3WG5FMg?oc=5
 
 ### Press Restrictions or Retaliation
-- Assessment: ABC News reports that the Trump administration has targeted specific individuals including James Comey. This constitutes a real occurrence of state action that raises costs or legal risk (targeting by name creates reputational, investigative, or potential legal pressure). However, the report is limited to naming individuals targeted; without detail on the specific mechanism of retaliation (prosecution, removal from office, legal action, loss of license), the severity is contained at level 2 rather than escalated. A confirmed, orchestrated campaign with verifiable legal or official action would be severity 3+. This is credible press coverage of a real targeting action.
-- [ABC News - Breaking News, Latest News and Videos] Here's a list of the individuals, including James Comey, targeted by the Trump administration - ABC News - Breaking News, Latest News and Videos (2026-12-20) - https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5
-
-### Public Funds for Political Promotion
-- Assessment: News report confirming that an administration aired TV advertisements promoting the officeholder using taxpayer funds. This constitutes spending of appropriated public money on communications that promote the officeholder rather than serve a public-information purpose, which directly matches the signal definition. The report itself treats this as a real occurrence (not hypothetical, opinion, or allegation), though the severity is moderate because this appears to be a discrete action that has been detected and is now subject to public scrutiny and potential legal challenge. No court order has been defied, no structural constitutional breakdown has occurred, but the alleged violation of the 1950s appropriations prohibition on 'publicity or propaganda purposes' is material.
-- [ABC News - Breaking News, Latest News and Videos] Administration's pro-Trump TV ad is taxpayer-funded - ABC News - Breaking News, Latest News and Videos (2026-12-19) - https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEc3UWRPWjdaWkt2Wk9vcklvTkd3LUU0eEFHNnBTNGE1M01jZ1ZsczFwN0o1VjVmMk9rU3kxOUx5M1N2V1MtLVRqNjFfUXJYV0FQeFJSV3pBSEJ1Y2NFV29FMzFGLUxmVGVRa2tVVnhwM3hRYVhzSnFRM2YzUklyR3BjQm4xOUltenU0V2lRSHB2SzJlVmpMLV9lMHdGT2dJU3FBZG5FVVnSAa4BQVVfeXFMT2lPdUJtQ0JKMEs1aVhMMUFfOXFWRmxwZlBsSk9LYjFHX3pMamdNOUV6c1BNZnQwdGtVUzRTMS1IVzJoWjl4c3Z1elZtdWotY2MwazN5UzhQNGk1TGtnSGJhMzI3WUNlY3BlemEzWGlNMkpGNnFjNXZiZU1vQVZ3SFRPYklhZjN1ek4wWUN3ZUt4YUxMcDJpTmhGMjhaVkg4Wm0tMm9CbERyWnVENjNB?oc=5
+- [Reporters Committee for Freedom of the Press] Media coalition: Indiana’s police 'encroachment' law is unconstitutional - Reporters Committee for Freedom of the Press (2026-12-21) - https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0OTJtckp3aGRDMXh6SEJwdTkzWXduYXR1Z05fMk5Fd3RpVnM4MDlmUHNwendlMURkaGJqX3N3UWpVVHd3ZGtvaXBoc0dSSmROXzJhTzhKNENaaEpCdEFhS081RXk3VG8?oc=5
+- [Fresh Angle] MRA Issues Report on Attacks on Female Journalists, Calls for Urgent Action - Fresh Angle (2026-12-21) - https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMUczX1FmNTlyZWUtbXNidkhrWmhxZFdvR2RLUU5COVpBdUFlMGZXUERfWUVqQzJyWk42RFFMbDJzV05TMjZRc0Y2eWV6c1ppa3FPd1NxSFZOQy1FRGRPOGVrUWlCcWlyaTRfMnc1T1JjWnJ1V0VGNVZVSTRJX0tEdzA4Q1NHYmc5VlZGbDdjVFNiRkZRRGZRVm1md2hBOGEwU3dWcXRFZEd6UQ?oc=5
+- [IANS LIVE] Bangladesh: One year on, still no convictions in mob arson at newspaper offices - IANS LIVE (2026-12-19) - https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlfNzdYVHVXRkZQSlRwMVR5Uy1tb1dRWW1JQmU5R1lOQ0hwaDFVM0N3bEJuWDRNT0JrWUxONVlMSTZXcDZHcE5aUnhMYUxMNVhGVHZiTVlaTHFFV19VYjVmU05MYm5jUVl1WjE1b25BQjk3WGNEVG5XLUVrUC0wemJBWExiTW9fRU5aX2FIR1J0OS1WQmJlNlJPMVJPcmxoZl9ZMWVpOFlUR0oxdVF5T2hxdw?oc=5
 
 ## Data Quality
 

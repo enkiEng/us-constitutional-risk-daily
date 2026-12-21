@@ -1,6 +1,6 @@
 {
   "attempted_queries": 25,
-  "average_7d": 16.17,
+  "average_7d": 17.38,
   "band": {
     "description": "Repeated norm-breaking attempts, but institutional checks mostly holding.",
     "label": "Elevated Strain",
@@ -9,21 +9,21 @@
   },
   "confidence": "Medium",
   "data_available": true,
-  "delta_previous_day": -1.0,
-  "delta_vs_7d": 2.63,
+  "delta_previous_day": -3.0,
+  "delta_vs_7d": -0.91,
   "domain_breakdown": [
     {
-      "avg_severity": 1.2999999999999998,
+      "avg_severity": 0.95,
       "id": "elections_transfer",
       "name": "Elections and Transfer of Power",
-      "points": 7.149999999999999,
+      "points": 5.225,
       "weight": 22
     },
     {
-      "avg_severity": 0.325,
+      "avg_severity": 1.0,
       "id": "judiciary_rule_of_law",
       "name": "Judicial Independence and Rule of Law",
-      "points": 1.21875,
+      "points": 3.75,
       "weight": 15
     },
     {
@@ -34,31 +34,31 @@
       "weight": 14
     },
     {
-      "avg_severity": 1.0,
+      "avg_severity": 0.6499999999999999,
       "id": "executive_constraints",
       "name": "Executive Constraints and Emergency Powers",
-      "points": 3.25,
+      "points": 2.1125,
       "weight": 13
     },
     {
-      "avg_severity": 1.2999999999999998,
+      "avg_severity": 0.95,
       "id": "civil_service_integrity",
       "name": "Civil Service and Agency Independence",
-      "points": 3.2499999999999996,
+      "points": 2.375,
       "weight": 10
     },
     {
-      "avg_severity": 1.3333333333333333,
+      "avg_severity": 1.0999999999999999,
       "id": "civil_liberties_information",
       "name": "Civil Liberties and Information Environment",
-      "points": 3.333333333333333,
+      "points": 2.7499999999999996,
       "weight": 10
     },
     {
-      "avg_severity": 0.3,
+      "avg_severity": 0.125,
       "id": "security_sector_neutrality",
       "name": "Security Sector Neutrality",
-      "points": 0.6,
+      "points": 0.25,
       "weight": 8
     },
     {
@@ -82,12 +82,13 @@
     "independent_agency_capture: courtlistener: HTTP Error 401: Unauthorized",
     "inspector_general_retaliation: courtlistener: HTTP Error 401: Unauthorized",
     "military_domestic_political_use: courtlistener: HTTP Error 401: Unauthorized",
-    "legislative_oversight_obstruction: courtlistener: HTTP Error 401: Unauthorized"
+    "legislative_oversight_obstruction: courtlistener: HTTP Error 401: Unauthorized",
+    "link resolution: 4 link(s) left as Google redirects (6 resolved, 1 cached)"
   ],
   "formula": "domain_severity = max(mean_signal_severity, max_signal_severity - 1); domain_points = domain_weight * (domain_severity / 4); total_score = max(sum(domain_points), active_trip_wire_floor)",
-  "generated_at": "2026-12-20T12:26:18.658503+00:00",
+  "generated_at": "2026-12-21T12:28:24.042159+00:00",
   "methodology_version": 2,
-  "previous_score": 20,
+  "previous_score": 19,
   "primary_sources": {
     "documents_confirmed": 0,
     "documents_fetched": 7,
@@ -98,39 +99,77 @@
     "signals_queried": 22
   },
   "provisional": false,
-  "score": 19,
-  "score_raw": 18.8,
-  "score_raw_pre_trip_wire": 18.8,
+  "score": 16,
+  "score_raw": 16.46,
+  "score_raw_pre_trip_wire": 16.46,
   "successful_queries": 25,
   "top_signals": [
     {
       "confirmed_hits": 1,
       "critical_hits": 0,
-      "domain_id": "elections_transfer",
+      "domain_id": "judiciary_rule_of_law",
       "evidence": [
         {
-          "canonical_link": "https://mercercountyoutlook.net/2026/12/18/larose-orders-lucas-county-elections-board-out-after-2567-ballots-left-uncounted/",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdm1kUGhWT0ZvNFR4XzlsQmNxemU1MC0wZFJnVGM1SkJqNG53ampfbW1LejBMcW9lRnlxZms5VHZ6UjhGOUR0UWM4Vjhhd0dfcUhuX2U2cWt4TmlaZXNJNVRPMHMwMFNRVDNxZzVDX01FdzBSUzgtbkVzZGdLR1pOTm80Y2taVWNTVlcxQWsyYlMtWFNBNUJISlYxLXQ1bVZhajhJcHY0bHE1ZlNIc2NiRjg4Q2FNUkdvYmk1WVY3VjRHdw?oc=5",
-          "published": "2026-12-18T23:37:50+00:00",
-          "publisher": "Mercer County Outlook",
+          "canonical_link": "https://www.newsbreak.com/law-crime-520571/5080040511851-immune-trump-admin-says-jan-6-defendants-were-arrested-with-probable-cause-and-therefore-cannot-sue-biden-era-ag-or-us-attorneys-for-malicious-prosecution",
+          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNWGt3T0hERVFqR2NYUDNkQ2NJQzJHNzhYblFITUVscjNPaVZEOGFjWDc3c0Q5d2pyVzZZMVM4S0R5M25HbjdqOEpzbmduTWRpWnU2WThOZEtKc2NIVEg3NmV6czhnLUExR04yZnhvQldGRkxYNHpUMnpyMENoR3VaZXYwVjR0U3ozejBvaEZBMGhCb25OSkt0VS1WRFRRYTBGU002eVRhQ1pLUlRuVzlOLVh5T2dpMlRoWG1TVkN0RlIyUEl2TGZtVC1ZUVM2b3JleWYzV1g0QldDalNhaHFNYTQzYlFGMGRZb3ZfV2gzMXQxX18xMjc0eUp1RG5RbE1OU0c2RXdmMlN2S0ljNEdVcV9zMXlDdkItZm56VWNRcmc2TVRlZUo5VzIxYmllUEVBQ2p3dDZR?oc=5",
+          "published": "2026-12-19T15:55:56+00:00",
+          "publisher": "NewsBreak: Local News & Alerts",
           "source_name": "google_news",
           "source_tier": "news",
-          "title": "LaRose Orders Lucas County Elections Board Out After 2,567 Ballots Left Uncounted - Mercer County Outlook"
+          "title": "'Immune': Trump admin says Jan. 6 defendants were arrested with 'probable cause' and therefore cannot sue Biden-era AG or US attorneys for 'malicious prosecution' - NewsBreak: Local News & Alerts"
         }
       ],
       "evidence_mode": "ai",
-      "hits": 4,
+      "hits": 2,
+      "id": "judicial_review_foreclosure",
+      "name": "Judicial Review Foreclosure",
+      "override_note": null,
+      "primary_confirmed": 0,
+      "primary_documents": 0,
+      "primary_source_url": "https://www.newsbreak.com",
+      "rationale": "The Trump administration has filed or advanced a legal argument that Jan. 6 defendants cannot sue for malicious prosecution because they were arrested with probable cause. This is a threshold-ground defense (qualified immunity / prosecutorial immunity) designed to foreclose judicial review of the legality of prosecutorial decisions without reaching the merits of whether prosecution was retaliatory or politically motivated. The argument operates to close the door on review of government action on legal/immunity grounds. This is a real occurrence (the administration has made this argument in actual litigation), not a hypothetical or opinion. However, it is an isolated defensive pleading in a subset of cases, not yet a systematic pattern or confirmed structural failure, and the courts have not yet ruled on it wholesale. Severity 2: a credible, confirmed stress signal (a real argument advanced by the executive) that uses threshold grounds to block review, but contained to a specific class of cases and not yet a wholesale foreclosure of review.",
+      "severe_hits": 0,
+      "severity": 2.0,
+      "severity_label": "Yellow",
+      "unique_publishers": 1
+    },
+    {
+      "confirmed_hits": 0,
+      "critical_hits": 0,
+      "domain_id": "elections_transfer",
+      "evidence": [
+        {
+          "canonical_link": "https://www.toledoblade.com/opinion/letters-to-the-editor/2026/12/19/to-editor-larose-lucas-county-unacceptable-failure-execute/stories/20261220031",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSnpwNzVjMHBMMWJoc1BkTmdiZlBwclQ5VGJRMUtMNVhRNFZvcmNSeE1mdjRkSXloYmVKTUhFOFowRzIzbm5UaHd2dXYxV0x6d1dWeWJDa3E4dXVlak5ZcXQtcVAzR0l3NjF6VWFyMVdYTXFib1NHTHlMcW5QdXN6eFN3MDg1ZEM0aUdTMFhxVkFMbmVLZGVRaVQxU0JEMHZfNTdKc1Z3S0FvSTRzWWRyX0E5Sms5d3B0YkVQZkJwdmRYUXFGbG1KNUMyM3lORUhuaWU5ZTU1VFZ6eWllTHhERA?oc=5",
+          "published": "2026-12-20T04:50:57+00:00",
+          "publisher": "Toledo Blade",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "To the editor: LaRose to Lucas County - An unacceptable failure to execute - Toledo Blade"
+        },
+        {
+          "canonical_link": null,
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTkJhT3Z1bmMzdXFmanZxRUlFMjRXckxuRHFMY3N2STVTNURDSC1EZkF0S2FJSXBROHg4M2lxZ2NTdFhjRVg4al9hZEVFT1NHWTlBVTYxWHpDT0hqd2tCVEhJNmZ6U3M5NWFyX2RVT3oxUEhVakVOUXh3Z2FWNmZVdnZrRnQ2aHBPUTlJemFxQVE2dmpuNThmWk9LazF6MWRxZlJZLXZKX3RfRjJ0OGNEUjRIX1dZX2ZFeFl2bUVMd25RV0RlNnh6VnFYRWk0QQ?oc=5",
+          "published": "2026-12-19T20:54:39+00:00",
+          "publisher": "The Current",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "Election deniers scramble to keep hold over Georgia\u2019s election board before Democrats take office - The Current"
+        }
+      ],
+      "evidence_mode": "ai",
+      "hits": 2,
       "id": "election_administration_capture",
       "name": "Election Administration Capture",
       "override_note": null,
       "primary_confirmed": 0,
       "primary_documents": 0,
-      "primary_source_url": "https://www.mercercountyoutlook.com",
-      "rationale": "A state election official (LaRose) has issued an order removing a county elections board, apparently due to failure to count ballots properly. This is a verifiable action by a partisan-elected official that affects election administration. However, the action appears to be corrective (ballots left uncounted) rather than evidence of systematic capture to partisan control per se. It is a contained, credible action but not yet a structural takeover. Severity 2: real action by an official affecting election administration, but isolated and potentially justified by operational failure.",
+      "primary_source_url": null,
+      "rationale": null,
       "severe_hits": 0,
-      "severity": 2.3,
+      "severity": 1.95,
       "severity_label": "Yellow",
-      "unique_publishers": 1
+      "unique_publishers": 0
     },
     {
       "confirmed_hits": 0,
@@ -138,13 +177,13 @@
       "domain_id": "civil_service_integrity",
       "evidence": [
         {
-          "canonical_link": "https://abcnews.com/US/list-individuals-including-lisa-cook-targeted-trump-administration/story?id=124968309",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5",
-          "published": "2026-12-20T09:24:06+00:00",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "canonical_link": null,
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0aUNPa3p3cVZlQnliOXktdXViWFJoOHJTVkVTR0hqdUV2N2JxU3RKSHg0cW9QXzZmc1NsZDlxLW92R1UyZWFVdHN4UjBKQ2dUNnd2LUpYRExvZmZsVDNZSkt3RXpMVHZaa3JfTkNjYw?oc=5",
+          "published": "2026-12-21T07:10:25+00:00",
+          "publisher": "Legal Desire",
           "source_name": "google_news",
           "source_tier": "news",
-          "title": "Here's a list of the individuals, including James Comey, targeted by the Trump administration - ABC News - Breaking News, Latest News and Videos"
+          "title": "Landmark Judgments of 2026: 5 US Supreme Court Rulings That Changed the Law - Legal Desire"
         }
       ],
       "evidence_mode": "ai",
@@ -157,23 +196,41 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 2.3,
+      "severity": 1.95,
       "severity_label": "Yellow",
       "unique_publishers": 0
     },
     {
-      "confirmed_hits": 1,
+      "confirmed_hits": 0,
       "critical_hits": 0,
       "domain_id": "executive_constraints",
       "evidence": [
         {
-          "canonical_link": "https://abcnews.com/US/usps-makes-new-rules-mail-ballots/story?id=135879673",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLUpWVmxZNkVNNGxlamhNRjkteVhjUVJNMXhDQ3Vyc3V3UkdTVEcyeUM0ZnEzTUlJQXRYMUZsNkZ5LTN5Q0VzWDFrVmVFSVlpOFBSaEpwa19qd0Q4SExzankxMEpIQjMxT2k5R0Z3emE0cDFCNng3V3lwVjBQUDg1NNIBhgFBVV95cUxOWGtmd1BpZ1U2QlJOeTZIcXhKMTVTOVFEZDJKcDJPS1NzX2NsOG1RT2w2TkpUMDkwTWY1QzlZcGt4LVlmNV9NZlFVUG04S0Y1U2hUSUdFSk5sUlFId1VsZzlnd1JvOGlWQnY2LThiN1J6cjZDSjdSWHd3elNWS3FpYWJqMXFnUQ?oc=5",
-          "published": "2026-12-19T07:22:17+00:00",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "canonical_link": "https://t.co/rsLZWwaZLX",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BRVZrODVsaWd1b3JmQmY5YVViWVlTa2RqZGdxT1Q4SERBbDV0M1NZcldRUXpic1BPNnhB?oc=5",
+          "published": "2026-12-20T14:06:39+00:00",
+          "publisher": "Howl.link",
           "source_name": "google_news",
           "source_tier": "news",
-          "title": "Supreme Court allows Trump to implement parts of his mail-in voting executive order - ABC News - Breaking News, Latest News and Videos"
+          "title": "A little-noticed Trump order is a ticking time bomb for Congress - Howl.link"
+        },
+        {
+          "canonical_link": "https://www.levelman.com/who-is-going-to-explain-to-trump-that-a-re-veto-isnt-a-thing/",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdWdLREVBX0p2SHo1cEo1cTZ2WEhxMTVkLVZXNE1LNFFlYWp3clVkUHZaYklTcFZsZHMtUHUtZ1hRYXRHaFdxNl9lLXBBSFI1QW9WTTI0clNXb3NILWExLWdfRDVZeFpnTnQwT2x2STVzZTZaNWlzV1VEWlh0ajRZRFJ4cnBHencyTDdNMEtvQQ?oc=5",
+          "published": "2026-12-19T12:30:23+00:00",
+          "publisher": "LEVEL Man",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "Who Is Going to Explain to Trump That a Re-Veto Isn't a Thing - LEVEL Man"
+        },
+        {
+          "canonical_link": null,
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2hxMWh3N3N0Vy01WkRodjdiOW5kZS04VUhKckNmNmZnZVdTck41UlJiRmZBcG1qMHpOdEpySWctZTVlaUFZM3lUQlNQZkVwWEVmVVVMd2NXaHlTazlNekx1bzJqblBRR2kwOTVEZzJYWjJDRVhNalNvNHQ3WG5FMg?oc=5",
+          "published": "2026-12-20T12:30:27+00:00",
+          "publisher": "LEVEL Man",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "Why the NRA Has Nothing to Say About David Alston - LEVEL Man"
         }
       ],
       "evidence_mode": "ai",
@@ -183,97 +240,86 @@
       "override_note": null,
       "primary_confirmed": 0,
       "primary_documents": 0,
-      "primary_source_url": "https://abcnews.go.com",
-      "rationale": "Multiple credible sources report that the Supreme Court allowed Trump to implement parts of a mail-in voting executive order. This represents a shift of voting-rule authority from statutory/legislative control to unilateral executive action via EO. The Court's allowance (likely through stay or injunction ruling) enabled executive implementation without requiring legislative authorization. This is a real, confirmed action that transfers governance authority from statute to executive fiat, but is narrowly scoped to mail-voting procedures rather than a broader structural dismantling. Severity 2 reflects this as a real, credible stress signal of limited scope, not yet structural failure.",
+      "primary_source_url": null,
+      "rationale": null,
       "severe_hits": 0,
-      "severity": 2.0,
-      "severity_label": "Yellow",
-      "unique_publishers": 1
-    },
-    {
-      "confirmed_hits": 1,
-      "critical_hits": 0,
-      "domain_id": "civil_liberties_information",
-      "evidence": [
-        {
-          "canonical_link": "https://abcnews.com/US/list-individuals-including-lisa-cook-targeted-trump-administration/story?id=124968309",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5",
-          "published": "2026-12-20T09:24:06+00:00",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Here's a list of the individuals, including James Comey, targeted by the Trump administration - ABC News - Breaking News, Latest News and Videos"
-        }
-      ],
-      "evidence_mode": "ai",
-      "hits": 2,
-      "id": "press_restrictions",
-      "name": "Press Restrictions or Retaliation",
-      "override_note": null,
-      "primary_confirmed": 0,
-      "primary_documents": 0,
-      "primary_source_url": "https://abcnews.go.com",
-      "rationale": "ABC News reports that the Trump administration has targeted specific individuals including James Comey. This constitutes a real occurrence of state action that raises costs or legal risk (targeting by name creates reputational, investigative, or potential legal pressure). However, the report is limited to naming individuals targeted; without detail on the specific mechanism of retaliation (prosecution, removal from office, legal action, loss of license), the severity is contained at level 2 rather than escalated. A confirmed, orchestrated campaign with verifiable legal or official action would be severity 3+. This is credible press coverage of a real targeting action.",
-      "severe_hits": 0,
-      "severity": 2.0,
-      "severity_label": "Yellow",
-      "unique_publishers": 1
-    },
-    {
-      "confirmed_hits": 1,
-      "critical_hits": 0,
-      "domain_id": "civil_liberties_information",
-      "evidence": [
-        {
-          "canonical_link": "https://abcnews.com/Politics/trump-administrations-campaign-style-ad-fox-news-taxpayer/story?id=136723829",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEc3UWRPWjdaWkt2Wk9vcklvTkd3LUU0eEFHNnBTNGE1M01jZ1ZsczFwN0o1VjVmMk9rU3kxOUx5M1N2V1MtLVRqNjFfUXJYV0FQeFJSV3pBSEJ1Y2NFV29FMzFGLUxmVGVRa2tVVnhwM3hRYVhzSnFRM2YzUklyR3BjQm4xOUltenU0V2lRSHB2SzJlVmpMLV9lMHdGT2dJU3FBZG5FVVnSAa4BQVVfeXFMT2lPdUJtQ0JKMEs1aVhMMUFfOXFWRmxwZlBsSk9LYjFHX3pMamdNOUV6c1BNZnQwdGtVUzRTMS1IVzJoWjl4c3Z1elZtdWotY2MwazN5UzhQNGk1TGtnSGJhMzI3WUNlY3BlemEzWGlNMkpGNnFjNXZiZU1vQVZ3SFRPYklhZjN1ek4wWUN3ZUt4YUxMcDJpTmhGMjhaVkg4Wm0tMm9CbERyWnVENjNB?oc=5",
-          "published": "2026-12-19T01:32:56+00:00",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Administration's pro-Trump TV ad is taxpayer-funded - ABC News - Breaking News, Latest News and Videos"
-        }
-      ],
-      "evidence_mode": "ai",
-      "hits": 2,
-      "id": "public_funds_political_promotion",
-      "name": "Public Funds for Political Promotion",
-      "override_note": null,
-      "primary_confirmed": 0,
-      "primary_documents": 0,
-      "primary_source_url": "https://abcnews.com",
-      "rationale": "News report confirming that an administration aired TV advertisements promoting the officeholder using taxpayer funds. This constitutes spending of appropriated public money on communications that promote the officeholder rather than serve a public-information purpose, which directly matches the signal definition. The report itself treats this as a real occurrence (not hypothetical, opinion, or allegation), though the severity is moderate because this appears to be a discrete action that has been detected and is now subject to public scrutiny and potential legal challenge. No court order has been defied, no structural constitutional breakdown has occurred, but the alleged violation of the 1950s appropriations prohibition on 'publicity or propaganda purposes' is material.",
-      "severe_hits": 0,
-      "severity": 2.0,
-      "severity_label": "Yellow",
-      "unique_publishers": 1
+      "severity": 1.65,
+      "severity_label": "Watch",
+      "unique_publishers": 0
     },
     {
       "confirmed_hits": 0,
       "critical_hits": 0,
-      "domain_id": "judiciary_rule_of_law",
+      "domain_id": "civil_liberties_information",
       "evidence": [
         {
-          "canonical_link": "https://www.nationalreview.com/bench-memos/this-day-in-liberal-judicial-activism-december-19-9",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRGQtMi10eUlhMUpOaXY0Z0o0bHVvMlJtZWJiZndqUU8tdzVwbHRkQi1wZ3E1WVFJaVVad0JpTGlZUk9iX2cxY3RHQVFhRXRiY1lhVjZadHNDVkdHUGFUTWM4OFl4dTFkT2tKeWFvRWxCUm4xYUY0TmR1UUJ4R19fQjNGQmxpTUdzWUYzOFVCNjZqV3AtOTlZZ053?oc=5",
-          "published": "2026-12-19T13:00:35+00:00",
-          "publisher": "National Review",
+          "canonical_link": "https://reporterscommittee.org/litigation/rcfp-v-rokita/",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0OTJtckp3aGRDMXh6SEJwdTkzWXduYXR1Z05fMk5Fd3RpVnM4MDlmUHNwendlMURkaGJqX3N3UWpVVHd3ZGtvaXBoc0dSSmROXzJhTzhKNENaaEpCdEFhS081RXk3VG8?oc=5",
+          "published": "2026-12-21T02:12:14+00:00",
+          "publisher": "Reporters Committee for Freedom of the Press",
           "source_name": "google_news",
           "source_tier": "news",
-          "title": "This Day in Liberal Judicial Activism\u2014December 19 - National Review"
+          "title": "Media coalition: Indiana\u2019s police 'encroachment' law is unconstitutional - Reporters Committee for Freedom of the Press"
+        },
+        {
+          "canonical_link": "https://freshangleng.com/42527/mra-issues-report-on-attacks-on-female-journalists--calls-for-urgent-action",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMUczX1FmNTlyZWUtbXNidkhrWmhxZFdvR2RLUU5COVpBdUFlMGZXUERfWUVqQzJyWk42RFFMbDJzV05TMjZRc0Y2eWV6c1ppa3FPd1NxSFZOQy1FRGRPOGVrUWlCcWlyaTRfMnc1T1JjWnJ1V0VGNVZVSTRJX0tEdzA4Q1NHYmc5VlZGbDdjVFNiRkZRRGZRVm1md2hBOGEwU3dWcXRFZEd6UQ?oc=5",
+          "published": "2026-12-21T12:12:06+00:00",
+          "publisher": "Fresh Angle",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "MRA Issues Report on Attacks on Female Journalists, Calls for Urgent Action - Fresh Angle"
+        },
+        {
+          "canonical_link": "https://ianslive.in/bangladesh-one-year-on-still-no-convictions-in-mob-arson-at-newspaper-offices--20261219192909",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlfNzdYVHVXRkZQSlRwMVR5Uy1tb1dRWW1JQmU5R1lOQ0hwaDFVM0N3bEJuWDRNT0JrWUxONVlMSTZXcDZHcE5aUnhMYUxMNVhGVHZiTVlaTHFFV19VYjVmU05MYm5jUVl1WjE1b25BQjk3WGNEVG5XLUVrUC0wemJBWExiTW9fRU5aX2FIR1J0OS1WQmJlNlJPMVJPcmxoZl9ZMWVpOFlUR0oxdVF5T2hxdw?oc=5",
+          "published": "2026-12-19T15:01:00+00:00",
+          "publisher": "IANS LIVE",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "Bangladesh: One year on, still no convictions in mob arson at newspaper offices - IANS LIVE"
         }
       ],
       "evidence_mode": "ai",
-      "hits": 1,
-      "id": "judicial_review_foreclosure",
-      "name": "Judicial Review Foreclosure",
+      "hits": 3,
+      "id": "press_restrictions",
+      "name": "Press Restrictions or Retaliation",
       "override_note": null,
       "primary_confirmed": 0,
       "primary_documents": 0,
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 1.3,
+      "severity": 1.65,
+      "severity_label": "Watch",
+      "unique_publishers": 0
+    },
+    {
+      "confirmed_hits": 0,
+      "critical_hits": 0,
+      "domain_id": "civil_liberties_information",
+      "evidence": [
+        {
+          "canonical_link": null,
+          "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOajB6clpDcTRyTnNnVHRPd2d4THhMaHh4cGxoRk85NVA1VTk4Q2dESWxPUzlMcVRNQjMzUk5uSWcxeHc5clVDSk5waDJYTWRLbWJteEJPQ0J5WEwyekx3dDFnUlVCTXR6V1pBWC1rd2dZc2plZTBYaFpyQ203YUxOSG9VMWQ0TEVFM2xwV0lkMVhGcWNTUUhLUjZWNXl1OU5OMXR2Ulp0bXF5MDdXX0dUbGlIWjZUcFRKR281RFpGSDhiUnQ5cXhCcExuVmFoM2NBOUdINHpLN3RWZWV3T3dtdjdORmxseXhUaHNSWWZSX1BrbFN0ellQTEJaNXFLSWVGS3lSRnh2cTdMcXBnTldjWHJnOENyU19mUFF1ZmpSdkt5dkR3X2VJellnbWRpQnc3eHlfV3dLQTQ1aGpfTmluUVNzZElpTk1uTUlNWVh0cEx0MEo3QUFhcnN6NG11YkFUdDFwcThnTmlsUS1kSllGd1RVUEJwNFZqc0M1X0hnUUFLcG45TERQeW9sTXJJdGxIRC1pOTNQNVRqOU5vWmFBYV9jMWNRamJTOUZrdkh0RzRWZw?oc=5",
+          "published": "2026-12-20T17:53:40+00:00",
+          "publisher": "Truthout",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "Critics Slam Trump Propaganda Ad Paid for by the US Government as Illegal - Truthout"
+        }
+      ],
+      "evidence_mode": "ai",
+      "hits": 1,
+      "id": "public_funds_political_promotion",
+      "name": "Public Funds for Political Promotion",
+      "override_note": null,
+      "primary_confirmed": 0,
+      "primary_documents": 0,
+      "primary_source_url": null,
+      "rationale": null,
+      "severe_hits": 0,
+      "severity": 1.65,
       "severity_label": "Watch",
       "unique_publishers": 0
     },
@@ -292,7 +338,7 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 0.6,
+      "severity": 0.25,
       "severity_label": "Green",
       "unique_publishers": 0
     },
@@ -311,7 +357,7 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 0.6,
+      "severity": 0.25,
       "severity_label": "Green",
       "unique_publishers": 0
     }
