@@ -1,29 +1,29 @@
 {
   "attempted_queries": 25,
-  "average_7d": 17.38,
+  "average_7d": 17.39,
   "band": {
-    "description": "Repeated norm-breaking attempts, but institutional checks mostly holding.",
-    "label": "Elevated Strain",
-    "max": 29,
-    "min": 15
+    "description": "Normal democratic conflict and routine legal contestation.",
+    "label": "Baseline Institutional Noise",
+    "max": 14,
+    "min": 0
   },
   "confidence": "Medium",
   "data_available": true,
-  "delta_previous_day": -3.0,
-  "delta_vs_7d": -0.91,
+  "delta_previous_day": -5.0,
+  "delta_vs_7d": -6.58,
   "domain_breakdown": [
     {
-      "avg_severity": 0.95,
+      "avg_severity": 0.6000000000000001,
       "id": "elections_transfer",
       "name": "Elections and Transfer of Power",
-      "points": 5.225,
+      "points": 3.3000000000000007,
       "weight": 22
     },
     {
-      "avg_severity": 1.0,
+      "avg_severity": 0.6499999999999999,
       "id": "judiciary_rule_of_law",
       "name": "Judicial Independence and Rule of Law",
-      "points": 3.75,
+      "points": 2.4374999999999996,
       "weight": 15
     },
     {
@@ -34,31 +34,31 @@
       "weight": 14
     },
     {
-      "avg_severity": 0.6499999999999999,
+      "avg_severity": 0.43333333333333335,
       "id": "executive_constraints",
       "name": "Executive Constraints and Emergency Powers",
-      "points": 2.1125,
+      "points": 1.4083333333333334,
       "weight": 13
     },
     {
-      "avg_severity": 0.95,
+      "avg_severity": 0.6000000000000001,
       "id": "civil_service_integrity",
       "name": "Civil Service and Agency Independence",
-      "points": 2.375,
+      "points": 1.5000000000000002,
       "weight": 10
     },
     {
-      "avg_severity": 1.0999999999999999,
+      "avg_severity": 0.8666666666666667,
       "id": "civil_liberties_information",
       "name": "Civil Liberties and Information Environment",
-      "points": 2.7499999999999996,
+      "points": 2.166666666666667,
       "weight": 10
     },
     {
-      "avg_severity": 0.125,
+      "avg_severity": 0.0,
       "id": "security_sector_neutrality",
       "name": "Security Sector Neutrality",
-      "points": 0.25,
+      "points": 0.0,
       "weight": 8
     },
     {
@@ -70,7 +70,7 @@
     }
   ],
   "extraction_mode": "ai",
-  "failed_queries": 0,
+  "failed_queries": 2,
   "fetch_errors": [
     "election_certification_interference: courtlistener: HTTP Error 401: Unauthorized",
     "election_delay_or_cancellation: courtlistener: HTTP Error 401: Unauthorized",
@@ -82,16 +82,18 @@
     "independent_agency_capture: courtlistener: HTTP Error 401: Unauthorized",
     "inspector_general_retaliation: courtlistener: HTTP Error 401: Unauthorized",
     "military_domestic_political_use: courtlistener: HTTP Error 401: Unauthorized",
+    "security_loyalty_tests: HTTP Error 429: Too Many Requests",
+    "state_election_preemption: HTTP Error 429: Too Many Requests",
     "legislative_oversight_obstruction: courtlistener: HTTP Error 401: Unauthorized",
-    "link resolution: 4 link(s) left as Google redirects (6 resolved, 1 cached)"
+    "link resolution: 2 link(s) left as Google redirects (5 resolved, 0 cached)"
   ],
   "formula": "domain_severity = max(mean_signal_severity, max_signal_severity - 1); domain_points = domain_weight * (domain_severity / 4); total_score = max(sum(domain_points), active_trip_wire_floor)",
-  "generated_at": "2026-12-21T12:28:24.042159+00:00",
+  "generated_at": "2026-12-22T12:28:08.526189+00:00",
   "methodology_version": 2,
-  "previous_score": 19,
+  "previous_score": 16,
   "primary_sources": {
     "documents_confirmed": 0,
-    "documents_fetched": 7,
+    "documents_fetched": 8,
     "providers": [
       "federal_register",
       "courtlistener"
@@ -99,76 +101,38 @@
     "signals_queried": 22
   },
   "provisional": false,
-  "score": 16,
-  "score_raw": 16.46,
-  "score_raw_pre_trip_wire": 16.46,
-  "successful_queries": 25,
+  "score": 11,
+  "score_raw": 10.81,
+  "score_raw_pre_trip_wire": 10.81,
+  "successful_queries": 23,
   "top_signals": [
     {
-      "confirmed_hits": 1,
+      "confirmed_hits": 0,
       "critical_hits": 0,
       "domain_id": "judiciary_rule_of_law",
       "evidence": [
         {
-          "canonical_link": "https://www.newsbreak.com/law-crime-520571/5080040511851-immune-trump-admin-says-jan-6-defendants-were-arrested-with-probable-cause-and-therefore-cannot-sue-biden-era-ag-or-us-attorneys-for-malicious-prosecution",
-          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNWGt3T0hERVFqR2NYUDNkQ2NJQzJHNzhYblFITUVscjNPaVZEOGFjWDc3c0Q5d2pyVzZZMVM4S0R5M25HbjdqOEpzbmduTWRpWnU2WThOZEtKc2NIVEg3NmV6czhnLUExR04yZnhvQldGRkxYNHpUMnpyMENoR3VaZXYwVjR0U3ozejBvaEZBMGhCb25OSkt0VS1WRFRRYTBGU002eVRhQ1pLUlRuVzlOLVh5T2dpMlRoWG1TVkN0RlIyUEl2TGZtVC1ZUVM2b3JleWYzV1g0QldDalNhaHFNYTQzYlFGMGRZb3ZfV2gzMXQxX18xMjc0eUp1RG5RbE1OU0c2RXdmMlN2S0ljNEdVcV9zMXlDdkItZm56VWNRcmc2TVRlZUo5VzIxYmllUEVBQ2p3dDZR?oc=5",
-          "published": "2026-12-19T15:55:56+00:00",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "canonical_link": null,
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZFlZelNEN0RJRW12MFhqYlhwSEsyVzNrdzExQ1NMMWd3WDVpeWdtLUs5NEhpM3pFM05yejlETHVnTHZWeXhPUDBMTktmNThkNERPcGlvSlFxMUw1MERMaWVzRC1JZVdLSHdSNVdxYWFCeGVnTkc4M1RhdmxObWZjMEtXU3lMbi1uWURWOVR1OFc5U2xoV09pM29fNjRPWWN0Rkow?oc=5",
+          "published": "2026-12-21T17:19:53+00:00",
+          "publisher": "Forvis Mazars US",
           "source_name": "google_news",
           "source_tier": "news",
-          "title": "'Immune': Trump admin says Jan. 6 defendants were arrested with 'probable cause' and therefore cannot sue Biden-era AG or US attorneys for 'malicious prosecution' - NewsBreak: Local News & Alerts"
+          "title": "Arizona Lacks Standing to Challenge IRS Rebate Position - Forvis Mazars US"
         }
       ],
       "evidence_mode": "ai",
-      "hits": 2,
+      "hits": 1,
       "id": "judicial_review_foreclosure",
       "name": "Judicial Review Foreclosure",
       "override_note": null,
       "primary_confirmed": 0,
       "primary_documents": 0,
-      "primary_source_url": "https://www.newsbreak.com",
-      "rationale": "The Trump administration has filed or advanced a legal argument that Jan. 6 defendants cannot sue for malicious prosecution because they were arrested with probable cause. This is a threshold-ground defense (qualified immunity / prosecutorial immunity) designed to foreclose judicial review of the legality of prosecutorial decisions without reaching the merits of whether prosecution was retaliatory or politically motivated. The argument operates to close the door on review of government action on legal/immunity grounds. This is a real occurrence (the administration has made this argument in actual litigation), not a hypothetical or opinion. However, it is an isolated defensive pleading in a subset of cases, not yet a systematic pattern or confirmed structural failure, and the courts have not yet ruled on it wholesale. Severity 2: a credible, confirmed stress signal (a real argument advanced by the executive) that uses threshold grounds to block review, but contained to a specific class of cases and not yet a wholesale foreclosure of review.",
-      "severe_hits": 0,
-      "severity": 2.0,
-      "severity_label": "Yellow",
-      "unique_publishers": 1
-    },
-    {
-      "confirmed_hits": 0,
-      "critical_hits": 0,
-      "domain_id": "elections_transfer",
-      "evidence": [
-        {
-          "canonical_link": "https://www.toledoblade.com/opinion/letters-to-the-editor/2026/12/19/to-editor-larose-lucas-county-unacceptable-failure-execute/stories/20261220031",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSnpwNzVjMHBMMWJoc1BkTmdiZlBwclQ5VGJRMUtMNVhRNFZvcmNSeE1mdjRkSXloYmVKTUhFOFowRzIzbm5UaHd2dXYxV0x6d1dWeWJDa3E4dXVlak5ZcXQtcVAzR0l3NjF6VWFyMVdYTXFib1NHTHlMcW5QdXN6eFN3MDg1ZEM0aUdTMFhxVkFMbmVLZGVRaVQxU0JEMHZfNTdKc1Z3S0FvSTRzWWRyX0E5Sms5d3B0YkVQZkJwdmRYUXFGbG1KNUMyM3lORUhuaWU5ZTU1VFZ6eWllTHhERA?oc=5",
-          "published": "2026-12-20T04:50:57+00:00",
-          "publisher": "Toledo Blade",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "To the editor: LaRose to Lucas County - An unacceptable failure to execute - Toledo Blade"
-        },
-        {
-          "canonical_link": null,
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTkJhT3Z1bmMzdXFmanZxRUlFMjRXckxuRHFMY3N2STVTNURDSC1EZkF0S2FJSXBROHg4M2lxZ2NTdFhjRVg4al9hZEVFT1NHWTlBVTYxWHpDT0hqd2tCVEhJNmZ6U3M5NWFyX2RVT3oxUEhVakVOUXh3Z2FWNmZVdnZrRnQ2aHBPUTlJemFxQVE2dmpuNThmWk9LazF6MWRxZlJZLXZKX3RfRjJ0OGNEUjRIX1dZX2ZFeFl2bUVMd25RV0RlNnh6VnFYRWk0QQ?oc=5",
-          "published": "2026-12-19T20:54:39+00:00",
-          "publisher": "The Current",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Election deniers scramble to keep hold over Georgia\u2019s election board before Democrats take office - The Current"
-        }
-      ],
-      "evidence_mode": "ai",
-      "hits": 2,
-      "id": "election_administration_capture",
-      "name": "Election Administration Capture",
-      "override_note": null,
-      "primary_confirmed": 0,
-      "primary_documents": 0,
       "primary_source_url": null,
       "rationale": null,
-      "severe_hits": 0,
-      "severity": 1.95,
-      "severity_label": "Yellow",
+      "severe_hits": 1,
+      "severity": 1.65,
+      "severity_label": "Watch",
       "unique_publishers": 0
     },
     {
@@ -177,7 +141,7 @@
       "domain_id": "civil_service_integrity",
       "evidence": [
         {
-          "canonical_link": null,
+          "canonical_link": "https://legaldesire.com/landmark-judgments-2026-united-states/",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0aUNPa3p3cVZlQnliOXktdXViWFJoOHJTVkVTR0hqdUV2N2JxU3RKSHg0cW9QXzZmc1NsZDlxLW92R1UyZWFVdHN4UjBKQ2dUNnd2LUpYRExvZmZsVDNZSkt3RXpMVHZaa3JfTkNjYw?oc=5",
           "published": "2026-12-21T07:10:25+00:00",
           "publisher": "Legal Desire",
@@ -196,54 +160,26 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 1.95,
-      "severity_label": "Yellow",
+      "severity": 1.6,
+      "severity_label": "Watch",
       "unique_publishers": 0
     },
     {
       "confirmed_hits": 0,
       "critical_hits": 0,
-      "domain_id": "executive_constraints",
-      "evidence": [
-        {
-          "canonical_link": "https://t.co/rsLZWwaZLX",
-          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BRVZrODVsaWd1b3JmQmY5YVViWVlTa2RqZGdxT1Q4SERBbDV0M1NZcldRUXpic1BPNnhB?oc=5",
-          "published": "2026-12-20T14:06:39+00:00",
-          "publisher": "Howl.link",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "A little-noticed Trump order is a ticking time bomb for Congress - Howl.link"
-        },
-        {
-          "canonical_link": "https://www.levelman.com/who-is-going-to-explain-to-trump-that-a-re-veto-isnt-a-thing/",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdWdLREVBX0p2SHo1cEo1cTZ2WEhxMTVkLVZXNE1LNFFlYWp3clVkUHZaYklTcFZsZHMtUHUtZ1hRYXRHaFdxNl9lLXBBSFI1QW9WTTI0clNXb3NILWExLWdfRDVZeFpnTnQwT2x2STVzZTZaNWlzV1VEWlh0ajRZRFJ4cnBHencyTDdNMEtvQQ?oc=5",
-          "published": "2026-12-19T12:30:23+00:00",
-          "publisher": "LEVEL Man",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Who Is Going to Explain to Trump That a Re-Veto Isn't a Thing - LEVEL Man"
-        },
-        {
-          "canonical_link": null,
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2hxMWh3N3N0Vy01WkRodjdiOW5kZS04VUhKckNmNmZnZVdTck41UlJiRmZBcG1qMHpOdEpySWctZTVlaUFZM3lUQlNQZkVwWEVmVVVMd2NXaHlTazlNekx1bzJqblBRR2kwOTVEZzJYWjJDRVhNalNvNHQ3WG5FMg?oc=5",
-          "published": "2026-12-20T12:30:27+00:00",
-          "publisher": "LEVEL Man",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Why the NRA Has Nothing to Say About David Alston - LEVEL Man"
-        }
-      ],
-      "evidence_mode": "ai",
-      "hits": 4,
-      "id": "legislative_bypass_executive",
-      "name": "Legislative Bypass by Executive",
+      "domain_id": "elections_transfer",
+      "evidence": [],
+      "evidence_mode": "keyword",
+      "hits": 0,
+      "id": "election_administration_capture",
+      "name": "Election Administration Capture",
       "override_note": null,
       "primary_confirmed": 0,
       "primary_documents": 0,
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 1.65,
+      "severity": 1.6,
       "severity_label": "Watch",
       "unique_publishers": 0
     },
@@ -253,35 +189,35 @@
       "domain_id": "civil_liberties_information",
       "evidence": [
         {
-          "canonical_link": "https://reporterscommittee.org/litigation/rcfp-v-rokita/",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0OTJtckp3aGRDMXh6SEJwdTkzWXduYXR1Z05fMk5Fd3RpVnM4MDlmUHNwendlMURkaGJqX3N3UWpVVHd3ZGtvaXBoc0dSSmROXzJhTzhKNENaaEpCdEFhS081RXk3VG8?oc=5",
-          "published": "2026-12-21T02:12:14+00:00",
+          "canonical_link": "https://www.occrp.org/en/news/press-freedom-group-calls-for-investigation-after-journalist-dies-in-custody-in-azerbaijan",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUkw1NTlFS1BFendXU0FDb0lrWUUtZjUyd1MwUDZYLWprV1pzb2FYU05EbXpfWUNDbXNGU2dqNTZPb1JXX1lqdnZMaTFLZ1k3YU5STUNGcU5nVHVCVHNTb3dsVHAtR2pwN1poT21BOXRnQjEzd25qaUswSUdtSVh4MVFTZy1CbEY0bWFhTlYwNDBVZnI4b19yMnRsWDdiMW82a25IOW5IVENEWXd2YnE2WlNYYnBJbDcwY0N6RQ?oc=5",
+          "published": "2026-12-21T15:13:53+00:00",
+          "publisher": "Organized Crime and Corruption Reporting Project | OCCRP",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "Press Freedom Group Calls for Investigation After Journalist Dies in Custody in Azerbaijan - Organized Crime and Corruption Reporting Project | OCCRP"
+        },
+        {
+          "canonical_link": "https://reporterscommittee.org/2026/year-in-review-2026-part-1",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TdTVBU05NRTAyckl2d3ZndmdQTFR6NUJEUzlrXzRVN2oteWFRYmN1WnRZc05uRXZQRXNib2p0TlVlS2lCVG5ud054TzBBeU0tSkFFMWNDYjcwU1JDM01LVGh5OUxPd1RSdl93YlV5aw?oc=5",
+          "published": "2026-12-21T21:20:24+00:00",
           "publisher": "Reporters Committee for Freedom of the Press",
           "source_name": "google_news",
           "source_tier": "news",
-          "title": "Media coalition: Indiana\u2019s police 'encroachment' law is unconstitutional - Reporters Committee for Freedom of the Press"
+          "title": "How Reporters Committee defended a free press under fire: 2026 year in review - Reporters Committee for Freedom of the Press"
         },
         {
-          "canonical_link": "https://freshangleng.com/42527/mra-issues-report-on-attacks-on-female-journalists--calls-for-urgent-action",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMUczX1FmNTlyZWUtbXNidkhrWmhxZFdvR2RLUU5COVpBdUFlMGZXUERfWUVqQzJyWk42RFFMbDJzV05TMjZRc0Y2eWV6c1ppa3FPd1NxSFZOQy1FRGRPOGVrUWlCcWlyaTRfMnc1T1JjWnJ1V0VGNVZVSTRJX0tEdzA4Q1NHYmc5VlZGbDdjVFNiRkZRRGZRVm1md2hBOGEwU3dWcXRFZEd6UQ?oc=5",
-          "published": "2026-12-21T12:12:06+00:00",
-          "publisher": "Fresh Angle",
+          "canonical_link": "https://www.premiumtimesng.com/foreign/933951-press-freedom-group-calls-for-investigation-after-azerbaijani-journalist-dies-in-custody.html",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSHphbkE1S0pjNWQ0OW83U3RsU1FrN29tNnJFQml3c0J3TmVEWW9LZ0lLSElaaWdYYkROM2JtZmV6dFpEbEhMekRsb2NnUUR1MGs2emdpTDU5TW5Ja19wR250VllaQmNMUzNLQzR5TWtHc05zTXRIM3FWX0luSHNrbUZVTHBlTTFoTU9GbWZIMGxNZVdNZ3FYYzVnazdYcWw1aDNrVTluTWUwODFYOHE4eFJUM19fMFNRVUpmaUxMdFJEajBxSVZmbGFfWVpCSGJrMVdGeHRn?oc=5",
+          "published": "2026-12-21T18:01:15+00:00",
+          "publisher": "Premium Times Nigeria",
           "source_name": "google_news",
           "source_tier": "news",
-          "title": "MRA Issues Report on Attacks on Female Journalists, Calls for Urgent Action - Fresh Angle"
-        },
-        {
-          "canonical_link": "https://ianslive.in/bangladesh-one-year-on-still-no-convictions-in-mob-arson-at-newspaper-offices--20261219192909",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlfNzdYVHVXRkZQSlRwMVR5Uy1tb1dRWW1JQmU5R1lOQ0hwaDFVM0N3bEJuWDRNT0JrWUxONVlMSTZXcDZHcE5aUnhMYUxMNVhGVHZiTVlaTHFFV19VYjVmU05MYm5jUVl1WjE1b25BQjk3WGNEVG5XLUVrUC0wemJBWExiTW9fRU5aX2FIR1J0OS1WQmJlNlJPMVJPcmxoZl9ZMWVpOFlUR0oxdVF5T2hxdw?oc=5",
-          "published": "2026-12-19T15:01:00+00:00",
-          "publisher": "IANS LIVE",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Bangladesh: One year on, still no convictions in mob arson at newspaper offices - IANS LIVE"
+          "title": "Press freedom group calls for investigation after Azerbaijani journalist dies in custody - Premium Times Nigeria"
         }
       ],
       "evidence_mode": "ai",
-      "hits": 3,
+      "hits": 7,
       "id": "press_restrictions",
       "name": "Press Restrictions or Retaliation",
       "override_note": null,
@@ -290,7 +226,36 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 1.65,
+      "severity": 1.3,
+      "severity_label": "Watch",
+      "unique_publishers": 0
+    },
+    {
+      "confirmed_hits": 0,
+      "critical_hits": 0,
+      "domain_id": "executive_constraints",
+      "evidence": [
+        {
+          "canonical_link": "https://www.levelman.com/why-the-nra-has-nothing-to-say-about-david-alston/",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2hxMWh3N3N0Vy01WkRodjdiOW5kZS04VUhKckNmNmZnZVdTck41UlJiRmZBcG1qMHpOdEpySWctZTVlaUFZM3lUQlNQZkVwWEVmVVVMd2NXaHlTazlNekx1bzJqblBRR2kwOTVEZzJYWjJDRVhNalNvNHQ3WG5FMg?oc=5",
+          "published": "2026-12-20T12:30:27+00:00",
+          "publisher": "LEVEL Man",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "Why the NRA Has Nothing to Say About David Alston - LEVEL Man"
+        }
+      ],
+      "evidence_mode": "ai",
+      "hits": 1,
+      "id": "legislative_bypass_executive",
+      "name": "Legislative Bypass by Executive",
+      "override_note": null,
+      "primary_confirmed": 0,
+      "primary_documents": 0,
+      "primary_source_url": null,
+      "rationale": null,
+      "severe_hits": 0,
+      "severity": 1.3,
       "severity_label": "Watch",
       "unique_publishers": 0
     },
@@ -319,46 +284,8 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 1.65,
+      "severity": 1.3,
       "severity_label": "Watch",
-      "unique_publishers": 0
-    },
-    {
-      "confirmed_hits": 0,
-      "critical_hits": 0,
-      "domain_id": "civil_service_integrity",
-      "evidence": [],
-      "evidence_mode": "keyword",
-      "hits": 0,
-      "id": "civil_service_purge_schedule_f",
-      "name": "Civil Service Purge / Schedule F",
-      "override_note": null,
-      "primary_confirmed": 0,
-      "primary_documents": 0,
-      "primary_source_url": null,
-      "rationale": null,
-      "severe_hits": 0,
-      "severity": 0.25,
-      "severity_label": "Green",
-      "unique_publishers": 0
-    },
-    {
-      "confirmed_hits": 0,
-      "critical_hits": 0,
-      "domain_id": "security_sector_neutrality",
-      "evidence": [],
-      "evidence_mode": "keyword",
-      "hits": 0,
-      "id": "security_loyalty_tests",
-      "name": "Security Sector Loyalty Tests",
-      "override_note": null,
-      "primary_confirmed": 0,
-      "primary_documents": 0,
-      "primary_source_url": null,
-      "rationale": null,
-      "severe_hits": 0,
-      "severity": 0.25,
-      "severity_label": "Green",
       "unique_publishers": 0
     }
   ],
