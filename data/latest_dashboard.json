@@ -1,6 +1,6 @@
 {
   "attempted_queries": 25,
-  "average_7d": 17.39,
+  "average_7d": 16.61,
   "band": {
     "description": "Normal democratic conflict and routine legal contestation.",
     "label": "Baseline Institutional Noise",
@@ -10,20 +10,20 @@
   "confidence": "Medium",
   "data_available": true,
   "delta_previous_day": -5.0,
-  "delta_vs_7d": -6.58,
+  "delta_vs_7d": -10.28,
   "domain_breakdown": [
     {
-      "avg_severity": 0.6000000000000001,
+      "avg_severity": 0.3125,
       "id": "elections_transfer",
       "name": "Elections and Transfer of Power",
-      "points": 3.3000000000000007,
+      "points": 1.71875,
       "weight": 22
     },
     {
-      "avg_severity": 0.6499999999999999,
+      "avg_severity": 0.325,
       "id": "judiciary_rule_of_law",
       "name": "Judicial Independence and Rule of Law",
-      "points": 2.4374999999999996,
+      "points": 1.21875,
       "weight": 15
     },
     {
@@ -34,24 +34,24 @@
       "weight": 14
     },
     {
-      "avg_severity": 0.43333333333333335,
+      "avg_severity": 0.31666666666666665,
       "id": "executive_constraints",
       "name": "Executive Constraints and Emergency Powers",
-      "points": 1.4083333333333334,
+      "points": 1.0291666666666666,
       "weight": 13
     },
     {
-      "avg_severity": 0.6000000000000001,
+      "avg_severity": 0.3125,
       "id": "civil_service_integrity",
       "name": "Civil Service and Agency Independence",
-      "points": 1.5000000000000002,
+      "points": 0.78125,
       "weight": 10
     },
     {
-      "avg_severity": 0.8666666666666667,
+      "avg_severity": 0.6333333333333333,
       "id": "civil_liberties_information",
       "name": "Civil Liberties and Information Environment",
-      "points": 2.166666666666667,
+      "points": 1.5833333333333333,
       "weight": 10
     },
     {
@@ -81,16 +81,16 @@
     "judicial_review_foreclosure: courtlistener: HTTP Error 401: Unauthorized",
     "independent_agency_capture: courtlistener: HTTP Error 401: Unauthorized",
     "inspector_general_retaliation: courtlistener: HTTP Error 401: Unauthorized",
+    "press_restrictions: HTTP Error 429: Too Many Requests",
     "military_domestic_political_use: courtlistener: HTTP Error 401: Unauthorized",
     "security_loyalty_tests: HTTP Error 429: Too Many Requests",
-    "state_election_preemption: HTTP Error 429: Too Many Requests",
     "legislative_oversight_obstruction: courtlistener: HTTP Error 401: Unauthorized",
     "link resolution: 2 link(s) left as Google redirects (5 resolved, 0 cached)"
   ],
   "formula": "domain_severity = max(mean_signal_severity, max_signal_severity - 1); domain_points = domain_weight * (domain_severity / 4); total_score = max(sum(domain_points), active_trip_wire_floor)",
-  "generated_at": "2026-12-22T12:28:08.526189+00:00",
+  "generated_at": "2026-12-23T12:28:19.914642+00:00",
   "methodology_version": 2,
-  "previous_score": 16,
+  "previous_score": 11,
   "primary_sources": {
     "documents_confirmed": 0,
     "documents_fetched": 8,
@@ -101,9 +101,9 @@
     "signals_queried": 22
   },
   "provisional": false,
-  "score": 11,
-  "score_raw": 10.81,
-  "score_raw_pre_trip_wire": 10.81,
+  "score": 6,
+  "score_raw": 6.33,
+  "score_raw_pre_trip_wire": 6.33,
   "successful_queries": 23,
   "top_signals": [
     {
@@ -112,17 +112,26 @@
       "domain_id": "judiciary_rule_of_law",
       "evidence": [
         {
-          "canonical_link": null,
+          "canonical_link": "https://www.forvismazars.us/forsights/2026/12/arizona-lacks-standing-to-challenge-irs-rebate-position",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZFlZelNEN0RJRW12MFhqYlhwSEsyVzNrdzExQ1NMMWd3WDVpeWdtLUs5NEhpM3pFM05yejlETHVnTHZWeXhPUDBMTktmNThkNERPcGlvSlFxMUw1MERMaWVzRC1JZVdLSHdSNVdxYWFCeGVnTkc4M1RhdmxObWZjMEtXU3lMbi1uWURWOVR1OFc5U2xoV09pM29fNjRPWWN0Rkow?oc=5",
           "published": "2026-12-21T17:19:53+00:00",
           "publisher": "Forvis Mazars US",
           "source_name": "google_news",
           "source_tier": "news",
           "title": "Arizona Lacks Standing to Challenge IRS Rebate Position - Forvis Mazars US"
+        },
+        {
+          "canonical_link": null,
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMlNaMzZoa3BZbm1uamlPQnJQVXBnbG04RnhROWllZWV1bWN6QUJhd0I0Q1I5YXNOb0Q4TU41SU9OYUtxTHo5d0VnVHR2QzVXaUlsSGNrbUExYVl0NnM5RU1Dd25POVhBTnhaX3RzTGlwYXNFYmpUaWJxTkFvX0xwVlBoN3VncDJkZUVfWnpGSjlheXZDQUsyR0hBR0ZLQ0psOHlFalRJa0I3aUNtNFpuX0FsaTExcmRlMEZ6NkhOZWd1V0lQRWxZN3NR?oc=5",
+          "published": "2026-12-22T16:51:00+00:00",
+          "publisher": "Big News Network.com",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "One Toke Over the Line: MMJ Takes CMS's Deleted Marijuana Announcement to Federal Court - Big News Network.com"
         }
       ],
       "evidence_mode": "ai",
-      "hits": 1,
+      "hits": 2,
       "id": "judicial_review_foreclosure",
       "name": "Judicial Review Foreclosure",
       "override_note": null,
@@ -131,7 +140,45 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 1,
-      "severity": 1.65,
+      "severity": 1.3,
+      "severity_label": "Watch",
+      "unique_publishers": 0
+    },
+    {
+      "confirmed_hits": 0,
+      "critical_hits": 0,
+      "domain_id": "elections_transfer",
+      "evidence": [
+        {
+          "canonical_link": "https://www.news10.com/news/politics/ap-ohio-legislative-seat-flips-to-a-democrat-after-recounts-of-overlooked-ballots/",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeUJMYzhsRFZTYlZkVlJVNkpoclA4cXFxMmd4UjQzcl9HUk90Y3VOUE9COUIwU2hmaHVvcFJGU3h2SXg3cW01eUF6bkVCYmNtY2hSd2JvT21PWlNwRWYzV05ISXJnN2FpUVpBUjEyMWsxR1ladG9rTG84am1PWE5rQS1USElFc19EQWZSWldQUlFRTHJWTUpFcUFPQWJabXRtRmJxOWVWeklrR2k3T09rOTc0V3NUNXYxeElB0gHAAUFVX3lxTFAwM0dtajBPVXFEWmpLOVpVWk9KaHN5REw4eTFwcjdUYm1XVjFJMENxeTVrazFPRkFXWGh3TG9JZlBmbW8waGhHZ2VjUkh0d2JKazNLZ1R5NkV6TTExQUZPbW5QR2pCWkRCaDRCZ1N0alBjeGo5Mld4cTN2OGdyRXhjS0RIRDlWRHYwMnJReXl0bUJmWkZWVEVkOHdKZzZENEdTZ3ZZUG1XVXAzUlFiSEJPbnJSbnkzaTEwM3VBSkRKcA?oc=5",
+          "published": "2026-12-22T16:57:34+00:00",
+          "publisher": "NEWS10 ABC",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "Ohio legislative seat flips to a Democrat after recounts of overlooked ballots - NEWS10 ABC"
+        },
+        {
+          "canonical_link": "https://www.thedailyscrumnews.com/ohio-legislative-race-is-settled-after-2567-uncounted-early-ballots-are-found-and-counted/",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb1BSc0FIdnVlNnNHQ0JFLXZpUk9OcnpMNk5WMGl0bjgyOXQzRE51UFBxcnRrMlRvektYUkN0S0VaaWJyWU04bVJTWmRlRDNjYzBzV2RtN0gzNnJoRmVTaWdnSnhiOUFCTmFvZ0FXTHBQLTh6aVZZb0NBZzFmNVBnMmFJV0FWcUFEQURHLWNWNUhicXdxa2JOd0ZBRXcxOVZnamZqdU8xSXNudXZuMmZ0dG1zb2RKajhlLWllbEVMOFlFUQ?oc=5",
+          "published": "2026-12-23T05:18:11+00:00",
+          "publisher": "The Daily Scrum News",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "Ohio Legislative Race Is Settled After 2567 Uncounted Early Ballots Are Found and Counted - The Daily Scrum News"
+        }
+      ],
+      "evidence_mode": "ai",
+      "hits": 2,
+      "id": "election_administration_capture",
+      "name": "Election Administration Capture",
+      "override_note": null,
+      "primary_confirmed": 0,
+      "primary_documents": 0,
+      "primary_source_url": null,
+      "rationale": null,
+      "severe_hits": 0,
+      "severity": 1.25,
       "severity_label": "Watch",
       "unique_publishers": 0
     },
@@ -141,13 +188,13 @@
       "domain_id": "civil_service_integrity",
       "evidence": [
         {
-          "canonical_link": "https://legaldesire.com/landmark-judgments-2026-united-states/",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0aUNPa3p3cVZlQnliOXktdXViWFJoOHJTVkVTR0hqdUV2N2JxU3RKSHg0cW9QXzZmc1NsZDlxLW92R1UyZWFVdHN4UjBKQ2dUNnd2LUpYRExvZmZsVDNZSkt3RXpMVHZaa3JfTkNjYw?oc=5",
-          "published": "2026-12-21T07:10:25+00:00",
-          "publisher": "Legal Desire",
+          "canonical_link": null,
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRlBsVVVMQjZZSVFCSkpYaGM0cmtqNEtLUmpDRHpDU2E1TnluLUFpWnJIRmliZ0N4N05UVUNqajhzTGdBcGt2REtLMnlVVDk1SmNpM1pndUxZRFhDamhMQ3BPQm4ybXRZeDJDTV9mTHJjM1VFT2k4Z25yMFNleGdDMGVsVmRxaEJ4Yk9wcl9VZjFiVC1iSktwaklBQjdjaTYwcDJVenZXZDYwRVdPcS1aTjhid2dYeEo4dGZycTg3X0JFdWRXQVI2MDJCTlZpUUlJcWt6S1poczNJeDRBNzRlNQ?oc=5",
+          "published": "2026-12-22T17:39:53+00:00",
+          "publisher": "Legal 500",
           "source_name": "google_news",
           "source_tier": "news",
-          "title": "Landmark Judgments of 2026: 5 US Supreme Court Rulings That Changed the Law - Legal Desire"
+          "title": "Podcast - The Impact Of The Supreme Court's Decision In Trump V. Slaughter - Legal 500"
         }
       ],
       "evidence_mode": "ai",
@@ -160,73 +207,7 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 1.6,
-      "severity_label": "Watch",
-      "unique_publishers": 0
-    },
-    {
-      "confirmed_hits": 0,
-      "critical_hits": 0,
-      "domain_id": "elections_transfer",
-      "evidence": [],
-      "evidence_mode": "keyword",
-      "hits": 0,
-      "id": "election_administration_capture",
-      "name": "Election Administration Capture",
-      "override_note": null,
-      "primary_confirmed": 0,
-      "primary_documents": 0,
-      "primary_source_url": null,
-      "rationale": null,
-      "severe_hits": 0,
-      "severity": 1.6,
-      "severity_label": "Watch",
-      "unique_publishers": 0
-    },
-    {
-      "confirmed_hits": 0,
-      "critical_hits": 0,
-      "domain_id": "civil_liberties_information",
-      "evidence": [
-        {
-          "canonical_link": "https://www.occrp.org/en/news/press-freedom-group-calls-for-investigation-after-journalist-dies-in-custody-in-azerbaijan",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUkw1NTlFS1BFendXU0FDb0lrWUUtZjUyd1MwUDZYLWprV1pzb2FYU05EbXpfWUNDbXNGU2dqNTZPb1JXX1lqdnZMaTFLZ1k3YU5STUNGcU5nVHVCVHNTb3dsVHAtR2pwN1poT21BOXRnQjEzd25qaUswSUdtSVh4MVFTZy1CbEY0bWFhTlYwNDBVZnI4b19yMnRsWDdiMW82a25IOW5IVENEWXd2YnE2WlNYYnBJbDcwY0N6RQ?oc=5",
-          "published": "2026-12-21T15:13:53+00:00",
-          "publisher": "Organized Crime and Corruption Reporting Project | OCCRP",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Press Freedom Group Calls for Investigation After Journalist Dies in Custody in Azerbaijan - Organized Crime and Corruption Reporting Project | OCCRP"
-        },
-        {
-          "canonical_link": "https://reporterscommittee.org/2026/year-in-review-2026-part-1",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TdTVBU05NRTAyckl2d3ZndmdQTFR6NUJEUzlrXzRVN2oteWFRYmN1WnRZc05uRXZQRXNib2p0TlVlS2lCVG5ud054TzBBeU0tSkFFMWNDYjcwU1JDM01LVGh5OUxPd1RSdl93YlV5aw?oc=5",
-          "published": "2026-12-21T21:20:24+00:00",
-          "publisher": "Reporters Committee for Freedom of the Press",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "How Reporters Committee defended a free press under fire: 2026 year in review - Reporters Committee for Freedom of the Press"
-        },
-        {
-          "canonical_link": "https://www.premiumtimesng.com/foreign/933951-press-freedom-group-calls-for-investigation-after-azerbaijani-journalist-dies-in-custody.html",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSHphbkE1S0pjNWQ0OW83U3RsU1FrN29tNnJFQml3c0J3TmVEWW9LZ0lLSElaaWdYYkROM2JtZmV6dFpEbEhMekRsb2NnUUR1MGs2emdpTDU5TW5Ja19wR250VllaQmNMUzNLQzR5TWtHc05zTXRIM3FWX0luSHNrbUZVTHBlTTFoTU9GbWZIMGxNZVdNZ3FYYzVnazdYcWw1aDNrVTluTWUwODFYOHE4eFJUM19fMFNRVUpmaUxMdFJEajBxSVZmbGFfWVpCSGJrMVdGeHRn?oc=5",
-          "published": "2026-12-21T18:01:15+00:00",
-          "publisher": "Premium Times Nigeria",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Press freedom group calls for investigation after Azerbaijani journalist dies in custody - Premium Times Nigeria"
-        }
-      ],
-      "evidence_mode": "ai",
-      "hits": 7,
-      "id": "press_restrictions",
-      "name": "Press Restrictions or Retaliation",
-      "override_note": null,
-      "primary_confirmed": 0,
-      "primary_documents": 0,
-      "primary_source_url": null,
-      "rationale": null,
-      "severe_hits": 0,
-      "severity": 1.3,
+      "severity": 1.25,
       "severity_label": "Watch",
       "unique_publishers": 0
     },
@@ -236,17 +217,26 @@
       "domain_id": "executive_constraints",
       "evidence": [
         {
-          "canonical_link": "https://www.levelman.com/why-the-nra-has-nothing-to-say-about-david-alston/",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2hxMWh3N3N0Vy01WkRodjdiOW5kZS04VUhKckNmNmZnZVdTck41UlJiRmZBcG1qMHpOdEpySWctZTVlaUFZM3lUQlNQZkVwWEVmVVVMd2NXaHlTazlNekx1bzJqblBRR2kwOTVEZzJYWjJDRVhNalNvNHQ3WG5FMg?oc=5",
-          "published": "2026-12-20T12:30:27+00:00",
-          "publisher": "LEVEL Man",
+          "canonical_link": "https://davisvanguard.org/2026/12/houston-ice-cooperation-lawsuit/",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tWDJsOGU3clBMMFFmYTRobTNQNk0yRm1RaDk1R3lZZ3hEa0NmQ21LY1UyamJsTXZwUVBqYlJMLXgtbTFDeHZKczZYZFc0OFVTS2k2MFUtWVZ0S2RVTjUyTUxqNHNkZ2tKMmFRdl9tZktVcUo3?oc=5",
+          "published": "2026-12-22T11:30:00+00:00",
+          "publisher": "Davis Vanguard",
           "source_name": "google_news",
           "source_tier": "news",
-          "title": "Why the NRA Has Nothing to Say About David Alston - LEVEL Man"
+          "title": "Federal Lawsuit over Houston\u2019s ICE Policy Raises Constitutional Questions about Local Police Authority - Davis Vanguard"
+        },
+        {
+          "canonical_link": "https://www.urdupoint.com/en/pakistan/new-us-congress-trump-political-economic-foreign-policy-challenges-2318768.html",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeEgwVUFmWUxnZUpvQ095NmJ1WDZocUVuank3QWlackVQZF9iQVNUeUpaV21EWmZIS3ZlMEFDZkRSMEZSU2ttMHQ2M2xPZXZOWlFUaG9Kbm1qVGluNmJFUUVPQTJhbnlIMWhuT3lSUVV1WEpQdDFUTTFUd1NUVDFPUkk3YlhqNUlrWTlXUkF1UjF4RjQwWFVnM3g0aFdrZ2NMaEhFbDlBdEs0STh5akJtRld0TEwyWDZz?oc=5",
+          "published": "2026-12-23T11:33:47+00:00",
+          "publisher": "UrduPoint",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "New US Congress Begins as Trump Faces Major Political, Economic and Foreign Policy Challenges - UrduPoint"
         }
       ],
       "evidence_mode": "ai",
-      "hits": 1,
+      "hits": 2,
       "id": "legislative_bypass_executive",
       "name": "Legislative Bypass by Executive",
       "override_note": null,
@@ -255,7 +245,7 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 1.3,
+      "severity": 0.95,
       "severity_label": "Watch",
       "unique_publishers": 0
     },
@@ -263,19 +253,28 @@
       "confirmed_hits": 0,
       "critical_hits": 0,
       "domain_id": "civil_liberties_information",
-      "evidence": [
-        {
-          "canonical_link": null,
-          "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOajB6clpDcTRyTnNnVHRPd2d4THhMaHh4cGxoRk85NVA1VTk4Q2dESWxPUzlMcVRNQjMzUk5uSWcxeHc5clVDSk5waDJYTWRLbWJteEJPQ0J5WEwyekx3dDFnUlVCTXR6V1pBWC1rd2dZc2plZTBYaFpyQ203YUxOSG9VMWQ0TEVFM2xwV0lkMVhGcWNTUUhLUjZWNXl1OU5OMXR2Ulp0bXF5MDdXX0dUbGlIWjZUcFRKR281RFpGSDhiUnQ5cXhCcExuVmFoM2NBOUdINHpLN3RWZWV3T3dtdjdORmxseXhUaHNSWWZSX1BrbFN0ellQTEJaNXFLSWVGS3lSRnh2cTdMcXBnTldjWHJnOENyU19mUFF1ZmpSdkt5dkR3X2VJellnbWRpQnc3eHlfV3dLQTQ1aGpfTmluUVNzZElpTk1uTUlNWVh0cEx0MEo3QUFhcnN6NG11YkFUdDFwcThnTmlsUS1kSllGd1RVUEJwNFZqc0M1X0hnUUFLcG45TERQeW9sTXJJdGxIRC1pOTNQNVRqOU5vWmFBYV9jMWNRamJTOUZrdkh0RzRWZw?oc=5",
-          "published": "2026-12-20T17:53:40+00:00",
-          "publisher": "Truthout",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Critics Slam Trump Propaganda Ad Paid for by the US Government as Illegal - Truthout"
-        }
-      ],
-      "evidence_mode": "ai",
-      "hits": 1,
+      "evidence": [],
+      "evidence_mode": "keyword",
+      "hits": 0,
+      "id": "press_restrictions",
+      "name": "Press Restrictions or Retaliation",
+      "override_note": null,
+      "primary_confirmed": 0,
+      "primary_documents": 0,
+      "primary_source_url": null,
+      "rationale": null,
+      "severe_hits": 0,
+      "severity": 0.95,
+      "severity_label": "Watch",
+      "unique_publishers": 0
+    },
+    {
+      "confirmed_hits": 0,
+      "critical_hits": 0,
+      "domain_id": "civil_liberties_information",
+      "evidence": [],
+      "evidence_mode": "keyword",
+      "hits": 0,
       "id": "public_funds_political_promotion",
       "name": "Public Funds for Political Promotion",
       "override_note": null,
@@ -284,7 +283,7 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 1.3,
+      "severity": 0.95,
       "severity_label": "Watch",
       "unique_publishers": 0
     }
