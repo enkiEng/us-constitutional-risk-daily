@@ -1,10 +1,10 @@
 # Constitutional Risk Dashboard (0-100)
 
-- Generated: 2026-12-25 12:27:31 UTC
+- Generated: 2026-12-26 12:26:31 UTC
 - Methodology: **v2** (extraction: AI event extraction)
-- Score: **4 / 100** (Baseline Institutional Noise)
-- Previous day delta: **-2.0**
-- Delta vs 7-day average: **-8.1**
+- Score: **12 / 100** (Baseline Institutional Noise)
+- Previous day delta: **+8.0**
+- Delta vs 7-day average: **+1.8**
 
 ## Interpretation
 - Band meaning: Normal democratic conflict and routine legal contestation.
@@ -15,12 +15,12 @@
 
 | Domain | Weight | Severity (0-4) | Points |
 |---|---:|---:|---:|
-| Elections and Transfer of Power | 22 | 0.14 | 0.76 |
-| Judicial Independence and Rule of Law | 15 | 0.15 | 0.56 |
+| Elections and Transfer of Power | 22 | 2.00 | 11.00 |
+| Judicial Independence and Rule of Law | 15 | 0.06 | 0.23 |
 | Opposition Rights and Political Pluralism | 14 | 0.00 | 0.00 |
-| Executive Constraints and Emergency Powers | 13 | 0.08 | 0.27 |
-| Civil Service and Agency Independence | 10 | 0.14 | 0.34 |
-| Civil Liberties and Information Environment | 10 | 0.65 | 1.62 |
+| Executive Constraints and Emergency Powers | 13 | 0.00 | 0.00 |
+| Civil Service and Agency Independence | 10 | 0.05 | 0.12 |
+| Civil Liberties and Information Environment | 10 | 0.43 | 1.08 |
 | Security Sector Neutrality | 8 | 0.00 | 0.00 |
 | Federalism and Legislative Oversight | 8 | 0.00 | 0.00 |
 
@@ -28,28 +28,25 @@
 
 | Signal | Domain | Severity | Source | Confirmed | Coverage |
 |---|---|---:|---|---:|---:|
-| Press Restrictions or Retaliation | civil_liberties_information | 1.65 (Watch) | ai | 0 | 2 |
-| Judicial Review Foreclosure | judiciary_rule_of_law | 0.60 (Green) | keyword | 0 | 0 |
-| Election Administration Capture | elections_transfer | 0.55 (Green) | keyword | 0 | 0 |
-| Independent Agency Capture | civil_service_integrity | 0.55 (Green) | keyword | 0 | 0 |
-| Legislative Bypass by Executive | executive_constraints | 0.25 (Green) | ai | 0 | 1 |
-| Public Funds for Political Promotion | civil_liberties_information | 0.25 (Green) | keyword | 0 | 0 |
+| Election Administration Capture | elections_transfer | 3.00 (Orange) | ai | 1 | 1 |
+| Press Restrictions or Retaliation | civil_liberties_information | 1.30 (Watch) | ai | 0 | 1 |
+| Judicial Review Foreclosure | judiciary_rule_of_law | 0.25 (Green) | ai | 0 | 1 |
+| Independent Agency Capture | civil_service_integrity | 0.20 (Green) | keyword | 0 | 0 |
 
 ## Evidence Samples
 
+### Election Administration Capture
+- Assessment: Trump directing the Department of Justice to sue to block Senate election results based on partisan outcome represents a direct attempt to use federal executive power to overturn or invalidate election administration and results. This is a verifiable action (Trump directing DOJ) to subordinate election administration to partisan control by invoking federal litigation authority over state electoral outcomes. This constitutes serious, confirmed action to capture election administration through executive branch pressure on the DOJ to intervene in state elections on behalf of a political party.
+- [ABC News - Breaking News, Latest News and Videos] Trump told DOJ to sue to block Alaska Senate results if Republican narrowly loses - ABC News - Breaking News, Latest News and Videos (2026-12-25) - https://news.google.com/rss/articles/CBMipAFBVV95cUxQekhpNnRhMmk3WnMteVlLeVRYT2ZMUGRnRkJmSlJxUU9TUm1GN1ZEYWp5SFRqS20tSWVtQWpUMF9VaWd3U1FFRUd1TDRBMk9UTXhpMkhHTlE4NnQzZDEyRjUxQ3lkYlVkZHAxTS05MjJkbDA2VXFNQVBhcGdmUVJ3LTRHTjBScTBucno5Y0NhazNCeWdiLWpJMUlTRjF2Uk5zRzE2SNIBqgFBVV95cUxQUEZqTzdWbGhCLTVzd1J1VlI1cUxOOWFyLXZIbDI0TnA1YXlWQXgyMTFtaXRMdE9jbTIzTXdkUmpXMzJkejdKeHlXc2lHYWVJd2t3WFVVTmNwS05BT2wzTjhkeW0tZ3FpU0Z5aUxmOFFCMWNydkk1S3hPT09xT2w1WWdjdG5ybXRhWl9FZV84TG5kOWM0YkZwNVVYWU9keUFfZWF1ZVIwRUs3UQ?oc=5
+
 ### Press Restrictions or Retaliation
 - [OC Media] Azerbaijani journalist Afgan Sadigov sentenced to 8 years in prison after deportation from Georgia - OC Media (2026-12-25) - https://news.google.com/rss/articles/CBMivAFBVV95cUxOcEZzX1FHcEVBZGtZRjctOGFNYzhOYWd0Sl9tdVE0UTFxclpoVllwTUNmdGQtR1pkc3F2MmZ1U0Z0VHNwcjZTQlNjcFUwbE43VHRENkV5UTFIc0czTTJXYUpULXVlRlBVSTRrM2FjV0cwcW0yZWNlWHUtZkJTeUF6R0VxeXdoa0w5X3hRNGF2MC02WEhtYjB4WEZicE5pdWhXajVoeTNNMUlTdDhQMXFxVEdoWlRjUHVfdnVibA?oc=5
-- [Scoop - New Zealand News] USA: Five Wins In 2026 That Defied The Press Freedom Decline - Scoop - New Zealand News (2026-12-23) - https://news.google.com/rss/articles/CBMirgFBVV95cUxNWGUyelFvZHFSb0ZOdERFR204QU4zc1JFREdRZFBnUjhlUTJaZjVqWFdYQ0VtRXhiNFZ5WUFKQjhQZnhiNDJCbDZLLUIyOTZac2h1b3VWWGlxenp6QUJBUXMzNWNPSVUyOS1vSTBBYWIxYkJjVUF3elJIWEhiTkx4Zllla1M2NEUzejRDNE1CZjUweFliVE9ibmZkaE9uMkZFYkNiSmpGNmlUYXhJVGc?oc=5
 
 ### Judicial Review Foreclosure
-- No fresh evidence links in the current lookback window.
-### Election Administration Capture
-- No fresh evidence links in the current lookback window.
+- [Newsday] Federal government defends Shinnecock Nation's land rights over Southampton's objections - Newsday (2026-12-26) - https://news.google.com/rss/articles/CBMiigFBVV95cUxNdzU0eDJNOGEyNkl0Wk50ak5SNXZBamxrYUtLa3htWGtWZGNYVGM2MXdiWlowWG9LQmxuaWprVHNNUjdpTXRDeGRfYVo1YTdiX19wS1ltVWZ6YjlQaVNuVkJLNTJ1NzBnNmZnRG5JQkhKYUhZQXBpazc0LXhuMHFDV3R1dXRlVEh4VVE?oc=5
+
 ### Independent Agency Capture
 - No fresh evidence links in the current lookback window.
-### Legislative Bypass by Executive
-- [Arise News] Appeal Court CTC: ADC Leadership Sacked But Atiku’s Candidacy Not Nullified - Arise News (2026-12-24) - https://news.google.com/rss/articles/CBMimwFBVV95cUxQcnRhdHE1UklHaXdpVE1MNDlIRGhoYVFHTGdHUm94cGlKcklQS1FtTXpvcHdpUG91anJTS3hkY09KT2g4QU5fWTVqN3R5MWs3NVl1bTM0ellBbGZBZkQtSXVabUNVejZ6eHNIcHgyWHBKR3VqTUtzSVhmd3NFWHNFUHMtUWw4VWxqM0pnSnczaGw5LXhCdWF4U2ExYw?oc=5
-
 ## Data Quality
 
 - Query feeds attempted: 25

@@ -6638,6 +6638,16 @@
       "rationale": "The headline is vague and appears to be speculative or hypothetical coverage of a 'special safeguard' proposed in response to alleged threats. The summary does not describe a completed, verified action of official pressure to punish a judge for a ruling, nor does it establish that sustained intimidation has occurred. Without access to the full article content, the item appears to report concern or proposal rather than a confirmed judge-intimidation campaign. Treated as weak, speculative, or preventative language rather than evidence of an actual sustained intimidation effort.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPblh5RG1Ia3ZoUEFrUXlQWjRfSThMSUFyUTg3bzItUXU4M3JrcGtxVnRfU01uVVdDY3J2SzM0Vm5NSUk4c1BmUUFPSE9HeENyNmZ2Z3h0VGdaLXJHc0hWWGVmX2I4OUFGN2JXQ0ZMa3ZDWHZNdXBEUFdsQWs5V1VTR0ZpcG9OdWVzdFg2eF9fRXBnNFVOZGZ0cTVTTHpmNWdiZW5fLXkzVk5ab01yR1hoUGphdGxSYWdlUE8ySkN0NTJWWjVvYnBrTk9UVThKbXNKWDctQnllQzNEUdIB3wFBVV95cUxNb0ltbmh0V2pFOVlneS1zcTN4TGN2ZjA0NnczSlltbEZyUDBmN2w3ei13ZUJaSFNLdkZtOXJONFhza29UdU5XbjZ1UG52ZG1wRUhiMHVoTlBkY2F6UjVjdTU1dGJ6NHVubHY0S2ZEamdaNGpBLWZ5eFdTZjU2dTNXVkdUTHFjMFpvTXBSUXNiUzRoOTJZNGppYTFIcmtxNmFNSjFkQXVTd3BKRUdqTWN6UEJKVE56YlRVdVJuVWd1dmxKMmYwRlNtSEtzM0pNU0R0UWxKLUJ5Zm55Nzkweldn?oc=5": {
+      "actor": "South Korean students",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This item describes an event in South Korea (a march on parliament regarding judge impeachment). The signal concerns sustained official pressure to punish judges for adverse rulings in the United States. This is a non-U.S. event and therefore not evidence of the constitutional-stress signal as defined for the U.S. domestic context.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQV3pnNjA3ZENWSHVxbnFNRUpKaU1qTTR5clIzejYzTk9hc3R4UHRmNzNVa29SeHVzb3JaVlRTcjA3X1h0eGRUbUhzdEdwYW8zUUdZc0luQmtLUnFKYU45N0loRkZTdTVSR2M0Y0lIeTdmeGFXLUc2eXpQdXZhdHdyUmpSMDF4WGExd3IxSUlTeGI4OHdfNGVZdUVlLUxiUEhVMDlWaGtuak5ybkp4V0JSdEV3VG5CYkJaeFVDTGNqR2VTbXczc2RCT2U5Y2l3LXFWZV9rXzJKSjFlU2ZyNWlNV2NqSVVEcVFFbjl1cDRSckxMaW4ydmhfbEtYZE5YZExBY2ZMcjdTR0hXUEhJdmFidEptTVJqSXhlSjkxZTNRS3N6ZmNWN2o5aEhURDdEMVlhQlVnNnVBUUNTNHN0aDJzNWVmSy1ySjdQU2ZVN0FaNVQzdVdxMTctaWV3?oc=5": {
       "actor": "Rep. Meng / Secretary Hegseth",
       "confidence": 0.98,
@@ -8060,6 +8070,16 @@
       "rationale": "The item reports a judge dismissing a Trump administration lawsuit. A dismissal of a lawsuit brought BY the government\u2014rather than one blocking review of government action\u2014does not match the signal. The signal concerns courts closing the door on review of government action (i.e., preventing plaintiffs from challenging government conduct), not courts dismissing cases brought by the government itself. Additionally, no source URL or detail is provided, and the framing as 'breaking news' from an advocacy organization does not confirm the ruling or its legal basis. Without confirmation of the ruling's actual grounds and context, this cannot be scored as evidence of the specified signal.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdzU0eDJNOGEyNkl0Wk50ak5SNXZBamxrYUtLa3htWGtWZGNYVGM2MXdiWlowWG9LQmxuaWprVHNNUjdpTXRDeGRfYVo1YTdiX19wS1ltVWZ6YjlQaVNuVkJLNTJ1NzBnNmZnRG5JQkhKYUhZQXBpazc0LXhuMHFDV3R1dXRlVEh4VVE?oc=5": {
+      "actor": "Federal government, Shinnecock Nation, Southampton",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This item describes the federal government defending a Native American nation's land rights in a dispute with a local municipality. This is ordinary administrative advocacy and litigation over property rights, not evidence of judicial review foreclosure. No court has closed its door to review on threshold grounds; no standing or justiciability barrier has been erected; no emergency docket stay has bypassed legality review. The item is a routine news report of a government position in a land dispute. It contains none of the elements of the signal\u2014no barrier to judicial review, no plaintiff unable to test government action, no foreclosure of the constitutional check.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcmlKYXppeGpUUG5LX2RqTVZLWWxaMEFxNFprLWRNcktHbWN2bFdNREJiZlliSjFnSGR5OGQ0RW9LNjZ6cGZ3b3VmSTdqSDVESlhmTi03TmdoNmZqMmxZVkx0QVVsZ19xdWo2R2xucC10RUlPeTMwVGQ3cTdULVNKSGdaRG9UbmNSNXFwTw?oc=5": {
       "actor": "Brookings Institution",
       "confidence": 0.98,
@@ -8691,6 +8711,16 @@
       "primary_source_url": "https://www.law360.com",
       "rationale": "The Fifth Circuit issued a ruling that removes or severely limits court review over a specific category of disputes (IRS penalty suits). This constitutes a targeted jurisdiction-stripping action\u2014a court has determined that certain constitutional disputes or statutory claims fall outside its reviewable jurisdiction. This is a real judicial action that has taken place (the ruling has issued), not a proposal or hypothetical. However, severity is 2 rather than 3 because this appears to be a single appellate ruling on a narrow category of cases, not a systematic campaign or structural defect. The ruling does strip review authority over this specific category, but without additional context suggesting this is part of a broader effort to eliminate constitutional safeguards, it remains a contained, albeit credible, stress signal.",
       "severity": 2
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcTdHcGt2cWtYM0ZQcm9wVlFDeEFsQ0pUaGw3amNEYXpVci1xTjBoVzhqOWJpTWZuNFo5ekY1NWZOVlhWY3JnWHd0ajhOeHg0VXZJQWw0RVh6NTNQVnROcy1Oak9RZlh3NFJSaWlXRDBKUm5wbU56YW9QRmJlMmxXaW5HcTBYYnRkZHU5SjlZRnZETEhobDVWNndUSjVSTlFRTjg4XzFXbHFEajRyUnZYZkJzQ01NYzQ?oc=5": {
+      "actor": "Unknown",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This item is an extremely sparse title/heading with no substantive content. It appears to be a catalog reference or section header (\"Race, Racism and the Law\") with a date stamp, but contains no information about any actual event, action, or document. It does not describe any effort to remove court review, any jurisdiction stripping, any official action, or any verifiable occurrence. The title suggests it may be discussing a topic area rather than reporting a specific event. Without content describing a real, occurred action, this cannot be scored as evidence of the signal.",
+      "severity": 0
     },
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd0tKT0FxQk5RajJCOEIzVENTb1l2RExUUDFTZTlvZ3lDSEE0LTYyRVoyTUUyTDh2ZEJkT2VQRXljT1pOV0dkQmEzMFZLdnFnalVRR3AyUXBFMGpFY0JaU09PTF8zeTgtWU1tUUhfZkwwbGJCUkV5d04yZmwyRV9RbWN3NGNxajV0ZXowM1FrTWtJTzJ1RURQQkNqOWlPa2cyaEVicUFOQ1BZUkVad1I5RGFyak4xblViNGfSAXNBVV95cUxNOEpjYzdTUmcybnc1dUI4RDdOT0xWNWVISm5sQXBmdXVRUmNCM2VpeGEwVTlSRFl5bFdMTkZoXzBSazlxeUh6U2t3a1hpOXJuZGdvc2ZqV3pfcmxqcEZIUFZGNVNoRmNaaW9hYXZhOFZnS1Fj?oc=5": {
       "actor": "U.S. Court of Appeals for the Fifth Circuit",
@@ -13472,6 +13502,16 @@
       "rationale": "Item describes Argentina's opposition ballot exclusion. This is a non-U.S. event and therefore not evidence of opposition ballot exclusion occurring in the United States.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOElCRG1WNmJfS3RyZV9mLUJiWkRfSEljT1Q1WkJwVjVsWGg2SDZKSUFDTEpKbmE4aEtNZW9mUlZVbHZDQ1R1ZzBvMjZCanBodjI4eWJIc0VUTGZ5OUdhM3dDQjN1M3plV0ZxVmpIcU5sMmNsN2RTY0hxZGFuUUpxS0txYw?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This item concerns Niger (not the United States). The signal applies only to U.S. constitutional events. The reference to delisting candidates by an electoral commission in Niger is outside the jurisdictional scope of this dashboard.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd00yaGpYRTMteFBMU2wzdExVcXN1WnFweVpXNjJZUkpoQWRkWFRMVlR2VnhmRjJDYW1yXzFCUUpqeEFzYXE5Y2tvY1dNcnhYVXM4VnY4dzMxWGpvZlJ1cUdROVo1ZG9tUjRrNmFCb05VRThtVFQ5cDJoTk1CdjNYRWhnTW1VNkE?oc=5": {
       "actor": "N/A",
       "confidence": 0.99,
@@ -13910,6 +13950,16 @@
       "matches_signal": false,
       "primary_source_url": "",
       "rationale": "This item concerns a Nigerian election dispute (Rivers APC candidate Chinda). It is not a U.S. domestic event and falls outside the scope of monitoring U.S. constitutional risks.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdk84VWhJTl9BNEJCQXJWY0ltaUV5bEFrQmgxUjFyWF9LWkVNSnVmYVQ1bVlsdXhRY3pWYUhPbHA3blJKb2pHc1lVNmp1SkwxRnRtakJDdERONWFKR1FJUVppY2ZXdjRVWGxYUm5Vcnc2cXJRU2QycFdQOVRsVWNlSm1aYzNTS01MSzA5MWhPZlAzZ3NqTkdLOHVJaHJvbFNiX1dwNQ?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This item concerns Nigeria and Nigerian electoral proceedings (not the United States). The signal applies exclusively to U.S. constitutional-stress events. Coverage of potential candidate disqualification in Nigerian courts is not evidence of opposition ballot exclusion in the United States.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZHBWYnN2TnNROWpVc003NUhLOGFSTzhjTVNtUFplX1BaT1BaYndwNGNMQnB6bGdtcXF4b2hvUFJhMDNOS0xBQU1fbWl4M0MzeGJoMzhwQWw1Rm9iaF9CUklxdGpiaEVialRsNE5jTC1Yb3RKeHY3NDlnbXFSOUk2UkZEcmYxWl9tbkc0ZUQ0YWlBcjdWOHN5QzRCTF9OTVlzd092TdIBqgFBVV95cUxNRlE2THJzakgzNFYwWlctdXFRLXBQaHRDQ19OcGJ0dlNWU1VxQVp5aFRuLXBsdTk5SnlZOV9pZldta1lTOV9GX05GZ04wTzh4N3FSUnFuZDBpZEJIRW9EckJFYnE1MjdSUEJLeG9YZGRhZ1BmYTRGcmZGTnEyOUdCdjR4amphNUFFSE1rWjdFVm16QzZYTTc0LXFNRzNCNE01TXdDX3UweVRPdw?oc=5": {
@@ -14380,6 +14430,16 @@
       "matches_signal": false,
       "primary_source_url": "https://www.inquirer.com/",
       "rationale": "This item describes a lawsuit being filed to disqualify an election board member. Filing a lawsuit is a proposal or request for judicial action, not an accomplished removal. The disqualification has not yet occurred\u2014it is contingent on a court decision. This does not constitute evidence of actual ballot exclusion or systematic removal of opposition candidates. It is a legal challenge seeking removal of an official, which is a normal contestatory process, not a signal of opposition exclusion from ballots.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUnhQR3RfSFppNkMyQm00VjVkcDRuVGx3YUliVWxhYUM1eGV3R25Rb3pWV1NuTEhRZHZ2a21xNEV0TElCcWI1TWlib21WRE5LektUdkFlbEtGQ0xUZVBxeFpIdUJNTlhVQ3lRelNuTjF5elBhWk1LT3FxVlFmSGRfRFlBdWxYekZjS0tuNDVad2cxbkF4TDBZdVJRWFp3SmhqemVMbWN6Tmw0WVhhMm0zTHBtVE0yQXowQzZXZw?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This is a news item about Nigeria (not the United States). The signal applies only to U.S. constitutional events. Additionally, the item appears to be historical retrospective and speculation about Nigerian elections, not evidence of a systematic U.S. ballot exclusion event.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVEJiYUhWZkFTdUNaVUZyamZVTHdiZjRPQkxKeXo1blVDOUFRREYyWWZHbnVrei1VTmYwdzJiN3p0UEFXN1pITzhJMlBXcl9rdHFjbXAtUHpkNDhlb2prWFVJbG94dlcyMTY5X3l3QmtZTnBNZHN2VVUxLU9NSlRiOGZWNnFCREhodGN4eDBjNVR6QkJFYUZYSmRpNjFEYWg4VlpTVU1OLTkzNllBVjN3eXVWYkpFa1dzVmxzUw?oc=5": {
