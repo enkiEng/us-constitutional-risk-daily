@@ -1,6 +1,6 @@
 {
   "attempted_queries": 25,
-  "average_7d": 9.33,
+  "average_7d": 8.07,
   "band": {
     "description": "Normal democratic conflict and routine legal contestation.",
     "label": "Baseline Institutional Noise",
@@ -10,13 +10,13 @@
   "confidence": "Medium",
   "data_available": true,
   "delta_previous_day": -2.0,
-  "delta_vs_7d": 0.54,
+  "delta_vs_7d": -0.42,
   "domain_breakdown": [
     {
-      "avg_severity": 1.65,
+      "avg_severity": 1.2999999999999998,
       "id": "elections_transfer",
       "name": "Elections and Transfer of Power",
-      "points": 9.075,
+      "points": 7.149999999999999,
       "weight": 22
     },
     {
@@ -48,10 +48,10 @@
       "weight": 10
     },
     {
-      "avg_severity": 0.31666666666666665,
+      "avg_severity": 0.19999999999999998,
       "id": "civil_liberties_information",
       "name": "Civil Liberties and Information Environment",
-      "points": 0.7916666666666666,
+      "points": 0.49999999999999994,
       "weight": 10
     },
     {
@@ -70,27 +70,68 @@
     }
   ],
   "extraction_mode": "ai",
-  "failed_queries": 0,
+  "failed_queries": 7,
   "fetch_errors": [
     "election_certification_interference: courtlistener: HTTP Error 401: Unauthorized",
+    "election_administration_capture: federal_register [\"election administration\"]: HTTP Error 403: Forbidden",
+    "election_administration_capture: federal_register [\"voter registration list\"]: HTTP Error 403: Forbidden",
     "election_delay_or_cancellation: courtlistener: HTTP Error 401: Unauthorized",
     "alternate_elector_scheme: courtlistener: HTTP Error 401: Unauthorized",
     "politicized_prosecution_opposition: courtlistener: HTTP Error 401: Unauthorized",
     "opposition_ballot_exclusion: courtlistener: HTTP Error 401: Unauthorized",
+    "retaliation_architecture: federal_register [\"security clearance\" revocation]: HTTP Error 403: Forbidden",
+    "retaliation_architecture: federal_register [\"designation\" \"domestic terrorism\"]: HTTP Error 403: Forbidden",
     "court_order_noncompliance: courtlistener: HTTP Error 401: Unauthorized",
+    "jurisdiction_stripping_targeted: HTTP Error 429: Too Many Requests",
     "judicial_review_foreclosure: courtlistener: HTTP Error 401: Unauthorized",
+    "emergency_powers_expansion: federal_register [\"national emergency\"]: HTTP Error 403: Forbidden",
+    "emergency_powers_expansion: federal_register [\"emergency powers\"]: HTTP Error 403: Forbidden",
+    "emergency_powers_expansion: federal_register [\"declaration of emergency\"]: HTTP Error 403: Forbidden",
+    "legislative_bypass_executive: federal_register [\"Impoundment Control Act\"]: HTTP Error 403: Forbidden",
+    "legislative_bypass_executive: federal_register [\"rescission of budget authority\"]: HTTP Error 403: Forbidden",
+    "legislative_bypass_executive: federal_register [\"pocket rescission\"]: HTTP Error 403: Forbidden",
+    "legislative_bypass_executive: federal_register [\"withholding of appropriated funds\"]: HTTP Error 403: Forbidden",
+    "martial_law_or_military_language: HTTP Error 429: Too Many Requests",
+    "martial_law_or_military_language: federal_register [\"Insurrection Act\"]: HTTP Error 403: Forbidden",
+    "martial_law_or_military_language: federal_register [\"martial law\"]: HTTP Error 403: Forbidden",
+    "martial_law_or_military_language: federal_register [\"domestic deployment\"]: HTTP Error 403: Forbidden",
+    "civil_service_purge_schedule_f: HTTP Error 429: Too Many Requests",
+    "civil_service_purge_schedule_f: federal_register [\"Schedule Policy/Career\"]: HTTP Error 403: Forbidden",
+    "civil_service_purge_schedule_f: federal_register [\"excepted service\"]: HTTP Error 403: Forbidden",
+    "civil_service_purge_schedule_f: federal_register [\"Schedule F\"]: HTTP Error 403: Forbidden",
+    "independent_agency_capture: HTTP Error 429: Too Many Requests",
+    "independent_agency_capture: federal_register [\"independent regulatory agencies\"]: HTTP Error 403: Forbidden",
+    "independent_agency_capture: federal_register [\"independent agencies\"]: HTTP Error 403: Forbidden",
+    "independent_agency_capture: federal_register [\"for-cause removal\"]: HTTP Error 403: Forbidden",
     "independent_agency_capture: courtlistener: HTTP Error 401: Unauthorized",
     "inspector_general_retaliation: courtlistener: HTTP Error 401: Unauthorized",
+    "statistical_agency_integrity: HTTP Error 429: Too Many Requests",
+    "statistical_agency_integrity: federal_register [\"Statistical Policy Directive\"]: HTTP Error 403: Forbidden",
+    "statistical_agency_integrity: federal_register [\"Federal Statistical System\"]: HTTP Error 403: Forbidden",
+    "statistical_agency_integrity: federal_register [\"Bureau of Labor Statistics\"]: HTTP Error 403: Forbidden",
+    "statistical_agency_integrity: federal_register [\"Bureau of Economic Analysis\"]: HTTP Error 403: Forbidden",
+    "press_restrictions: HTTP Error 429: Too Many Requests",
+    "press_restrictions: federal_register [\"news distortion\"]: HTTP Error 403: Forbidden",
+    "press_restrictions: federal_register [\"broadcast license\" revocation]: HTTP Error 403: Forbidden",
+    "political_speech_surveillance: federal_register [\"social media\" vetting applicants]: HTTP Error 403: Forbidden",
+    "political_speech_surveillance: federal_register [\"ideological\" screening visa]: HTTP Error 403: Forbidden",
+    "public_funds_political_promotion: HTTP Error 429: Too Many Requests",
+    "military_domestic_political_use: federal_register [\"National Guard\"]: HTTP Error 403: Forbidden",
+    "military_domestic_political_use: federal_register [\"posse comitatus\"]: HTTP Error 403: Forbidden",
     "military_domestic_political_use: courtlistener: HTTP Error 401: Unauthorized",
+    "security_loyalty_tests: federal_register [\"suitability and fitness\"]: HTTP Error 403: Forbidden",
+    "security_loyalty_tests: federal_register [\"security clearance\" adjudication]: HTTP Error 403: Forbidden",
+    "state_election_preemption: federal_register [\"federal elections\"]: HTTP Error 403: Forbidden",
+    "state_election_preemption: federal_register [\"election integrity\"]: HTTP Error 403: Forbidden",
     "legislative_oversight_obstruction: courtlistener: HTTP Error 401: Unauthorized"
   ],
   "formula": "domain_severity = max(mean_signal_severity, max_signal_severity - 1); domain_points = domain_weight * (domain_severity / 4); total_score = max(sum(domain_points), active_trip_wire_floor)",
-  "generated_at": "2026-12-27T12:27:22.619928+00:00",
+  "generated_at": "2026-12-28T12:29:37.372848+00:00",
   "methodology_version": 2,
-  "previous_score": 12,
+  "previous_score": 10,
   "primary_sources": {
     "documents_confirmed": 0,
-    "documents_fetched": 7,
+    "documents_fetched": 0,
     "providers": [
       "federal_register",
       "courtlistener"
@@ -98,10 +139,10 @@
     "signals_queried": 22
   },
   "provisional": false,
-  "score": 10,
-  "score_raw": 9.87,
-  "score_raw_pre_trip_wire": 9.87,
-  "successful_queries": 25,
+  "score": 8,
+  "score_raw": 7.65,
+  "score_raw_pre_trip_wire": 7.65,
+  "successful_queries": 18,
   "top_signals": [
     {
       "confirmed_hits": 0,
@@ -128,7 +169,7 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 2.65,
+      "severity": 2.3,
       "severity_label": "Yellow",
       "unique_publishers": 0
     },
@@ -136,19 +177,9 @@
       "confirmed_hits": 0,
       "critical_hits": 0,
       "domain_id": "civil_liberties_information",
-      "evidence": [
-        {
-          "canonical_link": "https://www.journalismpakistan.com/inside-the-closure-of-al-jazeera-s-pakistan-bureau/",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMHRWZjhUbm8zNm5ienBrbWdKSVRZZFdhaW1LV3JmdW1BWWVHZk5lZDhLS1F1ajQ0dm52RzdYRVRfenpkam44QzhaZ196cjlXa0U2UVlNR1Vna0tkZXphUlhlUXBZS3ZkRndMZWg5NUZjQlI1TjAwYW5sWmVuVk5LeGhITFJ3RDJkUi02bW1fVQ?oc=5",
-          "published": "2026-12-26T11:37:33+00:00",
-          "publisher": "Journalism Pakistan",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Inside the closure of Al Jazeera's Pakistan bureau - Journalism Pakistan"
-        }
-      ],
-      "evidence_mode": "ai",
-      "hits": 1,
+      "evidence": [],
+      "evidence_mode": "keyword",
+      "hits": 0,
       "id": "press_restrictions",
       "name": "Press Restrictions or Retaliation",
       "override_note": null,
@@ -157,8 +188,8 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 0.95,
-      "severity_label": "Watch",
+      "severity": 0.6,
+      "severity_label": "Green",
       "unique_publishers": 0
     }
   ],
