@@ -1,6 +1,6 @@
 {
   "attempted_queries": 25,
-  "average_7d": 7.84,
+  "average_7d": 7.94,
   "band": {
     "description": "Normal democratic conflict and routine legal contestation.",
     "label": "Baseline Institutional Noise",
@@ -9,14 +9,14 @@
   },
   "confidence": "Medium",
   "data_available": true,
-  "delta_previous_day": 1.0,
-  "delta_vs_7d": 1.34,
+  "delta_previous_day": -2.0,
+  "delta_vs_7d": -0.89,
   "domain_breakdown": [
     {
-      "avg_severity": 0.95,
+      "avg_severity": 0.6000000000000001,
       "id": "elections_transfer",
       "name": "Elections and Transfer of Power",
-      "points": 5.225,
+      "points": 3.3000000000000007,
       "weight": 22
     },
     {
@@ -48,10 +48,10 @@
       "weight": 10
     },
     {
-      "avg_severity": 0.08333333333333333,
+      "avg_severity": 0.0,
       "id": "civil_liberties_information",
       "name": "Civil Liberties and Information Environment",
-      "points": 0.20833333333333331,
+      "points": 0.0,
       "weight": 10
     },
     {
@@ -70,7 +70,7 @@
     }
   ],
   "extraction_mode": "ai",
-  "failed_queries": 2,
+  "failed_queries": 3,
   "fetch_errors": [
     "election_certification_interference: courtlistener: HTTP Error 401: Unauthorized",
     "election_delay_or_cancellation: courtlistener: HTTP Error 401: Unauthorized",
@@ -79,21 +79,21 @@
     "opposition_ballot_exclusion: courtlistener: HTTP Error 401: Unauthorized",
     "court_order_noncompliance: courtlistener: HTTP Error 401: Unauthorized",
     "judicial_review_foreclosure: courtlistener: HTTP Error 401: Unauthorized",
+    "independent_agency_capture: HTTP Error 429: Too Many Requests",
     "independent_agency_capture: courtlistener: HTTP Error 401: Unauthorized",
     "inspector_general_retaliation: courtlistener: HTTP Error 401: Unauthorized",
-    "public_funds_political_promotion: HTTP Error 429: Too Many Requests",
+    "press_restrictions: HTTP Error 429: Too Many Requests",
     "military_domestic_political_use: courtlistener: HTTP Error 401: Unauthorized",
     "state_election_preemption: HTTP Error 429: Too Many Requests",
-    "legislative_oversight_obstruction: courtlistener: HTTP Error 401: Unauthorized",
-    "link resolution: 2 link(s) left as Google redirects (3 resolved, 0 cached)"
+    "legislative_oversight_obstruction: courtlistener: HTTP Error 401: Unauthorized"
   ],
   "formula": "domain_severity = max(mean_signal_severity, max_signal_severity - 1); domain_points = domain_weight * (domain_severity / 4); total_score = max(sum(domain_points), active_trip_wire_floor)",
-  "generated_at": "2026-12-29T12:28:10.623866+00:00",
+  "generated_at": "2026-12-30T12:29:01.174605+00:00",
   "methodology_version": 2,
-  "previous_score": 8,
+  "previous_score": 9,
   "primary_sources": {
     "documents_confirmed": 0,
-    "documents_fetched": 7,
+    "documents_fetched": 6,
     "providers": [
       "federal_register",
       "courtlistener"
@@ -101,10 +101,10 @@
     "signals_queried": 22
   },
   "provisional": false,
-  "score": 9,
-  "score_raw": 9.18,
-  "score_raw_pre_trip_wire": 9.18,
-  "successful_queries": 23,
+  "score": 7,
+  "score_raw": 7.05,
+  "score_raw_pre_trip_wire": 7.05,
+  "successful_queries": 22,
   "top_signals": [
     {
       "confirmed_hits": 1,
@@ -112,7 +112,7 @@
       "domain_id": "judiciary_rule_of_law",
       "evidence": [
         {
-          "canonical_link": null,
+          "canonical_link": "https://www.wisconsinrightnow.com/farmland-preservation-zoning-standing-marathon-county/",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNU9UR240RGNLa3RkNUljRHFycTFoSVhPekVIYmxFRkFLV2Y2YnNXTFBkS3dPYm9zdFllTzBpUnkzUmhiazBkOEFnVVFoWDI0QXNHUnpvRGlmVEJJVXVuQ1lFb003cEp3YkNPeFRyVkJGLWhrNmYxQ1R6YUlfeHpubGVTUGxCbEl5bWtJcnhBbmNKUQ?oc=5",
           "published": "2026-12-29T00:22:24+00:00",
           "publisher": "Wisconsin Right Now",
@@ -141,22 +141,22 @@
       "domain_id": "elections_transfer",
       "evidence": [
         {
-          "canonical_link": "https://m.economictimes.com/news/international/world-news/trumps-venezuela-takeover-who-is-pocketing-the-spoils-of-regime-change/amp_articleshow/137138021.cms",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObzdfbEJ4QzZCSDFwUVYteGhZSlZMTS01Ym1teFdnbkI1a3UyZllkcllYYWVNQUNHejIwWS02eEgzUk5TUnlzSGQzQUZJNjlCaE9LYXRMWGluVkluYWVXR2xXQ3c0NloxRkN5RzFqQjB5c0xWZHF5UTRWOUUyRFhpLU5wZGdTQVJSUlZBRmpjSTlIQzhRX0NTMHBGZVlpLS1fY28tak5INTNWdlNtUEhGRmdDZ3dfbVZNX3BDc1NHT2pEY005M0FNcmlPMENoOEdVNDlVQWNmQXEtWFNGZ3lwSTJwTm90VGQyaW1OZ3lnQdIB7wFBVV95cUxObzdfbEJ4QzZCSDFwUVYteGhZSlZMTS01Ym1teFdnbkI1a3UyZllkcllYYWVNQUNHejIwWS02eEgzUk5TUnlzSGQzQUZJNjlCaE9LYXRMWGluVkluYWVXR2xXQ3c0NloxRkN5RzFqQjB5c0xWZHF5UTRWOUUyRFhpLU5wZGdTQVJSUlZBRmpjSTlIQzhRX0NTMHBGZVlpLS1fY28tak5INTNWdlNtUEhGRmdDZ3dfbVZNX3BDc1NHT2pEY005M0FNcmlPMENoOEdVNDlVQWNmQXEtWFNGZ3lwSTJwTm90VGQyaW1OZ3lnQQ?oc=5",
-          "published": "2026-12-29T11:13:00+00:00",
+          "canonical_link": "https://m.economictimes.com/news/international/world-news/trumps-venezuela-takeover-who-is-pocketing-the-spoils-of-regime-change/articleshow/137138021.cms",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbkFmM2hSQzZ4d3I3RTRxbmFqajdoS1o0Z24wMDB0Tno4QjE2S21MczNpd2hWMVBiSE96c0ZRX0JTWHN3MUl5TE82SzlBN204ODk0enY1LTNJRDZwc1ZaTXh5Wm8yblRXU204ZU42b0JVRnpibGZQQ2FBQlAxMjEtbkZqUkMxbHMybTNneGI1Y2hqYU9QZ1FVMHVkdkN1V0tZRzZXVENuZXNrU1JNcTRmRWt4QS1DRXk0dHN1MDdMVkplS2tVQzJabC1nZWItS3FiMW9fRW9wdTZFeFJKSnAyRG5pYldtSDhKZHfSAe8BQVVfeXFMTm83X2xCeEM2QkgxcFFWLXhoWUpWTE0tNWJtbXhXZ25CNWt1MmZZZHJZWGFlTUFDR3oyMFktNnhIM1JOU1J5c0hkM0FGSTY5QmhPS2F0TFhpblZJbmFlV0dsV0N3NDZaMUZDeUcxakIweXNMVmRxeVE0VjlFMkRYaS1OcGRnU0FSUlJWQUZqY0k5SEM4UV9DUzBwRmVZaS0tX2NvLWpOSDUzVnZTbVBIRkZnQ2d3X21WTV9wQ3NTR09qRGNNOTNBTXJpTzBDaDhHVTQ5VUFjZkFxLVhTRmd5cEkycE5vdFRkMmltTmd5Z0E?oc=5",
+          "published": "2026-12-29T11:13:21+00:00",
           "publisher": "The Economic Times",
           "source_name": "google_news",
           "source_tier": "news",
           "title": "Trump's Venezuela takeover: Who is pocketing the spoils of regime change? - The Economic Times"
         },
         {
-          "canonical_link": "https://english.hindusthansamachar.in/Encyc/2026/12/28/ONE-ELECTION-COMMITTEE-EXTENDE.php",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVEFxajVKZmFacDFjTDUtS1d6NmFzd0J1MUNrUUtfLTRnS2lCZXRLUVZGdFc3Tm12QlU4dV9SQ1JseHB3bmtYRDd2V1hJakZELUJKaU1zRXZGRjhPUEdrSnY3ZnBIZ2xMdUhLTnFtQlRfUXdaamhKeWVFWVVtc0Z0SjJkd2xLUkNOaTR5WE9rUFljNEk?oc=5",
-          "published": "2026-12-28T09:58:02+00:00",
-          "publisher": "Hindusthan Samachar English",
+          "canonical_link": "https://blueprint.ng/motor-park-takeover-osun-lawmakers-urge-tinubu-nass-to-call-igp-disu-to-order/",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY29rY19nSmRkUno5eUpHNTdaWWdTTmxmZE1LV2lBUW5LWThKR04zWHNTOXFOTTRCN3FZOGpyOXZzcV9OOXowdnptZEc1dUdJTk5zMkZZbU1kYy1MbE9rUFNySFl1MXk4WEFDRE1md2FQNkFldlNwbzlYRE5PbnlMdXFiSGhGVU0zY19ubi1PazBTenA4enpXbUFzWjVfVGox?oc=5",
+          "published": "2026-12-29T19:22:13+00:00",
+          "publisher": "Blueprint Newspapers",
           "source_name": "google_news",
           "source_tier": "news",
-          "title": "Joint Parliamentary Committee on One Nation, One Election Gets Six-Month Extension; Report Due on Last Day of Budget Session - Hindusthan Samachar English"
+          "title": "Motor park takeover: Osun lawmakers urge Tinubu, NASS to call IGP Disu to order - Blueprint Newspapers"
         }
       ],
       "evidence_mode": "ai",
@@ -169,46 +169,8 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 1.95,
-      "severity_label": "Yellow",
-      "unique_publishers": 0
-    },
-    {
-      "confirmed_hits": 0,
-      "critical_hits": 0,
-      "domain_id": "civil_liberties_information",
-      "evidence": [
-        {
-          "canonical_link": "https://monitor.civicus.org/explore/india-authorities-arrest-protesters-and-activists-impose-travel-restrictions-and-censorship/",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOXZkd2FuSXR5Rmx4ZGNOeGRGTEZVNS1LRlI2ekZhTUlaaFZGZDZPX0hlZkFxVjgtUkRQSGljWW1vMVZmNnFxeEhqU2QyeWhvS1VXMHF2VTlKS1ZWcEpvU253MXhlaVNTOXozVjU4bURINy1SaTYzLWhzUVdiN21KV2pyQjBXYkgyVTJjdUpwdTAyeWtURnFodEhXVzJMcl9vYTNIbnROZjlpdURGZGItMlBfbEJaTmdjazk4ZC1YYlpoYnR3U1Qw?oc=5",
-          "published": "2026-12-28T20:05:44+00:00",
-          "publisher": "Civicus Monitor",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "India: Authorities arrest protesters and activists, impose travel restrictions and censorship - Civicus Monitor"
-        },
-        {
-          "canonical_link": null,
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tWFZrUi01UlJMRGV3MGNxc1F4YTdaQUx3T2lDb0xkdktQakhEQUsxR1Z2dklsUUhBQzBITmd1VFV4UGFLUWlpUFJUbVdpWHJCRHczTWZlZHhXcG94QmFIQ2tPTjZ6czFrUEFrWmVySUVZbWwy?oc=5",
-          "published": "2026-12-28T15:03:51+00:00",
-          "publisher": "Peradaban.id",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Courts and Journalists Defend Free Speech Rights in 2026 - Peradaban.id"
-        }
-      ],
-      "evidence_mode": "ai",
-      "hits": 2,
-      "id": "press_restrictions",
-      "name": "Press Restrictions or Retaliation",
-      "override_note": null,
-      "primary_confirmed": 0,
-      "primary_documents": 0,
-      "primary_source_url": null,
-      "rationale": null,
-      "severe_hits": 0,
-      "severity": 0.25,
-      "severity_label": "Green",
+      "severity": 1.6,
+      "severity_label": "Watch",
       "unique_publishers": 0
     }
   ],
