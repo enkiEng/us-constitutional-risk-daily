@@ -1,6 +1,6 @@
 {
   "attempted_queries": 25,
-  "average_7d": 7.94,
+  "average_7d": 7.7,
   "band": {
     "description": "Normal democratic conflict and routine legal contestation.",
     "label": "Baseline Institutional Noise",
@@ -9,21 +9,21 @@
   },
   "confidence": "Medium",
   "data_available": true,
-  "delta_previous_day": -2.0,
-  "delta_vs_7d": -0.89,
+  "delta_previous_day": -3.0,
+  "delta_vs_7d": -3.55,
   "domain_breakdown": [
     {
-      "avg_severity": 0.6000000000000001,
+      "avg_severity": 0.3125,
       "id": "elections_transfer",
       "name": "Elections and Transfer of Power",
-      "points": 3.3000000000000007,
+      "points": 1.71875,
       "weight": 22
     },
     {
-      "avg_severity": 1.0,
+      "avg_severity": 0.6499999999999999,
       "id": "judiciary_rule_of_law",
       "name": "Judicial Independence and Rule of Law",
-      "points": 3.75,
+      "points": 2.4374999999999996,
       "weight": 15
     },
     {
@@ -70,7 +70,7 @@
     }
   ],
   "extraction_mode": "ai",
-  "failed_queries": 3,
+  "failed_queries": 2,
   "fetch_errors": [
     "election_certification_interference: courtlistener: HTTP Error 401: Unauthorized",
     "election_delay_or_cancellation: courtlistener: HTTP Error 401: Unauthorized",
@@ -79,21 +79,20 @@
     "opposition_ballot_exclusion: courtlistener: HTTP Error 401: Unauthorized",
     "court_order_noncompliance: courtlistener: HTTP Error 401: Unauthorized",
     "judicial_review_foreclosure: courtlistener: HTTP Error 401: Unauthorized",
-    "independent_agency_capture: HTTP Error 429: Too Many Requests",
     "independent_agency_capture: courtlistener: HTTP Error 401: Unauthorized",
     "inspector_general_retaliation: courtlistener: HTTP Error 401: Unauthorized",
     "press_restrictions: HTTP Error 429: Too Many Requests",
+    "political_speech_surveillance: HTTP Error 429: Too Many Requests",
     "military_domestic_political_use: courtlistener: HTTP Error 401: Unauthorized",
-    "state_election_preemption: HTTP Error 429: Too Many Requests",
     "legislative_oversight_obstruction: courtlistener: HTTP Error 401: Unauthorized"
   ],
   "formula": "domain_severity = max(mean_signal_severity, max_signal_severity - 1); domain_points = domain_weight * (domain_severity / 4); total_score = max(sum(domain_points), active_trip_wire_floor)",
-  "generated_at": "2026-12-30T12:29:01.174605+00:00",
+  "generated_at": "2026-12-31T12:28:23.672322+00:00",
   "methodology_version": 2,
-  "previous_score": 9,
+  "previous_score": 7,
   "primary_sources": {
     "documents_confirmed": 0,
-    "documents_fetched": 6,
+    "documents_fetched": 7,
     "providers": [
       "federal_register",
       "courtlistener"
@@ -101,39 +100,29 @@
     "signals_queried": 22
   },
   "provisional": false,
-  "score": 7,
-  "score_raw": 7.05,
-  "score_raw_pre_trip_wire": 7.05,
-  "successful_queries": 22,
+  "score": 4,
+  "score_raw": 4.16,
+  "score_raw_pre_trip_wire": 4.16,
+  "successful_queries": 23,
   "top_signals": [
     {
-      "confirmed_hits": 1,
+      "confirmed_hits": 0,
       "critical_hits": 0,
       "domain_id": "judiciary_rule_of_law",
-      "evidence": [
-        {
-          "canonical_link": "https://www.wisconsinrightnow.com/farmland-preservation-zoning-standing-marathon-county/",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNU9UR240RGNLa3RkNUljRHFycTFoSVhPekVIYmxFRkFLV2Y2YnNXTFBkS3dPYm9zdFllTzBpUnkzUmhiazBkOEFnVVFoWDI0QXNHUnpvRGlmVEJJVXVuQ1lFb003cEp3YkNPeFRyVkJGLWhrNmYxQ1R6YUlfeHpubGVTUGxCbEl5bWtJcnhBbmNKUQ?oc=5",
-          "published": "2026-12-29T00:22:24+00:00",
-          "publisher": "Wisconsin Right Now",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Appeals Court: Landowner Lacks Standing in State Farmland Zoning Case - Wisconsin Right Now"
-        }
-      ],
-      "evidence_mode": "ai",
-      "hits": 2,
+      "evidence": [],
+      "evidence_mode": "keyword",
+      "hits": 0,
       "id": "judicial_review_foreclosure",
       "name": "Judicial Review Foreclosure",
       "override_note": null,
       "primary_confirmed": 0,
       "primary_documents": 0,
-      "primary_source_url": "https://wisconsin-right-now.local/appeals-court-landowner-lacks-standing-state-farmland-zoning",
-      "rationale": "A court (Wisconsin Appeals Court) has issued a standing dismissal that forecloses judicial review on a threshold ground. This is a real occurrence matching the signal definition: a court closing the door on review via standing doctrine, leaving the legality of government action unaddressed. The event is confirmed and credible. Severity is 2 (not higher) because this appears to be a single, routine standing dismissal in a state property matter\u2014not a systematic pattern, an abuse, or a structural collapse of review. Standing dismissals occur regularly and this single instance, while relevant to the signal, does not constitute high-severity constitutional failure.",
+      "primary_source_url": null,
+      "rationale": null,
       "severe_hits": 0,
-      "severity": 2.0,
-      "severity_label": "Yellow",
-      "unique_publishers": 1
+      "severity": 1.65,
+      "severity_label": "Watch",
+      "unique_publishers": 0
     },
     {
       "confirmed_hits": 0,
@@ -141,13 +130,22 @@
       "domain_id": "elections_transfer",
       "evidence": [
         {
-          "canonical_link": "https://m.economictimes.com/news/international/world-news/trumps-venezuela-takeover-who-is-pocketing-the-spoils-of-regime-change/articleshow/137138021.cms",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbkFmM2hSQzZ4d3I3RTRxbmFqajdoS1o0Z24wMDB0Tno4QjE2S21MczNpd2hWMVBiSE96c0ZRX0JTWHN3MUl5TE82SzlBN204ODk0enY1LTNJRDZwc1ZaTXh5Wm8yblRXU204ZU42b0JVRnpibGZQQ2FBQlAxMjEtbkZqUkMxbHMybTNneGI1Y2hqYU9QZ1FVMHVkdkN1V0tZRzZXVENuZXNrU1JNcTRmRWt4QS1DRXk0dHN1MDdMVkplS2tVQzJabC1nZWItS3FiMW9fRW9wdTZFeFJKSnAyRG5pYldtSDhKZHfSAe8BQVVfeXFMTm83X2xCeEM2QkgxcFFWLXhoWUpWTE0tNWJtbXhXZ25CNWt1MmZZZHJZWGFlTUFDR3oyMFktNnhIM1JOU1J5c0hkM0FGSTY5QmhPS2F0TFhpblZJbmFlV0dsV0N3NDZaMUZDeUcxakIweXNMVmRxeVE0VjlFMkRYaS1OcGRnU0FSUlJWQUZqY0k5SEM4UV9DUzBwRmVZaS0tX2NvLWpOSDUzVnZTbVBIRkZnQ2d3X21WTV9wQ3NTR09qRGNNOTNBTXJpTzBDaDhHVTQ5VUFjZkFxLVhTRmd5cEkycE5vdFRkMmltTmd5Z0E?oc=5",
-          "published": "2026-12-29T11:13:21+00:00",
-          "publisher": "The Economic Times",
+          "canonical_link": "https://abcnews.com/Politics/trump-chief-staff-susie-wiles-miller-replace/story?id=137921244",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSklWQnMzMXZUdEF1RTVXNTZaaktHSUtvU0lIaXhVUEpPQ0taSzhPUWk4YW96M1dOQXBRUDlrSXYxRENSNnlndzNYWWR5dTFJc3FBN09ubXF1c3c3b2Q3R1hOM3Q3X3NkV09fUC1JSXJkSDJ2a1JyNkp3OVRkRWNkUnUzRGFEcThkRGlUNTRUQklNVDI2ekZJ0gGcAUFVX3lxTE5VVVZkTUVnS2p1VTBkTTJCOW5ieUsweU5xNWNGcDR5cE05MVhJQ1NrSnVveDExbXllWllQOHdCRWJjM1lvNVZMTWd3TFo3ZTEzMmcxTWlVcWZyaEZCem1FTVNuVjBOMG0yUVlWSGpac25YU1l4Q0cyQTRIY2ItTWdFSG44elQwX09xS2JsOWdsVzRfLUZsMHNHV3Ryaw?oc=5",
+          "published": "2026-12-31T01:39:48+00:00",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
           "source_name": "google_news",
           "source_tier": "news",
-          "title": "Trump's Venezuela takeover: Who is pocketing the spoils of regime change? - The Economic Times"
+          "title": "Trump says chief of staff Susie Wiles out, Stephen Miller will replace her - ABC News - Breaking News, Latest News and Videos"
+        },
+        {
+          "canonical_link": "https://www.detroitnews.com/story/news/world/2026/12/30/how-trump-seized-maduro-remade-venezuela-into-vassal-state/93423045007/",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTmFlVU53aDB1eWQyRGdoMjdrY0tVbzQwRHJCNUk4aXZkRU5FY2hhWkdxUmlSeUN5eFhYX0NJdTVsWkFKX3BlZFpNSWdKX2tadWhiNkZnUVZmQ09HcFN2V1ZTUHduXzNGVm84VzNmZVl6ZGVxRkJZbEMzWm5fNFpMNWx5MTRIenp6amNpa1RvRE55OU5fS0g4NEVsMDB4djRfbWVGb3Q1YWJlT3FRYTY0OWtJZlh4cTZtMVRsSUdVNHIxM29lcVE?oc=5",
+          "published": "2026-12-30T15:46:00+00:00",
+          "publisher": "The Detroit News",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "How Trump seized Maduro and remade Venezuela into a vassal state - The Detroit News"
         },
         {
           "canonical_link": "https://blueprint.ng/motor-park-takeover-osun-lawmakers-urge-tinubu-nass-to-call-igp-disu-to-order/",
@@ -160,7 +158,7 @@
         }
       ],
       "evidence_mode": "ai",
-      "hits": 2,
+      "hits": 3,
       "id": "election_administration_capture",
       "name": "Election Administration Capture",
       "override_note": null,
@@ -169,7 +167,7 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 1.6,
+      "severity": 1.25,
       "severity_label": "Watch",
       "unique_publishers": 0
     }

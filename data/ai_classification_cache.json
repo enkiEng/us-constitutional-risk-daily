@@ -262,6 +262,16 @@
       "rationale": "This is an op-ed or opinion article arguing about what political interference COULD break, not evidence that a civil service purge or Schedule F reclassification has actually occurred. The framing ('could break') is explicitly hypothetical and predictive, not descriptive of an accomplished action. No verifiable event of at-will reclassification or politicization of career bureaucracy is reported here.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxObWRhTHpnRVpkcXp5eERWSjY1SVQtQjlkZHBKVEhuZmxrYXBWS0VjS0Z2aXR5S2E0ZU8wdnBfSTN1QlpFX3dRUFRSQVFSS2VWb1lMVGZqbWRxM0xTSHhiMi1oVG41aWNTSFhLRHJReHFXd3c1aXNYUkI0Y1NFNEtxc3pndFFnSmpjeDJkdlBnZWQtV3FwTjJGTVFFY1oyUGp2RTVJRWtycjNvZGJh?oc=5": {
+      "actor": "Federal government",
+      "confidence": 0.85,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This item is a headline with no substantive content provided. Without the body of the article, it is impossible to assess whether it describes a real occurrence, a proposal, opinion/analysis, or historical retrospective. The headline alone is too vague ('sweeping reforms') to constitute evidence of a specific constitutional-stress event. The item appears to be clickthrough or summary text only. Cannot confirm event_occurred without details.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5": {
       "actor": "Trump administration",
       "confidence": 0.95,
@@ -520,6 +530,16 @@
       "matches_signal": false,
       "primary_source_url": "https://www.federalregister.gov/documents/2026/12/22/2026-25986/updates-to-regulatory-thresholds",
       "rationale": "This is a proposed rule updating monetary thresholds in Federal Reserve regulations for inflation adjustment. It is explicitly a request for comment on a proposed rule, not an accomplished action. The document does not involve reclassification of civil service employees, politicization of career bureaucracy, or Schedule F-type at-will conversion of career positions. This is routine regulatory administration unrelated to the civil service purge signal. The item is a proposal requiring further administrative steps (comment period, final rule), not an operative change to civil service classification or employment status.",
+      "severity": 0
+    },
+    "https://www.federalregister.gov/documents/2026/12/30/2026-26568/form-990-fiscal-sponsorship-reporting": {
+      "actor": "Internal Revenue Service / Treasury Department",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26568/form-990-fiscal-sponsorship-reporting",
+      "rationale": "This is a proposed rule regarding tax-reporting requirements for fiscal sponsors (charities). It concerns information-reporting obligations and has no bearing on civil service employment status, at-will reclassification of career bureaucrats, or politicization of the career civil service. It is unrelated to Schedule F or at-will employment frameworks. Severity 0.",
       "severity": 0
     }
   },
@@ -3696,6 +3716,16 @@
       "rationale": "Democrats missing a vote on a Cabinet secretary impeachment is ordinary parliamentary absence, not evidence of election administration capture. Absent legislators do not demonstrate partisan control of election administration or movement of election processes from neutral to partisan hands. This is routine congressional procedure, not a constitutional stress event related to election administration.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTmFlVU53aDB1eWQyRGdoMjdrY0tVbzQwRHJCNUk4aXZkRU5FY2hhWkdxUmlSeUN5eFhYX0NJdTVsWkFKX3BlZFpNSWdKX2tadWhiNkZnUVZmQ09HcFN2V1ZTUHduXzNGVm84VzNmZVl6ZGVxRkJZbEMzWm5fNFpMNWx5MTRIenp6amNpa1RvRE55OU5fS0g4NEVsMDB4djRfbWVGb3Q1YWJlT3FRYTY0OWtJZlh4cTZtMVRsSUdVNHIxM29lcVE?oc=5": {
+      "actor": "Trump (alleged)",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "https://www.detroitnews.com",
+      "rationale": "This item describes alleged foreign policy action in Venezuela, not U.S. election administration. The signal concerns partisan capture of U.S. election processes. This story, even if factual, concerns U.S. involvement in another country's governance and does not evidence any change to U.S. election administration capture. Additionally, the item is from December 2026 (a future date as of the analysis context), suggesting it may be speculative or the date is an error. Regardless, it is non-U.S. domestic and outside the scope of the signal.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbF84WFJQUHdLSU9fNFJrR2FoN2NBYUdDOGZQNDYxNnhIMGlBTUZlSGxpeGVaRlNRVWo4RlBpN3M3TGkzakFpZVdSeVFOak1HM1V3bXNQU0JpdUxoVDFpYnFiZDU2QlBTa0tDeENNZ0RKQ3hzaUJna2dremlLOFNhQm1MTUoyUXVvMkVpbDJMSmppTXRtdnVRNmQ3UW1kbmJGSDVnWnJ2b202TTEyVUU0NnU1Rng5QV9TUnBMX1FhVEhwU1Y0UXc?oc=5": {
       "actor": "North Carolina State Senate",
       "confidence": 0.78,
@@ -5112,6 +5142,16 @@
       "matches_signal": false,
       "primary_source_url": "https://www.americanbanker.com/",
       "rationale": "This item describes a personnel move (a former FTC commissioner joining NYU). It does not describe any action that weakens legal safeguards for independent regulatory decision-making, nor does it describe any actual event affecting the FTC's independence, authority, or structure. A former official's career change is not evidence of agency capture or erosion of independence safeguards. The reference to a 'Supreme Court battle' is context about the individual but does not indicate that independent regulatory safeguards have been dismantled.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ3l2ZnhUUXVySkdWSnJ1dGlxME0tQmNUM0VxUWVIVGUzd21fSElwZ1ZOQmRvRnZ2dFN1X1NZeTUzak1QWkROUTZvYXRSSVRrVk5nUnFMaUJnQVAtVmRXaFpOcW53REgtQWZyRzZEbTFmSWFsWmJ3aGNKcTRFQi1aSGpYWEV4c2FzcGpENjJXZ3JfdjFWT2dSRw?oc=5": {
+      "actor": "Supreme Court justices",
+      "confidence": 0.95,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This is a news analysis piece about competing judicial philosophies regarding presidential power, as indicated by the SCOTUSblog source and title framing. It describes differing interpretations or visions between justices, which is commentary on jurisprudential approaches rather than evidence of an action that weakened legal safeguards for independent regulatory decision-making. The item does not describe any official action, rule change, removal of authority, or structural dismantling of agency independence. It is analysis of judicial viewpoints, not documentation of an accomplished event that altered regulatory safeguards.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRG52MU5zLWtZQ2N1MnFmelp2SG94d3R5MHJOUG9OME5IRllQOWVhNlFjUkQ0NGZyM2VLNGJzYkR4VGdKOEdYWC16TG1TakQxdlo0RVZacW95bTRibEFZZnVPMmkwSzczSTl3d2ktUmYyd1dVRVdqanFfLUZSaWpFcmZMdkdLWTZmVlEyNF9PUDFNS1pxbTRUYQ?oc=5": {
@@ -6996,6 +7036,16 @@
       "matches_signal": false,
       "primary_source_url": "",
       "rationale": "Item is from a South Korean news outlet (\ud5e4\ub7f4\ub4dc\uacbd\uc81c / Herald Economy) reporting on South Korean Democratic Party judicial reform. This is not a US domestic event and therefore does not constitute evidence of judge intimidation in the United States. The signal is defined for US constitutional risk.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wX2hOZi1BQnRmN1B5Z0NmWmtmWlNmNHg5VUJGTHZVZVZLVmF5VDlrU3lNdUVsR0llY3hiZVI5VUwxZVNyRnpiZGFudXhLSUNCVWw1Q3BB?oc=5": {
+      "actor": "N/A",
+      "confidence": 0.99,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This item concerns South Korean politics (Cho Hee-dae impeachment and President Lee), not U.S. constitutional events. The signal monitors judge intimidation campaigns in the United States. Non-U.S. events are out of scope regardless of content.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IN1dHZGFCblQzNDVZTXl2SDROemxIMUhNREE5NXNyTUg4QlJzVWdXaFMyX01aVXV2eng5OHNJQzF2Nk9kWC1LMzR5WTJqcEU2UGFGY0FB?oc=5": {
@@ -10234,6 +10284,16 @@
       "rationale": "This is speculative legal analysis discussing potential future Supreme Court cases. It is a prospective discussion of what 'might come back' to SCOTUS, not a record of an actual executive bypass, legislative circumvention, or structural change to governance. The item is analysis/opinion about hypothetical future litigation, not evidence that an executive action has shifted major governance from statute to unilateral power. No actual event has occurred.",
       "severity": 0
     },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUZqdU1GRlFlbFg4SEFoampzZFJ0cVUzVDhDWWJqejZiRjlRRWRPODE2YjRoRmVQYnZnMmYzZFpWdmJnQzlfWi04ZkV1MkRxN2xGSWtCcm5Sb2xRelNPU0RPaGZTM2hORzNoblQyU0xlclJpc2RmRGFDSEFDbnY3RzRIempZTEQ5M3c2YjBJOWhtZFdrLXc?oc=5": {
+      "actor": "unknown",
+      "confidence": 0.95,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This is a press summary headline about accusations and a judge's ruling, without substantive reporting detail. It does not describe a specific executive action that bypassed legislation, nor does it establish that any statutory authority was transferred to unilateral executive action. Accusations of constitutional violation are routine political commentary and do not constitute evidence of the signal (legislative bypass by executive) unless accompanied by a specific, verifiable account of an action taken unilaterally that circumvented statutory process. The headline alone is insufficient to confirm event occurrence.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY2kxZWVMWVVoTlpFR0Z3dXdMWDA3QThYTmxtd3lWVHVEQnJnZUZJZHhqTDZwRUlQMXpWczRMMGc2UW9GOGJiTlJ6UDVkM01wa1BuOS1PM1hVSG9aVFQ3WWw3dGZDRmNxeGt0RHlTcWpvUWhWMjBhclN2UHpvaGxvVWMxTHdxWE5SN0RLQlc1cmpnaDhjTkE?oc=5": {
       "actor": "",
       "confidence": 0.95,
@@ -10902,6 +10962,16 @@
       "matches_signal": false,
       "primary_source_url": "https://www.pbs.org",
       "rationale": "This item reports a legal appeal to the Supreme Court regarding mail voting restrictions. An appeal is a routine litigation action within the normal judicial process, not a bypass of legislative authority or a shift of governance action from statute to executive action. The article describes a request to the Court\u2014a proposed action pending judicial decision\u2014not an accomplished executive action taken unilaterally outside statutory channels. No verifiable legislative bypass or shift to unilateral executive action has occurred. This does not match the signal's meaning.",
+      "severity": 0
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUHVYT0JnZGVuWlQtNVhtS3BxaElQalhPdUpOdWM4b0pnaDFBMHYyQjhvd05xVG1zMl9XS3BoVU1vQ2ZnQzE3Q1lvZXV3U1Ezd3BUc0RGVzBsMm1XSmdodHRXb2RqWmdnNTNMc1RiSDdXYnBCZ3o0bW51NVhyVzNCaDdyWWxOZ0o1dG01SW40Yl9NWnF2Zk5RN0xCQ3FzRDBkU0NsbThtREk3UkdXcGhaMk1IVHp5REFOSmdXeQ?oc=5": {
+      "actor": "unknown",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": false,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This item concerns analysis by an Egyptian news outlet of implications of U.S. midterm elections for American military policy in the Middle East. It is not a U.S. domestic constitutional event, and it does not report on executive action bypassing legislation. It is policy analysis related to foreign affairs, not evidence of legislative bypass by executive action within the U.S. constitutional system.",
       "severity": 0
     },
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOXdkX2hvMlBTTmRRRGlTbndZSTFnWnZyYkJ5STRjNFBOUkdwQ3VDUjRuTUQySzhQMkp2UXh0MW5VS3E4WHVXeEhQQ2JnRnUxV0pIVTM3T1J6Y0o3Y1JWamZ4YXMwNEtjazNiU3pERzRaWC1XNXZBZk56UU1KSUFNMWtZS0hrUjNUSW5ILW9kdWVQa3BqYkNPSl9tQk90SEtWcDdXRjZXdkdUT1IzS2ViaTgwTmE5MnlCclh1T0pB?oc=5": {
@@ -20248,6 +20318,16 @@
       "rationale": "Report of Senate Democrats pressing Commerce over a data integrity policy change. This is press coverage of legislative inquiry into an alleged policy change, not confirmation of an actual interference event or structural damage to statistical agency independence. The report identifies concern but does not establish that a specific, verified action has altered agency operation or data collection integrity. Weak signal based on allegation and inquiry.",
       "severity": 1
     },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMER2THR0UVVLcW03cFRpcE5vMS1BR0tzenVTZGZxa3ozeGlzazczN3RHY0dZN1V2WldmOW0yZ24taHNORnZCdkVYOFN1TTVLVkM3SUJMVExtTmpGMGV1MUt1ZUJHeFlPLXFMVlNneTlMM1JwYnRBYWhncEV6TGQ3d0NtdUduY2k2c2FfbHAwUHZnNk1Yal91QWpyNHdyYWtNWEpfZg?oc=5": {
+      "actor": "unknown",
+      "confidence": 0.98,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "",
+      "rationale": "This is an opinion/analysis piece from Advisor Perspectives about potential future tests of US economic data integrity. It does not describe a verifiable event that has occurred, only hypothetical concerns or projections about what may happen. No specific action by any statistical agency, leadership removal, data withholding, or methodology change is documented as having actually taken place.",
+      "severity": 0
+    },
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTjF2RjJ5d0RxdVBSbnlIUXRDZ2xqcmlKY0E0WGVLWjhleEp5eG9KNXdTX0o2RXpFQWljTEVOVGdsZ1NJVGRtOU1feWZZME42ZEhJOUp1QjBQTnNralZoSEs5UjVKbFRnR3U5VTZDUG9HZlFfcHVNbS1xUUE4cUlIcmw5VmJCRHZuTmZJTVZ6UkN0Szh4eFFEdnZITHRvNzA5WGpnblRDMmREakE?oc=5": {
       "actor": "Senators",
       "confidence": 0.96,
@@ -22296,6 +22376,46 @@
       "matches_signal": false,
       "primary_source_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26468/joint-employer-status-under-the-fair-labor-standards-act-family-and-medical-leave-act-and-migrant",
       "rationale": "This is a standard rulemaking on labor law definitions (joint employer status). It is a routine regulatory action by DOL within its delegated authority. The rule codifies legal standards; it does not involve political interference with statistical agencies (BLS, BEA, Census), removal of career leadership, unauthorized methodology changes to data collection, or suspension of data releases. Not responsive to the Statistical Agency Integrity signal.",
+      "severity": 0
+    },
+    "https://www.federalregister.gov/documents/2026/12/31/2026-26628/agency-information-collection-activities-extension-of-collection-comment-request-safety-standard-for": {
+      "actor": "CPSC",
+      "confidence": 0.99,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26628/agency-information-collection-activities-extension-of-collection-comment-request-safety-standard-for",
+      "rationale": "This is a routine Paperwork Reduction Act notice requesting public comment on extension of an existing OMB-approved information collection. It is standard administrative procedure unrelated to the signal (statistical agency integrity regarding BLS, BEA, Census Bureau economic data).",
+      "severity": 0
+    },
+    "https://www.federalregister.gov/documents/2026/12/31/2026-26630/agency-information-collection-activities-extension-of-collection-comment-request-standard-for": {
+      "actor": "CPSC",
+      "confidence": 0.99,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26630/agency-information-collection-activities-extension-of-collection-comment-request-standard-for",
+      "rationale": "This is a routine Paperwork Reduction Act notice requesting public comment on extension of an existing OMB-approved information collection. It is standard administrative procedure with no connection to the statistical agencies that produce official economic data (BLS, BEA, Census Bureau).",
+      "severity": 0
+    },
+    "https://www.federalregister.gov/documents/2026/12/31/2026-26631/agency-information-collection-activities-extension-of-collection-comment-request-procedures-for-the": {
+      "actor": "CPSC",
+      "confidence": 0.99,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26631/agency-information-collection-activities-extension-of-collection-comment-request-procedures-for-the",
+      "rationale": "This is a routine Paperwork Reduction Act notice requesting public comment on extension of an existing OMB-approved information collection. It is standard administrative procedure with no connection to statistical agency integrity or political interference with BLS, BEA, or Census Bureau data.",
+      "severity": 0
+    },
+    "https://www.federalregister.gov/documents/2026/12/31/2026-26632/agency-information-collection-activities-extension-of-collection-comment-request-safety-standard-for": {
+      "actor": "CPSC",
+      "confidence": 0.99,
+      "event_occurred": false,
+      "is_us_domestic": true,
+      "matches_signal": false,
+      "primary_source_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26632/agency-information-collection-activities-extension-of-collection-comment-request-safety-standard-for",
+      "rationale": "This is a routine Paperwork Reduction Act notice requesting public comment on extension of an existing OMB-approved information collection. It is a standard procedural notice, not evidence of political interference, removal of leadership, methodology changes, or withheld data releases. The CPSC is performing its normal administrative function.",
       "severity": 0
     }
   }
