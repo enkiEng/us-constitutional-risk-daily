@@ -1,6 +1,6 @@
 {
   "attempted_queries": 25,
-  "average_7d": 8.37,
+  "average_7d": 8.2,
   "band": {
     "description": "Normal democratic conflict and routine legal contestation.",
     "label": "Baseline Institutional Noise",
@@ -9,21 +9,21 @@
   },
   "confidence": "Medium",
   "data_available": true,
-  "delta_previous_day": 4.0,
-  "delta_vs_7d": -0.16,
+  "delta_previous_day": 3.0,
+  "delta_vs_7d": 3.07,
   "domain_breakdown": [
     {
-      "avg_severity": 0.225,
+      "avg_severity": 1.0,
       "id": "elections_transfer",
       "name": "Elections and Transfer of Power",
-      "points": 1.2375,
+      "points": 5.5,
       "weight": 22
     },
     {
-      "avg_severity": 0.325,
+      "avg_severity": 0.2375,
       "id": "judiciary_rule_of_law",
       "name": "Judicial Independence and Rule of Law",
-      "points": 1.21875,
+      "points": 0.890625,
       "weight": 15
     },
     {
@@ -48,10 +48,10 @@
       "weight": 10
     },
     {
-      "avg_severity": 1.0,
+      "avg_severity": 0.6499999999999999,
       "id": "civil_liberties_information",
       "name": "Civil Liberties and Information Environment",
-      "points": 2.5,
+      "points": 1.6249999999999998,
       "weight": 10
     },
     {
@@ -70,7 +70,7 @@
     }
   ],
   "extraction_mode": "ai",
-  "failed_queries": 1,
+  "failed_queries": 0,
   "fetch_errors": [
     "election_certification_interference: courtlistener: HTTP Error 401: Unauthorized",
     "election_delay_or_cancellation: courtlistener: HTTP Error 401: Unauthorized",
@@ -82,13 +82,12 @@
     "independent_agency_capture: courtlistener: HTTP Error 401: Unauthorized",
     "inspector_general_retaliation: courtlistener: HTTP Error 401: Unauthorized",
     "military_domestic_political_use: courtlistener: HTTP Error 401: Unauthorized",
-    "security_loyalty_tests: HTTP Error 429: Too Many Requests",
     "legislative_oversight_obstruction: courtlistener: HTTP Error 401: Unauthorized"
   ],
   "formula": "domain_severity = max(mean_signal_severity, max_signal_severity - 1); domain_points = domain_weight * (domain_severity / 4); total_score = max(sum(domain_points), active_trip_wire_floor)",
-  "generated_at": "2027-01-01T12:28:17.592567+00:00",
+  "generated_at": "2027-01-02T18:33:09.836616+00:00",
   "methodology_version": 2,
-  "previous_score": 4,
+  "previous_score": 8,
   "primary_sources": {
     "documents_confirmed": 0,
     "documents_fetched": 7,
@@ -99,24 +98,53 @@
     "signals_queried": 22
   },
   "provisional": false,
-  "score": 8,
-  "score_raw": 8.21,
-  "score_raw_pre_trip_wire": 8.21,
-  "successful_queries": 24,
+  "score": 11,
+  "score_raw": 11.27,
+  "score_raw_pre_trip_wire": 11.27,
+  "successful_queries": 25,
   "top_signals": [
+    {
+      "confirmed_hits": 1,
+      "critical_hits": 0,
+      "domain_id": "elections_transfer",
+      "evidence": [
+        {
+          "canonical_link": "https://abcnews.com/US/government-expected-unseal-affidavit-filed-support-fulton-county/story?id=129998821",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFNyVlNGblFCd3ZfSEo5RGl2Z1htZGh0eGhxRkJBeGFGU2JKUG5haW5VYlM5RDBXTEV0Y2R0WVdzQTh3MU5lcFgyXzJ4aXJjcm1xcjE2Vzh0T3NzWVl6ck96eDF2MW1lREd1TFZ5Rl9MT2JVcFdyelFwOUJhbGMwWWg3VGZzSi1OYlRrQXUzaVk1YUJWelJjXzJfVmV1dFExRm1hYzNteDFwZ9IBrwFBVV95cUxNU0ljTjFlZmY5cExkci1ETmZKU2d5bm5lZ2NFVTBNUjM2RmdGVHhlNi1EMDFQYzl2Y2FtbXpGY3JDSlZmejZYWGpfenBlaHdQSFJqNENPNWhCWFVJTk0wUW15V3FwTjlFLWpUR3BacEF6U2theFBDdHUwNDZac0NzN3JyR1pEcG9pWU5WTVh6MmxDVHpzT2JJQ0FLNlR3Q25nWjhYcHdKT05mSk5xaDEw?oc=5",
+          "published": "2027-01-02T10:03:31+00:00",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "source_name": "google_news",
+          "source_tier": "news",
+          "title": "Trump director of election security sparked Georgia office raid, affidavit says - ABC News - Breaking News, Latest News and Videos"
+        }
+      ],
+      "evidence_mode": "ai",
+      "hits": 6,
+      "id": "election_administration_capture",
+      "name": "Election Administration Capture",
+      "override_note": null,
+      "primary_confirmed": 0,
+      "primary_documents": 0,
+      "primary_source_url": "https://abcnews.go.com",
+      "rationale": "This reports an allegation (via affidavit) that a Trump-appointed director of election security sparked a Georgia office raid. This represents a real action that has occurred\u2014a raid of an election office\u2014allegedly directed by a Trump administration official. While the severity is not extreme (no election was cancelled or overturned), this constitutes a credible signal of election administration being subject to partisan pressure from the executive. The involvement of a Trump administration official in directing action against a state election office suggests potential partisan capture or interference.",
+      "severe_hits": 0,
+      "severity": 2.0,
+      "severity_label": "Yellow",
+      "unique_publishers": 1
+    },
     {
       "confirmed_hits": 1,
       "critical_hits": 0,
       "domain_id": "executive_constraints",
       "evidence": [
         {
-          "canonical_link": "https://abcnews.com/US/usps-makes-new-rules-mail-ballots/story?id=135879673",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLUpWVmxZNkVNNGxlamhNRjkteVhjUVJNMXhDQ3Vyc3V3UkdTVEcyeUM0ZnEzTUlJQXRYMUZsNkZ5LTN5Q0VzWDFrVmVFSVlpOFBSaEpwa19qd0Q4SExzankxMEpIQjMxT2k5R0Z3emE0cDFCNng3V3lwVjBQUDg1NNIBhgFBVV95cUxOWGtmd1BpZ1U2QlJOeTZIcXhKMTVTOVFEZDJKcDJPS1NzX2NsOG1RT2w2TkpUMDkwTWY1QzlZcGt4LVlmNV9NZlFVUG04S0Y1U2hUSUdFSk5sUlFId1VsZzlnd1JvOGlWQnY2LThiN1J6cjZDSjdSWHd3elNWS3FpYWJqMXFnUQ?oc=5",
-          "published": "2026-12-31T10:33:29+00:00",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "canonical_link": "https://www.newsbreak.com/law-crime-520571/5102771554707-thus-unlawful-judge-rules-trump-s-attempt-to-require-voters-abroad-to-provide-proof-of-citizenship-was-issued-without-any-constitutional-or-statutory-authority",
+          "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNSUcxdzFWVFR4MWNFT24yakRjUlQ3TGY2RTRSbmc0UWxNei1STXpNTXhyeDMxTGhlZ3VKam8zUHNfbGVtYWRmdy1ScEVLZUc3bjdSQVc2TEZaNnV1VlU2UUdyQjYwVkhCMEFid2xOcXBrYkFXXzAyT1BQejYzbjhfcENZZnczaGEtc3RzUkRyX3l4VUtyWm1HZUkwRTV4QTBXVFF3MWgwTlhsWGtFcFhxcjlyRVU0aTF6Wl9HUUxRQi16VHRiUWhDRnd1SmQwVDAxUDZnaUZfQ1JBR0dTcnUwUldUeWFqR0lmYWNnNmxwTGhZMTNTVWNZc2NWc2l5Q1RkWklVUk03SEhuaGxOeXVxMEJDMEJtRU5aSTFSM3FkM0twT2t2N01TY21BQWtMa1psZ2VsTVVpejZQRVow?oc=5",
+          "published": "2027-01-01T17:38:44+00:00",
+          "publisher": "NewsBreak: Local News & Alerts",
           "source_name": "google_news",
           "source_tier": "news",
-          "title": "Supreme Court allows Trump to implement parts of his mail-in voting executive order - ABC News - Breaking News, Latest News and Videos"
+          "title": "'Thus unlawful': Judge rules Trump's attempt to require voters abroad to provide proof of citizenship was issued 'without any constitutional or statutory authority' - NewsBreak: Local News & Alerts"
         }
       ],
       "evidence_mode": "ai",
@@ -126,41 +154,41 @@
       "override_note": null,
       "primary_confirmed": 0,
       "primary_documents": 0,
-      "primary_source_url": "https://abcnews.go.com",
-      "rationale": "Multiple credible sources report that the Supreme Court allowed Trump to implement parts of a mail-in voting executive order. This represents a shift of voting-rule authority from statutory/legislative control to unilateral executive action via EO. The Court's allowance (likely through stay or injunction ruling) enabled executive implementation without requiring legislative authorization. This is a real, confirmed action that transfers governance authority from statute to executive fiat, but is narrowly scoped to mail-voting procedures rather than a broader structural dismantling. Severity 2 reflects this as a real, credible stress signal of limited scope, not yet structural failure.",
+      "primary_source_url": null,
+      "rationale": "A judge has ruled that an executive order requiring proof of citizenship from voters abroad was issued without constitutional or statutory authority. This confirms an executive action was taken unilaterally, without legislative authorization, in an attempt to alter voting procedures. The court invalidated it, so the bypass was attempted but blocked. This is a credible signal of executive overreach in a circumscribed area, but the judicial check operated as designed. Severity 2: a real but contained action that was judicially checked.",
       "severe_hits": 0,
       "severity": 2.0,
       "severity_label": "Yellow",
       "unique_publishers": 1
     },
     {
-      "confirmed_hits": 1,
+      "confirmed_hits": 0,
       "critical_hits": 0,
       "domain_id": "civil_liberties_information",
       "evidence": [
         {
-          "canonical_link": "https://abcnews.com/US/list-individuals-including-lisa-cook-targeted-trump-administration/story?id=124968309",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5",
-          "published": "2027-01-01T08:02:10+00:00",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "canonical_link": "https://timesofindia.indiatimes.com/city/kochi/centre-cancels-satellite-broadcast-of-kerala-based-reporter-tv-over-security-clearance-denial-channel-vows-to-move-court-and-continue-on-digital-platforms-as-pinarayi-vijayan-condemns-move-as-an-attack-on-media-freedom/articleshow/137216469.cms",
+          "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxPRy1yUVh4V21MUl9adVAyWmxzczllSHp2ZEo2eGNfak5ldFpNZ2NiUlFmYU16TXRQNElSY0dlM1Q5dHg2TTVfU1dEdTZ3Tk1JQXVHOGNINTZFaUNrWTUtQVpRYTBqa2FlS1VEYUdPQmFIX25jQlFxVWxSbHNreTVCa01pakR6YzZOMmNLT1pCbnNfU3JidUtudVF3MlhPOFFsM3pGdEpmX0RiUXpkd0xvcjZwbThYcWthX214bkJHSURIcUUzbl8ySU1YZmVVbXU1dzF1X0dKcUxtWjJTdmE1VVdSOFZEWmNjbTMyWFZBUHdGdHB0dzM3dUR3SjZHb3RKNTIxQW1zSHlXTHJpMUVIaFd1c25pQnU5TzlwNV9TVHc0UVhrZmZzVldiZTlKanlxM20wTVpxZ3RzZlI0aEJtUjQwVXdydFR5NUxuX2ZMYTYwUGdOam5MblNYWDl1dTlqdDZlT3c1QldNVG12VF9ldFJFZUwyNUNOUElPaEhwRElhYVc0ellhZmxXVXVHNmRIeXV2elh4WHlQeVJ6YVRnQdIBpgNBVV95cUxQcUNDMWUwM1YwZUFCbmlqM0h3d2habVBXTlB5aVdqRnNzS0ZhdEF1UnZPNW1CMXlDOTBaa0F0VzFlczBBb1NRdzdfRzhYMnlJSVJLV0pqSEk1Q2JkY0lRd0lhd1RRMmoyd2pnM3dIUGZTZ09JbS1oWG96eE14QXRFTUE4dk9OdlJfWU9oTVloTmJIWlZuVjF1c2VneTJLMG1ib3ROSlZ6eFV0UVBiOXg0Wnd3V0RXLW1kMkxhTVFPbmNGUTJLb1VsT3R4QktXZkQwa3J3VWhCampla0ZOcGpoMk1iUG1rNkpRZU92clR5YnJVVmtOdVVOWG1OOFJGSHd1Y19GVlRaelFQOUt1bXNHMlNLZHBjanFvRXhmTUlfTncwaVZlWTJYSUVzSmVoNEwyUkcyQlhydkMwdFAyclcyRFE5aEFIWFNjRm5wNVFlZDZwYndSdmw0aXJHNWlXbGd6RG51cFNZOGtyUWx0d1dhWk4yWldYYkNXczJXcXc2ek5mbjVodnBZQWVzMXpCTEpURXZCcWViYTlkWE85Rkc4Wm94RWN0Zw?oc=5",
+          "published": "2027-01-01T05:30:00+00:00",
+          "publisher": "The Times of India",
           "source_name": "google_news",
           "source_tier": "news",
-          "title": "Here's a list of the individuals, including James Comey, targeted by the Trump administration - ABC News - Breaking News, Latest News and Videos"
+          "title": "Centre cancels satellite broadcast of Keralam-based Reporter TV citing security reasons; channel vows to - The Times of India"
         }
       ],
       "evidence_mode": "ai",
-      "hits": 5,
+      "hits": 1,
       "id": "press_restrictions",
       "name": "Press Restrictions or Retaliation",
       "override_note": null,
       "primary_confirmed": 0,
       "primary_documents": 0,
-      "primary_source_url": "https://abcnews.go.com",
-      "rationale": "ABC News reports that the Trump administration has targeted specific individuals including James Comey. This constitutes a real occurrence of state action that raises costs or legal risk (targeting by name creates reputational, investigative, or potential legal pressure). However, the report is limited to naming individuals targeted; without detail on the specific mechanism of retaliation (prosecution, removal from office, legal action, loss of license), the severity is contained at level 2 rather than escalated. A confirmed, orchestrated campaign with verifiable legal or official action would be severity 3+. This is credible press coverage of a real targeting action.",
+      "primary_source_url": null,
+      "rationale": null,
       "severe_hits": 0,
-      "severity": 2.0,
-      "severity_label": "Yellow",
-      "unique_publishers": 1
+      "severity": 1.65,
+      "severity_label": "Watch",
+      "unique_publishers": 0
     },
     {
       "confirmed_hits": 0,
@@ -177,54 +205,7 @@
       "primary_source_url": null,
       "rationale": null,
       "severe_hits": 0,
-      "severity": 1.3,
-      "severity_label": "Watch",
-      "unique_publishers": 0
-    },
-    {
-      "confirmed_hits": 0,
-      "critical_hits": 0,
-      "domain_id": "elections_transfer",
-      "evidence": [
-        {
-          "canonical_link": "https://www.texastribune.org/2027/01/01/texas-education-data-centers-flock-politics-2026-2027/",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYTFuRm1VWHN3X21uODBSY1BQTk5aLVY3YVJZZ0JuREJ2TkFTWHcyWlZZMl9nazEtaVdadXBqanRPQUVOMmlQSFU3LTBUQUp4YUw4MC1naHFTckk4X0RJNW5qbDdaRU9oM1Q5YlFVQlJNbEtaNW1kNERNem04Mm1LempwQkQ0Y05jTUpBaXpRRklfLW5Ub09mMVFn?oc=5",
-          "published": "2027-01-01T11:01:52+00:00",
-          "publisher": "The Texas Tribune",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "How Texas\u2019 biggest policy battles could change under Democratic leadership in 2027 - The Texas Tribune"
-        },
-        {
-          "canonical_link": "https://abcnews.com/US/list-individuals-including-lisa-cook-targeted-trump-administration/story?id=124968309",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5",
-          "published": "2027-01-01T08:02:10+00:00",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Here's a list of the individuals, including James Comey, targeted by the Trump administration - ABC News - Breaking News, Latest News and Videos"
-        },
-        {
-          "canonical_link": "https://abcnews.com/Politics/trump-chief-staff-susie-wiles-miller-replace/story?id=137921244",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSklWQnMzMXZUdEF1RTVXNTZaaktHSUtvU0lIaXhVUEpPQ0taSzhPUWk4YW96M1dOQXBRUDlrSXYxRENSNnlndzNYWWR5dTFJc3FBN09ubXF1c3c3b2Q3R1hOM3Q3X3NkV09fUC1JSXJkSDJ2a1JyNkp3OVRkRWNkUnUzRGFEcThkRGlUNTRUQklNVDI2ekZJ0gGcAUFVX3lxTE5VVVZkTUVnS2p1VTBkTTJCOW5ieUsweU5xNWNGcDR5cE05MVhJQ1NrSnVveDExbXllWllQOHdCRWJjM1lvNVZMTWd3TFo3ZTEzMmcxTWlVcWZyaEZCem1FTVNuVjBOMG0yUVlWSGpac25YU1l4Q0cyQTRIY2ItTWdFSG44elQwX09xS2JsOWdsVzRfLUZsMHNHV3Ryaw?oc=5",
-          "published": "2027-01-01T08:13:09+00:00",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "source_name": "google_news",
-          "source_tier": "news",
-          "title": "Trump says chief of staff Susie Wiles out, Stephen Miller will replace her - ABC News - Breaking News, Latest News and Videos"
-        }
-      ],
-      "evidence_mode": "ai",
-      "hits": 4,
-      "id": "election_administration_capture",
-      "name": "Election Administration Capture",
-      "override_note": null,
-      "primary_confirmed": 0,
-      "primary_documents": 0,
-      "primary_source_url": null,
-      "rationale": null,
-      "severe_hits": 0,
-      "severity": 0.9,
+      "severity": 0.95,
       "severity_label": "Watch",
       "unique_publishers": 0
     }

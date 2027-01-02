@@ -1,10 +1,10 @@
 # Constitutional Risk Dashboard (0-100)
 
-- Generated: 2027-01-01 12:28:17 UTC
+- Generated: 2027-01-02 18:33:09 UTC
 - Methodology: **v2** (extraction: AI event extraction)
-- Score: **8 / 100** (Baseline Institutional Noise)
-- Previous day delta: **+4.0**
-- Delta vs 7-day average: **-0.2**
+- Score: **11 / 100** (Baseline Institutional Noise)
+- Previous day delta: **+3.0**
+- Delta vs 7-day average: **+3.1**
 
 ## Interpretation
 - Band meaning: Normal democratic conflict and routine legal contestation.
@@ -15,12 +15,12 @@
 
 | Domain | Weight | Severity (0-4) | Points |
 |---|---:|---:|---:|
-| Elections and Transfer of Power | 22 | 0.23 | 1.24 |
-| Judicial Independence and Rule of Law | 15 | 0.33 | 1.22 |
+| Elections and Transfer of Power | 22 | 1.00 | 5.50 |
+| Judicial Independence and Rule of Law | 15 | 0.24 | 0.89 |
 | Opposition Rights and Political Pluralism | 14 | 0.00 | 0.00 |
 | Executive Constraints and Emergency Powers | 13 | 1.00 | 3.25 |
 | Civil Service and Agency Independence | 10 | 0.00 | 0.00 |
-| Civil Liberties and Information Environment | 10 | 1.00 | 2.50 |
+| Civil Liberties and Information Environment | 10 | 0.65 | 1.62 |
 | Security Sector Neutrality | 8 | 0.00 | 0.00 |
 | Federalism and Legislative Oversight | 8 | 0.00 | 0.00 |
 
@@ -28,33 +28,31 @@
 
 | Signal | Domain | Severity | Source | Confirmed | Coverage |
 |---|---|---:|---|---:|---:|
+| Election Administration Capture | elections_transfer | 2.00 (Yellow) | ai | 1 | 6 |
 | Legislative Bypass by Executive | executive_constraints | 2.00 (Yellow) | ai | 1 | 6 |
-| Press Restrictions or Retaliation | civil_liberties_information | 2.00 (Yellow) | ai | 1 | 5 |
-| Judicial Review Foreclosure | judiciary_rule_of_law | 1.30 (Watch) | keyword | 0 | 0 |
-| Election Administration Capture | elections_transfer | 0.90 (Watch) | ai | 0 | 4 |
+| Press Restrictions or Retaliation | civil_liberties_information | 1.65 (Watch) | ai | 0 | 1 |
+| Judicial Review Foreclosure | judiciary_rule_of_law | 0.95 (Watch) | keyword | 0 | 0 |
 
 ## Evidence Samples
 
+### Election Administration Capture
+- Assessment: This reports an allegation (via affidavit) that a Trump-appointed director of election security sparked a Georgia office raid. This represents a real action that has occurred—a raid of an election office—allegedly directed by a Trump administration official. While the severity is not extreme (no election was cancelled or overturned), this constitutes a credible signal of election administration being subject to partisan pressure from the executive. The involvement of a Trump administration official in directing action against a state election office suggests potential partisan capture or interference.
+- [ABC News - Breaking News, Latest News and Videos] Trump director of election security sparked Georgia office raid, affidavit says - ABC News - Breaking News, Latest News and Videos (2027-01-02) - https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFNyVlNGblFCd3ZfSEo5RGl2Z1htZGh0eGhxRkJBeGFGU2JKUG5haW5VYlM5RDBXTEV0Y2R0WVdzQTh3MU5lcFgyXzJ4aXJjcm1xcjE2Vzh0T3NzWVl6ck96eDF2MW1lREd1TFZ5Rl9MT2JVcFdyelFwOUJhbGMwWWg3VGZzSi1OYlRrQXUzaVk1YUJWelJjXzJfVmV1dFExRm1hYzNteDFwZ9IBrwFBVV95cUxNU0ljTjFlZmY5cExkci1ETmZKU2d5bm5lZ2NFVTBNUjM2RmdGVHhlNi1EMDFQYzl2Y2FtbXpGY3JDSlZmejZYWGpfenBlaHdQSFJqNENPNWhCWFVJTk0wUW15V3FwTjlFLWpUR3BacEF6U2theFBDdHUwNDZac0NzN3JyR1pEcG9pWU5WTVh6MmxDVHpzT2JJQ0FLNlR3Q25nWjhYcHdKT05mSk5xaDEw?oc=5
+
 ### Legislative Bypass by Executive
-- Assessment: Multiple credible sources report that the Supreme Court allowed Trump to implement parts of a mail-in voting executive order. This represents a shift of voting-rule authority from statutory/legislative control to unilateral executive action via EO. The Court's allowance (likely through stay or injunction ruling) enabled executive implementation without requiring legislative authorization. This is a real, confirmed action that transfers governance authority from statute to executive fiat, but is narrowly scoped to mail-voting procedures rather than a broader structural dismantling. Severity 2 reflects this as a real, credible stress signal of limited scope, not yet structural failure.
-- [ABC News - Breaking News, Latest News and Videos] Supreme Court allows Trump to implement parts of his mail-in voting executive order - ABC News - Breaking News, Latest News and Videos (2026-12-31) - https://news.google.com/rss/articles/CBMigAFBVV95cUxQLUpWVmxZNkVNNGxlamhNRjkteVhjUVJNMXhDQ3Vyc3V3UkdTVEcyeUM0ZnEzTUlJQXRYMUZsNkZ5LTN5Q0VzWDFrVmVFSVlpOFBSaEpwa19qd0Q4SExzankxMEpIQjMxT2k5R0Z3emE0cDFCNng3V3lwVjBQUDg1NNIBhgFBVV95cUxOWGtmd1BpZ1U2QlJOeTZIcXhKMTVTOVFEZDJKcDJPS1NzX2NsOG1RT2w2TkpUMDkwTWY1QzlZcGt4LVlmNV9NZlFVUG04S0Y1U2hUSUdFSk5sUlFId1VsZzlnd1JvOGlWQnY2LThiN1J6cjZDSjdSWHd3elNWS3FpYWJqMXFnUQ?oc=5
+- Assessment: A judge has ruled that an executive order requiring proof of citizenship from voters abroad was issued without constitutional or statutory authority. This confirms an executive action was taken unilaterally, without legislative authorization, in an attempt to alter voting procedures. The court invalidated it, so the bypass was attempted but blocked. This is a credible signal of executive overreach in a circumscribed area, but the judicial check operated as designed. Severity 2: a real but contained action that was judicially checked.
+- [NewsBreak: Local News & Alerts] 'Thus unlawful': Judge rules Trump's attempt to require voters abroad to provide proof of citizenship was issued 'without any constitutional or statutory authority' - NewsBreak: Local News & Alerts (2027-01-01) - https://news.google.com/rss/articles/CBMivAJBVV95cUxNSUcxdzFWVFR4MWNFT24yakRjUlQ3TGY2RTRSbmc0UWxNei1STXpNTXhyeDMxTGhlZ3VKam8zUHNfbGVtYWRmdy1ScEVLZUc3bjdSQVc2TEZaNnV1VlU2UUdyQjYwVkhCMEFid2xOcXBrYkFXXzAyT1BQejYzbjhfcENZZnczaGEtc3RzUkRyX3l4VUtyWm1HZUkwRTV4QTBXVFF3MWgwTlhsWGtFcFhxcjlyRVU0aTF6Wl9HUUxRQi16VHRiUWhDRnd1SmQwVDAxUDZnaUZfQ1JBR0dTcnUwUldUeWFqR0lmYWNnNmxwTGhZMTNTVWNZc2NWc2l5Q1RkWklVUk03SEhuaGxOeXVxMEJDMEJtRU5aSTFSM3FkM0twT2t2N01TY21BQWtMa1psZ2VsTVVpejZQRVow?oc=5
 
 ### Press Restrictions or Retaliation
-- Assessment: ABC News reports that the Trump administration has targeted specific individuals including James Comey. This constitutes a real occurrence of state action that raises costs or legal risk (targeting by name creates reputational, investigative, or potential legal pressure). However, the report is limited to naming individuals targeted; without detail on the specific mechanism of retaliation (prosecution, removal from office, legal action, loss of license), the severity is contained at level 2 rather than escalated. A confirmed, orchestrated campaign with verifiable legal or official action would be severity 3+. This is credible press coverage of a real targeting action.
-- [ABC News - Breaking News, Latest News and Videos] Here's a list of the individuals, including James Comey, targeted by the Trump administration - ABC News - Breaking News, Latest News and Videos (2027-01-01) - https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5
+- [The Times of India] Centre cancels satellite broadcast of Keralam-based Reporter TV citing security reasons; channel vows to - The Times of India (2027-01-01) - https://news.google.com/rss/articles/CBMioANBVV95cUxPRy1yUVh4V21MUl9adVAyWmxzczllSHp2ZEo2eGNfak5ldFpNZ2NiUlFmYU16TXRQNElSY0dlM1Q5dHg2TTVfU1dEdTZ3Tk1JQXVHOGNINTZFaUNrWTUtQVpRYTBqa2FlS1VEYUdPQmFIX25jQlFxVWxSbHNreTVCa01pakR6YzZOMmNLT1pCbnNfU3JidUtudVF3MlhPOFFsM3pGdEpmX0RiUXpkd0xvcjZwbThYcWthX214bkJHSURIcUUzbl8ySU1YZmVVbXU1dzF1X0dKcUxtWjJTdmE1VVdSOFZEWmNjbTMyWFZBUHdGdHB0dzM3dUR3SjZHb3RKNTIxQW1zSHlXTHJpMUVIaFd1c25pQnU5TzlwNV9TVHc0UVhrZmZzVldiZTlKanlxM20wTVpxZ3RzZlI0aEJtUjQwVXdydFR5NUxuX2ZMYTYwUGdOam5MblNYWDl1dTlqdDZlT3c1QldNVG12VF9ldFJFZUwyNUNOUElPaEhwRElhYVc0ellhZmxXVXVHNmRIeXV2elh4WHlQeVJ6YVRnQdIBpgNBVV95cUxQcUNDMWUwM1YwZUFCbmlqM0h3d2habVBXTlB5aVdqRnNzS0ZhdEF1UnZPNW1CMXlDOTBaa0F0VzFlczBBb1NRdzdfRzhYMnlJSVJLV0pqSEk1Q2JkY0lRd0lhd1RRMmoyd2pnM3dIUGZTZ09JbS1oWG96eE14QXRFTUE4dk9OdlJfWU9oTVloTmJIWlZuVjF1c2VneTJLMG1ib3ROSlZ6eFV0UVBiOXg0Wnd3V0RXLW1kMkxhTVFPbmNGUTJLb1VsT3R4QktXZkQwa3J3VWhCampla0ZOcGpoMk1iUG1rNkpRZU92clR5YnJVVmtOdVVOWG1OOFJGSHd1Y19GVlRaelFQOUt1bXNHMlNLZHBjanFvRXhmTUlfTncwaVZlWTJYSUVzSmVoNEwyUkcyQlhydkMwdFAyclcyRFE5aEFIWFNjRm5wNVFlZDZwYndSdmw0aXJHNWlXbGd6RG51cFNZOGtyUWx0d1dhWk4yWldYYkNXczJXcXc2ek5mbjVodnBZQWVzMXpCTEpURXZCcWViYTlkWE85Rkc4Wm94RWN0Zw?oc=5
 
 ### Judicial Review Foreclosure
 - No fresh evidence links in the current lookback window.
-### Election Administration Capture
-- [The Texas Tribune] How Texas’ biggest policy battles could change under Democratic leadership in 2027 - The Texas Tribune (2027-01-01) - https://news.google.com/rss/articles/CBMimgFBVV95cUxQYTFuRm1VWHN3X21uODBSY1BQTk5aLVY3YVJZZ0JuREJ2TkFTWHcyWlZZMl9nazEtaVdadXBqanRPQUVOMmlQSFU3LTBUQUp4YUw4MC1naHFTckk4X0RJNW5qbDdaRU9oM1Q5YlFVQlJNbEtaNW1kNERNem04Mm1LempwQkQ0Y05jTUpBaXpRRklfLW5Ub09mMVFn?oc=5
-- [ABC News - Breaking News, Latest News and Videos] Here's a list of the individuals, including James Comey, targeted by the Trump administration - ABC News - Breaking News, Latest News and Videos (2027-01-01) - https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5
-- [ABC News - Breaking News, Latest News and Videos] Trump says chief of staff Susie Wiles out, Stephen Miller will replace her - ABC News - Breaking News, Latest News and Videos (2027-01-01) - https://news.google.com/rss/articles/CBMilwFBVV95cUxPSklWQnMzMXZUdEF1RTVXNTZaaktHSUtvU0lIaXhVUEpPQ0taSzhPUWk4YW96M1dOQXBRUDlrSXYxRENSNnlndzNYWWR5dTFJc3FBN09ubXF1c3c3b2Q3R1hOM3Q3X3NkV09fUC1JSXJkSDJ2a1JyNkp3OVRkRWNkUnUzRGFEcThkRGlUNTRUQklNVDI2ekZJ0gGcAUFVX3lxTE5VVVZkTUVnS2p1VTBkTTJCOW5ieUsweU5xNWNGcDR5cE05MVhJQ1NrSnVveDExbXllWllQOHdCRWJjM1lvNVZMTWd3TFo3ZTEzMmcxTWlVcWZyaEZCem1FTVNuVjBOMG0yUVlWSGpac25YU1l4Q0cyQTRIY2ItTWdFSG44elQwX09xS2JsOWdsVzRfLUZsMHNHV3Ryaw?oc=5
-
 ## Data Quality
 
 - Query feeds attempted: 25
-- Query feeds successful: 24
-- Query feeds failed: 1
+- Query feeds successful: 25
+- Query feeds failed: 0
 - Primary-source lookups: 22 signals, 7 official documents (Federal Register, CourtListener)
 - Primary-source confirmations: 0
 - Evidence extraction: AI event extraction
